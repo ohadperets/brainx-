@@ -36,6 +36,16 @@ chmod 600 keystore.properties brainx-upload.jks
 ```
 Back it up somewhere safe (e.g. a password manager). With Play App Signing, a lost upload key can be reset by Google.
 
+## Signed Google Play bundle from the cloud build
+After creating the upload key (above), add 4 repository secrets
+(GitHub → Settings → Secrets and variables → Actions → New repository secret):
+- `BRAINX_UPLOAD_KEYSTORE_B64` — output of `base64 -i ~/.brainx-keys/brainx-upload.jks | pbcopy` (paste)
+- `BRAINX_UPLOAD_STORE_PASSWORD`, `BRAINX_UPLOAD_KEY_PASSWORD` — the password(s) you chose
+- `BRAINX_UPLOAD_KEY_ALIAS` — `brainx-upload`
+
+Every Android build then also produces **brainx-v<N>-release-aab** (Artifacts, 30 days) → upload it in Play Console.
+Each Play upload needs a higher version: bump `APP_VERSION` in `version.js`.
+
 ## What differs in the app (same code, detected at runtime)
 - Speech uses the phone's text-to-speech (`@capacitor-community/text-to-speech`) — Android WebView has no Web Speech API.
 - Cloud features (records, private sync) run in the app; still off for staging/localhost web copies.

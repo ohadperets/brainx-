@@ -63,8 +63,32 @@ jobs:
           path: android/app/build/outputs/apk/debug/app-debug.apk
           retention-days: 14
 
-      - name: Where to get the APK
+      # Google Play bundle: only when the upload key is stored as repository secrets
+      # (Settings → Secrets and variables → Actions): BRAINX_UPLOAD_KEYSTORE_B64, BRAINX_UPLOAD_STORE_PASSWORD,
+      # BRAINX_UPLOAD_KEY_ALIAS, BRAINX_UPLOAD_KEY_PASSWORD. The key is written to the runner's temp dir only.
+      - name: Build signed release bundle (AAB) for Google Play
+        env:
+          KS_B64: ${{ secrets.BRAINX_UPLOAD_KEYSTORE_B64 }}
+          KS_PASS: ${{ secrets.BRAINX_UPLOAD_STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.BRAINX_UPLOAD_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.BRAINX_UPLOAD_KEY_PASSWORD }}
         run: |
-          echo "### 📱 BrainX v${VERSION} test APK" >> "$GITHUB_STEP_SUMMARY"
-          echo "Download **brainx-v${VERSION}-debug-apk** from the Artifacts section of this run (zip → app-debug.apk)." >> "$GITHUB_STEP_SUMMARY"
-          echo "::notice title=APK ready::Artifact brainx-v${VERSION}-debug-apk (Artifacts section of this run)"
+          if [ -z "$KS_B64" ]; then echo "Upload key secrets not set — skipping AAB."; exit 0; fi
+          KDIR="$RUNNER_TEMP/keys"; mkdir -p "$KDIR"; chmod 700 "$KDIR"
+          echo "$KS_B64" | base64 -d > "$KDIR/upload.jks"
+          printf 'storeFile=%s\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' \
+            "$KDIR/upload.jks" "$KS_PASS" "$KEY_ALIAS" "$KEY_PASS" > "$KDIR/keystore.properties"
+          cd android
+          ./gradlew --no-daemon -q -PbrainxVersionCode="$VERSION" -PbrainxVersionName="$VERSION" \
+            -PbrainxKeystoreProperties="$KDIR/keystore.properties" bundleRelease
+          rm -rf "$KDIR"
+          echo "AAB_BUILT=1" >> "$GITHUB_ENV"
+
+      - name: Keep the AAB as a build artifact
+        if: env.AAB_BUILT == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: brainx-v${{ env.VERSION }}-release-aab
+          path: android/app/build/outputs/bundle/release/app-release.aab
+          retention-days: 30
+

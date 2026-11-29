@@ -11,8 +11,8 @@ Status legend: ✅ done · 🟡 done in code, waiting for approval/deploy · ⏳
 
 | # | Blocker | Status | Unblocked by |
 |---|---|---|---|
-| B1 | Firestore is fully open (`allow read, write: if true`) | ❌ | Migration phase 2 (publish `firestore.rules`) |
-| B2 | Admin password is hardcoded in `app.js` on `main` and in the public git history | 🟡 v71 removes it | Phase 3 deploy + make repo private (M7) |
+| B1 | Firestore is fully open (`allow read, write: if true`) | ✅ 2026-11-29 | Phases 1–2 done by owner: Anonymous + Google auth enabled, transition rules published |
+| B2 | Admin password is hardcoded in `app.js` on `main` and in the public git history | 🟡 v71 removes it; phase 3 (website deploy) deferred by owner 2026-11-29 | Phase 3 deploy + make repo private (M7) |
 | B3 | Children's names are uploaded to Firestore (`users`, `progress`) | 🟡 v71 stops it | Phase 3 deploy + phase 4 cleanup |
 | B4 | Privacy policy has placeholders (contact email, dates) | ⏳ | M9 |
 | B5 | Contact email not configured (`CONTACT_EMAIL` in `app.js` is empty) | ⏳ | M9 |

@@ -6630,7 +6630,7 @@ function generateTrueFalseFromQuiz(subject) {
 // ===== PARENT GATE =====
 // Anything that leaves the app (email) or is meant for parents sits behind a small
 // arithmetic check, as Google Play's Families policy expects for children's apps.
-const CONTACT_EMAIL = '';   // set to the app's contact address; the contact button hides while empty
+const CONTACT_EMAIL = 'ohadperets@gmail.com';   // contact button (behind the parent gate); hidden when empty
 
 function openParentGate(action) {
   const a = 6 + Math.floor(Math.random() * 4);

@@ -14,8 +14,8 @@ Status legend: ✅ done · 🟡 done in code, waiting for approval/deploy · ⏳
 | B1 | Firestore is fully open (`allow read, write: if true`) | ✅ 2026-11-29 | Phases 1–2 done by owner: Anonymous + Google auth enabled, transition rules published |
 | B2 | Admin password is hardcoded in `app.js` on `main` and in the public git history | 🟡 v71 removes it; phase 3 (website deploy) deferred by owner 2026-11-29 | Phase 3 deploy + make repo private (M7) |
 | B3 | Children's names are uploaded to Firestore (`users`, `progress`) | 🟡 v71 stops it | Phase 3 deploy + phase 4 cleanup |
-| B4 | Privacy policy has placeholders (contact email, dates) | ⏳ | M9 |
-| B5 | Contact email not configured (`CONTACT_EMAIL` in `app.js` is empty) | ⏳ | M9 |
+| B4 | Privacy policy placeholders | ✅ filled on android-app (2026-11-29); live page not yet updated |
+| B5 | Contact email | ✅ ohadperets@gmail.com |
 | B6 | GitHub Pages publishes a second, unmanaged copy of the app | ⏳ | M6 |
 | B7 | Android packaging: Capacitor app builds (debug APK); release AAB needs the upload key | 🟡 | Section 7 |
 | B8 | Emulator rules tests must pass in CI on the release commit | ✅ green on `security-hardening` (fe79f7b), both rule files | re-check on the merge commit |

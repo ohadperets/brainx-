@@ -34,7 +34,7 @@ BrainX הופכת תרגול לימודי למשחק. האפליקציה מיו�
 - Tags: Education, Educational games, Kids
 
 ## Contact details
-- Email: ⏳ owner to provide (required)
+- Email: ohadperets@gmail.com
 - Website: https://brainxiq.com
 - Privacy policy: https://brainxiq.com/privacy.html
 

@@ -4,8 +4,10 @@ One codebase: the Android app bundles the same HTML/CSS/JS as brainxiq.com (`too
 
 ## Get a test APK (recommended: cloud build)
 Push to the `android-app` branch (or GitHub → Actions → **Android build** → *Run workflow*).
-The run publishes a private download page (expires in 7 days) — the link is in the run summary.
-Open it on the Android phone, download, install. The APK is also kept as a run artifact for 14 days.
+Download **brainx-v<N>-debug-apk** from the run's Artifacts section (zip → `app-debug.apk`, kept 14 days).
+Phone: open the zip in Files, tap the APK, allow "install unknown apps" for that app. Emulator: drag the APK onto it.
+(Firebase Hosting can't serve .apk files on the free plan. Free alternative for emailed test builds:
+Firebase App Distribution — needs the Android app registered in Firebase + a role for the CI service account.)
 
 Why cloud: the corporate network blocks the Gradle download (GitHub-hosted archives), so local
 builds only work off that network.

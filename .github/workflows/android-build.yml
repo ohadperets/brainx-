@@ -2,8 +2,10 @@ name: Android build
 
 # Builds the BrainX Android app (Capacitor) in the cloud — no local Gradle download needed.
 # - push to the "android-app" branch, or run manually (Actions → Android build → Run workflow)
-# - output: debug APK as a build artifact AND on a private Firebase preview link (expires in 7 days)
-# - never touches the live website (preview channel "android-test", separate download page)
+# - output: debug APK as a build artifact (14 days)
+# - never touches the live website
+# (Firebase Hosting can't serve .apk files on the free Spark plan; Firebase App Distribution is the
+#  free option for emailing test builds — see ANDROID.md)
 on:
   push:
     branches: [android-app]
@@ -61,32 +63,8 @@ jobs:
           path: android/app/build/outputs/apk/debug/app-debug.apk
           retention-days: 14
 
-      - name: Prepare download page
+      - name: Where to get the APK
         run: |
-          cp android/app/build/outputs/apk/debug/app-debug.apk apk-site/public/brainx-debug.apk
-          sed -i "s/__VERSION__/v${VERSION}/; s/__DATE__/$(date -u +%Y-%m-%d)/" apk-site/public/index.html
-
-      - name: Publish to a private preview link (expires in 7 days)
-        id: preview
-        env:
-          SA_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
-        run: |
-          echo "$SA_JSON" > "$RUNNER_TEMP/sa.json"
-          export GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/sa.json"
-          cd apk-site
-          if ! npx --no-install firebase hosting:channel:deploy android-test --expires 7d \
-               --project brainx-a65b8 --json --non-interactive > ../deploy.json 2> ../deploy.err; then
-            grep -hE "Error|error|denied|permission" ../deploy.err ../deploy.json | head -15 | while IFS= read -r line; do
-              echo "::error title=firebase::$line"
-            done
-            cat ../deploy.err ../deploy.json; rm -f "$RUNNER_TEMP/sa.json"; exit 1
-          fi
-          rm -f "$RUNNER_TEMP/sa.json"
-          URL=$(node -e "const r=require('../deploy.json'); const s=Object.values(r.result||{})[0]||{}; console.log(s.url||'')")
-          echo "details_url=$URL" >> "$GITHUB_OUTPUT"
-
-      - name: Show the download link
-        run: |
-          echo "::notice title=APK download page::${{ steps.preview.outputs.details_url }}"
           echo "### 📱 BrainX v${VERSION} test APK" >> "$GITHUB_STEP_SUMMARY"
-          echo "Download page (open on the Android phone): ${{ steps.preview.outputs.details_url }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "Download **brainx-v${VERSION}-debug-apk** from the Artifacts section of this run (zip → app-debug.apk)." >> "$GITHUB_STEP_SUMMARY"
+          echo "::notice title=APK ready::Artifact brainx-v${VERSION}-debug-apk (Artifacts section of this run)"

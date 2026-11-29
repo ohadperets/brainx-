@@ -20,7 +20,6 @@
       "www/**",
       "dist/**",
       "capacitor.config.json",
-      "apk-site/**",
       "ANDROID.md"
     ],
     "rewrites": [

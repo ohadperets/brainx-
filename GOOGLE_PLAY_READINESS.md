@@ -17,7 +17,7 @@ Status legend: ✅ done · 🟡 done in code, waiting for approval/deploy · ⏳
 | B4 | Privacy policy has placeholders (contact email, dates) | ⏳ | M9 |
 | B5 | Contact email not configured (`CONTACT_EMAIL` in `app.js` is empty) | ⏳ | M9 |
 | B6 | GitHub Pages publishes a second, unmanaged copy of the app | ⏳ | M6 |
-| B7 | Android packaging (Trusted Web Activity) not created yet | ⏳ | Section 7 |
+| B7 | Android packaging: Capacitor app builds (debug APK); release AAB needs the upload key | 🟡 | Section 7 |
 | B8 | Emulator rules tests must pass in CI on the release commit | ✅ green on `security-hardening` (fe79f7b), both rule files | re-check on the merge commit |
 
 ---
@@ -134,7 +134,7 @@ migration; only the cloud copies change. Every phase is reversible until phase 4
 | Text-to-speech via native plugin (WebView has no speechSynthesis) | ✅ |
 | Cloud features in the app (anonymous auth, private sync, records); admin website-only | ✅ |
 | Icons + splash (BrainX brand) | ✅ |
-| Cloud build: GitHub Actions → debug APK + private Firebase preview download link (7 days) | 🟡 first run in progress |
+| Cloud build: GitHub Actions → debug APK as a run artifact (14 days) | ✅ green (run #5). Firebase Hosting rejects .apk on the free Spark plan, so no download link; App Distribution is the free option if emailed builds are wanted |
 | Local build `npm run android:apk / android:aab` (outside Drive, `~/.brainx-build`) | 🟡 blocked on the corporate network (Gradle download from GitHub); works off that network |
 | Release AAB signing (upload key outside repo) | ⏳ owner creates the key (ANDROID.md) |
 | Play listing: Families declarations, Data safety (section 6), screenshots, content rating questionnaire | ⏳ |

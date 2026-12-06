@@ -21,6 +21,7 @@ function showPointsPopup(points, x, y) {
   const popup = document.createElement('div');
   popup.className = 'points-popup';
   popup.textContent = `+${points}`;
+  popup.dir = 'ltr';  // keep the plus sign on the left in the Hebrew (RTL) page
   popup.style.left = (x || window.innerWidth / 2) + 'px';
   popup.style.top = (y || window.innerHeight / 2) + 'px';
   document.body.appendChild(popup);
@@ -1501,7 +1502,7 @@ function updateHomeBadges() {
   }
   const badges = APP_DATA.achievements.filter(a => unlocked.includes(a.id));
   row.innerHTML = badges.slice(0, 8).map(a => `<span class="badge-mini" title="${a.name}">${a.icon}</span>`).join('');
-  if (badges.length > 8) row.innerHTML += `<span class="badge-mini">+${badges.length - 8}</span>`;
+  if (badges.length > 8) row.innerHTML += `<span class="badge-mini" dir="ltr">+${badges.length - 8}</span>`;
 }
 
 function updateHomeGrade6DictationCard() {

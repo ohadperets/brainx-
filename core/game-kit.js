@@ -125,7 +125,7 @@ function showResultsCard(r) {
       <div class="rc-stats">
         <div class="rc-stat"><div class="rc-stat-value" dir="ltr">${r.pct}%</div><div class="rc-stat-label" dir="rtl"><bdi>${escapeText(accuracyLabel)}</bdi></div></div>
         ${r.score != null ? `<div class="rc-stat"><div class="rc-stat-value">${escapeText(r.score)}</div><div class="rc-stat-label">${escapeText(r.scoreLabel || 'ניקוד')}</div></div>` : ''}
-        <div class="rc-stat"><div class="rc-stat-value">+${r.stars} ⭐</div><div class="rc-stat-label">כוכבים</div></div>
+        <div class="rc-stat"><div class="rc-stat-value"><bdi dir="ltr">+${r.stars}</bdi> ⭐</div><div class="rc-stat-label">כוכבים</div></div>
       </div>
       ${bestLine}
       ${r.xp ? xpBlock(r.xp) : ''}
@@ -150,7 +150,7 @@ function showResultsCard(r) {
 function xpBlock(x) {
   const lv = x.info;
   let html = `<div class="rc-xp">
-      <div class="rc-xp-row"><span class="rc-level">רמה ${lv.level}</span><span class="rc-xp-gain">+${x.gained} XP${x.firstToday ? ' · בונוס יומי' : ''}</span></div>
+      <div class="rc-xp-row"><span class="rc-level">רמה ${lv.level}</span><span class="rc-xp-gain"><bdi dir="ltr">+${x.gained} XP</bdi>${x.firstToday ? ' · בונוס יומי' : ''}</span></div>
       <div class="rc-xp-track"><div class="rc-xp-fill" style="width:${lv.pct}%"></div></div>
       <div class="rc-xp-next">${lv.into} / ${lv.needed} XP לרמה ${lv.level + 1}</div>
     </div>`;

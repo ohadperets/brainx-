@@ -403,7 +403,7 @@ const ClassRoom = (() => {
         const r = awardRoundXp({ correct: result.correct, total, pct: total ? result.correct / total * 100 : 0, stars: 0 });
         progress.gamesPlayed = (progress.gamesPlayed || 0) + 1;
         saveProgress(progress);
-        if (r.gained) box.querySelector('.class-result').insertAdjacentHTML('beforeend', `<p class="muted">+${r.gained} XP</p>`);
+        if (r.gained) box.querySelector('.class-result').insertAdjacentHTML('beforeend', `<p class="muted"><bdi dir="ltr">+${r.gained} XP</bdi></p>`);
       }
     } catch (e) { console.warn(e); }
   }

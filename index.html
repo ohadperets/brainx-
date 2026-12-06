@@ -39,6 +39,10 @@
   <!-- Firebase: anonymous sign-in for devices, Google sign-in for the admin (separate app instance).
        Cloud features run only on production hosts (core/cloud.js → BrainXCloud.isProductionHost),
        so staging previews / GitHub Pages / localhost can never touch production children's data. -->
+  <script>
+    // Old copies of the site (GitHub Pages) send visitors to the real site, where profiles sync and competitions work.
+    if (/\.github\.io$/i.test(location.hostname)) location.replace('https://brainxiq.com/' + location.search + location.hash);
+  </script>
   <script type="module">
     const FIREBASE_VERSION = '10.8.0';
     const firebaseConfig = {

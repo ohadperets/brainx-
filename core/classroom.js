@@ -336,6 +336,7 @@ const ClassRoom = (() => {
       if (!race || race.over) return;
       race.left--;
       const t = el('class-timer'); if (t) t.textContent = `⏱️ ${race.left}`;
+      if (typeof AudioManager !== 'undefined') AudioManager.tick(race.left);
       const f = el('class-race-fill'); if (f) f.style.width = (race.left / RACE_SECONDS * 100) + '%';
       if (race.left <= 0) finish();
     }, 1000);

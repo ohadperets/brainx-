@@ -1189,10 +1189,21 @@
               <input type="range" id="setting-volume" min="0" max="100" step="5" value="70" onchange="updateSoundSetting('volume', this.value / 100)">
             </label>
             <label class="setting-row">
+              <span>מוזיקת רקע</span>
+              <input type="checkbox" id="setting-music" class="switch" onchange="updateSoundSetting('music', this.checked)">
+            </label>
+            <label class="setting-row">
+              <span>עוצמת מוזיקה</span>
+              <input type="range" id="setting-music-volume" min="0" max="100" step="5" value="35" onchange="updateSoundSetting('musicVolume', this.value / 100)">
+            </label>
+            <label class="setting-row">
               <span>רטט (בטלפונים תומכים)</span>
               <input type="checkbox" id="setting-haptics" class="switch" checked onchange="updateSoundSetting('haptics', this.checked)">
             </label>
           </div>
+          <h3 class="section-title">🎵 סגנון צלילים</h3>
+          <p class="settings-hint">לחצו על סגנון כדי לשמוע ולבחור</p>
+          <div class="sound-theme-grid" id="sound-theme-grid"></div>
           <h3 class="section-title"> פרופיל</h3>
           <button class="btn-secondary" onclick="editProfile()">✏️ ערוך פרופיל</button>
           <button class="btn-secondary" onclick="showUserSwitch()" style="margin-top:12px">🔄 החלף משתמש</button>
@@ -1242,9 +1253,18 @@
               <span class="admin-btn-icon">❓</span>
               <span class="admin-btn-text">ניהול חידונים</span>
             </button>
+            <button class="admin-menu-btn" onclick="navigate('admin-audio')">
+              <span class="admin-btn-icon">🎚️</span>
+              <span class="admin-btn-text">סטודיו סאונד</span>
+            </button>
           </div>
           <button class="btn-secondary" onclick="adminLogout()" style="margin-top:20px">🚪 יציאה</button>
         </div>
+      </section>
+
+      <!-- Admin Audio Studio (core/audio-studio.js) -->
+      <section id="screen-admin-audio" class="screen">
+        <div class="admin-container audio-studio" id="audio-studio"></div>
       </section>
 
       <!-- Admin Analytics Dashboard -->
@@ -1597,6 +1617,7 @@
   <div id="sr-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
   <script src="version.js"></script>
   <script src="core/timers.js"></script>
+  <script src="core/audio.js"></script>
   <script src="core/feedback.js"></script>
   <script src="core/game-kit.js"></script>
   <script src="core/rewards.js"></script>
@@ -1606,5 +1627,6 @@
   <script src="app.js"></script>
   <script src="core/games-extra.js"></script>
   <script src="core/classroom.js"></script>
+  <script src="core/audio-studio.js"></script>
 </body>
 </html>

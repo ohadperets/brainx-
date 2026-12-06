@@ -48,6 +48,7 @@ let lastFinishedGame = null;
  * @param {string}  [o.scoreLabel] e.g. 'נקודות', 'מהלכים'
  * @param {string}  [o.summary]  one line under the title (e.g. "המילה: dog")
  * @param {Function}[o.replay]   starts a new round of the same game
+ * @param {boolean} [o.puzzle]   plays the puzzle-complete sound (auto for memory/match/scramble/sentence)
  */
 function finishGame(o = {}) {
   const total = o.total || 0;
@@ -78,12 +79,14 @@ function finishGame(o = {}) {
   showResultsCard({ ...o, pct, stars, best, isRecord, correct, total, xp: xpResult });
   if (xpResult && xpResult.leveledUp) T.after(() => playSound('levelup'), 600 + stars * 260 + 900);
 
-  // sounds: one sparkle per star, then a win jingle + confetti for 2–3 stars
+  // sounds (all through AudioManager): puzzle "click into place", one sparkle per star, then
+  // win (2–3 stars) / stage complete (1 star) / an encouraging game-over (0 stars)
+  const isPuzzle = o.puzzle || /^(memory|match-drag|scramble|sentence)-/.test(o.gameId || '');
+  if (isPuzzle && stars > 0) playSound('puzzle');
   for (let i = 0; i < stars; i++) T.after(() => playSound('star'), 350 + i * 260);
-  if (stars >= 2) {
-    T.after(() => playSound('win'), 350 + stars * 260);
-    if (!prefersReducedMotion()) launchConfetti();
-  }
+  const endSound = stars >= 2 ? 'win' : stars === 1 ? 'levelComplete' : 'gameOver';
+  T.after(() => playSound(endSound), 350 + stars * 260);
+  if (stars >= 2 && !prefersReducedMotion()) launchConfetti();
   return { pct, stars, isRecord };
 }
 

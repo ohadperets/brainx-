@@ -524,3 +524,49 @@ button.daily-challenge-card { width: 100%; font: inherit; text-align: start; }
 .class-go { font-size: 1.2rem; min-width: 60%; }
 .class-big { font-size: 3rem; }
 .small { font-size: .85rem; }
+
+/* ---------- audio: sound-theme picker (Settings) + Audio Studio (admin) ---------- */
+.settings-hint { color: var(--text-2); font-size: 0.85rem; margin: -4px 0 8px; }
+.sound-theme-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; margin-bottom: 16px; }
+.sound-theme-card { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 8px; min-height: 44px;
+  background: var(--surface); border: 2px solid var(--border); border-radius: var(--r-md); color: var(--text); font: inherit; cursor: pointer;
+  transition: border-color var(--dur-2) var(--ease), transform var(--dur-2) var(--ease); }
+.sound-theme-card:active { transform: scale(0.97); }
+.sound-theme-card.active { border-color: var(--brand); background: var(--brand-soft); }
+.stc-icon { font-size: 1.6rem; } .stc-name { font-weight: 700; } .stc-desc { font-size: 0.75rem; color: var(--text-2); text-align: center; }
+
+.audio-studio { max-width: 920px; }
+.as-note { color: var(--text-2); font-size: 0.85rem; background: var(--surface-2); border-radius: var(--r-md); padding: 10px 12px; }
+.as-themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
+.as-theme { background: var(--surface); border: 2px solid var(--border); border-radius: var(--r-md); padding: 8px; display: flex; flex-direction: column; gap: 6px; }
+.as-theme.active { border-color: var(--brand); background: var(--brand-soft); }
+.as-theme-pick { all: unset; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; color: var(--text); }
+.as-theme-icon { font-size: 1.8rem; } .as-theme-name { font-weight: 700; } .as-theme-desc { font-size: 0.75rem; color: var(--text-2); }
+.as-theme-actions { display: flex; gap: 4px; justify-content: center; flex-wrap: wrap; }
+.as-mini { font: inherit; font-size: 0.8rem; min-height: 32px; padding: 4px 10px; border-radius: var(--r-pill); border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--text); cursor: pointer; }
+.as-mini:hover { border-color: var(--brand); }
+.as-filters { display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px; }
+.as-search { font: inherit; padding: 10px 12px; border-radius: var(--r-md); border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+.as-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.as-chip { font: inherit; font-size: 0.85rem; padding: 4px 12px; min-height: 32px; border-radius: var(--r-pill); border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; }
+.as-chip.active { background: var(--brand); border-color: var(--brand); color: #fff; }
+.as-events { display: flex; flex-direction: column; gap: 8px; }
+.as-row { display: grid; grid-template-columns: minmax(150px, 1.4fr) auto auto minmax(120px, 1fr) minmax(130px, 1fr); gap: 8px 12px; align-items: center;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md); padding: 10px 12px; }
+.as-row.off { opacity: 0.55; }
+.as-row-name { display: flex; flex-direction: column; gap: 2px; }
+.as-row-name code { font-size: 0.75rem; color: var(--text-3); }
+.as-cat { font-size: 0.7rem; color: var(--brand); }
+.as-row-play { display: flex; gap: 4px; }
+.as-row-ctl { display: flex; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--text-2); }
+.as-row-ctl input[type="range"] { width: 100%; accent-color: var(--brand); }
+.as-row-ctl select { font: inherit; font-size: 0.8rem; max-width: 100%; padding: 4px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+.as-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; }
+.as-actions .btn-secondary { flex: 1; }
+.as-export { width: 100%; min-height: 160px; margin-top: 8px; font-family: ui-monospace, monospace; font-size: 0.75rem; border-radius: var(--r-md); border: 1px solid var(--border); background: var(--surface-2); color: var(--text); }
+.as-license { font-size: 0.85rem; color: var(--text-2); }
+@media (max-width: 640px) {
+  .as-row { grid-template-columns: 1fr 1fr; }
+  .as-row-name { grid-column: 1 / -1; }
+}

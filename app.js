@@ -447,7 +447,7 @@ function textDir(text, fallback = 'rtl') {
   return he >= la ? 'rtl' : 'ltr';
 }
 
-const DEFAULT_SETTINGS = { theme: 'default', sound: true, volume: 0.7, haptics: true };
+const DEFAULT_SETTINGS = { theme: 'default', sound: true, volume: 0.7, haptics: true, soundTheme: 'auto', music: false, musicVolume: 0.35 };
 
 function loadSettingsForUser(userId) {
   try {
@@ -458,7 +458,8 @@ function loadSettingsForUser(userId) {
 
 // Push sound/haptics settings to the feedback engine and refresh the header toggle.
 function applySoundSettings(s) {
-  Feedback.configure({ sound: s.sound !== false, volume: s.volume ?? 0.7, haptics: s.haptics !== false });
+  Feedback.configure({ sound: s.sound !== false, volume: s.volume ?? 0.7, haptics: s.haptics !== false,
+    theme: s.soundTheme || 'auto', music: !!s.music, musicVolume: s.musicVolume ?? 0.35 });
   const btn = document.getElementById('btn-sound');
   if (btn) {
     btn.textContent = s.sound !== false ? '🔊' : '🔇';
@@ -471,13 +472,38 @@ function applySoundSettings(s) {
   if (hapticsToggle) hapticsToggle.checked = s.haptics !== false;
   const volume = document.getElementById('setting-volume');
   if (volume) volume.value = Math.round((s.volume ?? 0.7) * 100);
+  const music = document.getElementById('setting-music');
+  if (music) music.checked = !!s.music;
+  const musicVol = document.getElementById('setting-music-volume');
+  if (musicVol) musicVol.value = Math.round((s.musicVolume ?? 0.35) * 100);
+  renderSoundThemes();
 }
 
-function updateSoundSetting(key, value) {
+// Sound-theme picker in Settings: tap a theme to hear it and select it.
+function renderSoundThemes() {
+  const el = document.getElementById('sound-theme-grid');
+  if (!el || typeof AudioManager === 'undefined') return;
+  const selected = settings.soundTheme || 'auto';
+  const themes = AudioManager.THEMES;
+  const opts = [['auto', { icon: '🎛️', name: 'ברירת מחדל', desc: themes[AudioManager.getStudio().defaultTheme]?.name || '' }],
+    ...Object.entries(themes)];
+  el.innerHTML = opts.map(([id, t]) => `
+    <button class="sound-theme-card ${id === selected ? 'active' : ''}" aria-pressed="${id === selected}"
+      onclick="selectSoundTheme('${id}')"><span class="stc-icon">${t.icon}</span>
+      <span class="stc-name">${t.name}</span><span class="stc-desc">${t.desc}</span></button>`).join('');
+}
+
+function selectSoundTheme(id) {
+  updateSoundSetting('soundTheme', id, { silent: true });
+  AudioManager.preview('correct', 0);
+  T.after(() => AudioManager.preview('win', 0), 450);
+}
+
+function updateSoundSetting(key, value, opts = {}) {
   settings = { ...settings, [key]: value };
   saveSettings(settings);
   applySoundSettings(settings);
-  if (key !== 'haptics' && settings.sound) playSound('correct');
+  if (!opts.silent && (key === 'sound' || key === 'volume') && settings.sound) playSound('correct');
 }
 
 function toggleSound() {
@@ -556,6 +582,7 @@ function updateStreak() {
 
   if (diffDays === 1) {
     progress.streak = (progress.streak || 0) + 1;
+    T.after(() => playSound('streak'), 2600); // after the results-card jingles
   } else if (diffDays > 1) {
     progress.streak = 1;
   }
@@ -757,6 +784,12 @@ function stopScreenActivity() {
   if (typeof speedMathState !== 'undefined' && speedMathState) { speedMathState.timer = null; speedMathState.active = false; }
   if (typeof lightningState !== 'undefined' && lightningState) { lightningState.active = false; }
 }
+
+// Game screens that are not in GAME_REGISTRY (exams, daily challenge, dictation…) — for the start sound.
+const EXTRA_GAME_ROUTES = new Set(['game-match-drag', 'daily-challenge', 'dictation-typing', 'dictation-session', 'word-match',
+  'big-exam-grammar', 'big-exam-reading', 'big-exam-writing', 'big-exam-vocab',
+  'math-big-natural', 'math-big-fractions', 'math-big-decimals', 'math-big-geometry',
+  'et-time', 'et-pronouns', 'et-grammar', 'et-prepositions', 'et-reading']);
 
 function navigate(screen, subject, skipHistory = false) {
   stopScreenActivity();
@@ -1300,9 +1333,22 @@ function navigate(screen, subject, skipHistory = false) {
       headerTitle.textContent = 'ניהול חידונים';
       renderAdminImportReview();
       break;
+
+    case 'admin-audio':
+      // admin only: Studio settings change this device's sounds for every profile
+      if (!(window.brainxAdmin && window.brainxAdmin.isSignedIn())) { navigate('admin-login'); return; }
+      document.getElementById('screen-admin-audio').classList.add('active');
+      headerTitle.textContent = 'סטודיו סאונד';
+      renderAudioStudio();
+      break;
   }
 
   document.getElementById('main-content').scrollTop = 0;
+
+  // every game gets the same "game start" sound (AudioManager): GAME_REGISTRY + game routes outside it
+  if (screenChanged && ((typeof findGame === 'function' && findGame(screen)) || EXTRA_GAME_ROUTES.has(screen))) {
+    T.after(() => playSound('gameStart'), 120);
+  }
   if (typeof findGame === 'function' && findGame(screen)) rememberLastGame(screen, currentSubject);
 }
 
@@ -2274,6 +2320,7 @@ function startRace() {
   raceState.timer = T.every(() => {
     raceState.timeLeft--;
     document.getElementById('race-timer').textContent = raceState.timeLeft;
+    AudioManager.tick(raceState.timeLeft);
     if (raceState.timeLeft <= 0) {
       clearInterval(raceState.timer);
       raceState.timer = null;
@@ -2558,6 +2605,7 @@ function startSpeedMath() {
   speedMathState.timer = T.every(() => {
     speedMathState.timeLeft--;
     document.getElementById('speed-math-timer').textContent = speedMathState.timeLeft;
+    AudioManager.tick(speedMathState.timeLeft);
     if (speedMathState.timeLeft <= 0) endSpeedMath();
   }, 1000);
   
@@ -4620,7 +4668,7 @@ function showMatchResults() {
   saveProgress(progress);
   // wrong attempts lower the accuracy (each pair counts once)
   const attempts = matchState.total + (matchState.mistakes || 0);
-  finishGame({ title: 'חבר מילים', correct: matchState.total, total: matchState.total,
+  finishGame({ title: 'חבר מילים', puzzle: true, correct: matchState.total, total: matchState.total,
                pct: attempts ? (matchState.total / attempts) * 100 : 100,
                replay: typeof window[restartFn] === 'function' ? window[restartFn] : undefined });
 }
@@ -4667,7 +4715,7 @@ function showNextAchievement() {
   toast.className = 'achievement-toast';
   toast.innerHTML = `<span class="toast-icon">${ach.icon}</span><div><strong>הישג חדש!</strong><br>${ach.name}</div>`;
   document.body.appendChild(toast);
-  playSound('levelup');
+  playSound('achievement');
 
   setTimeout(() => toast.classList.add('show'), 10);
   setTimeout(() => {

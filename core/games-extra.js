@@ -273,6 +273,7 @@ function startLightning() {
   s.timer = T.every(() => {
     s.timeLeft--;
     document.getElementById('lt-time').textContent = s.timeLeft;
+    AudioManager.tick(s.timeLeft);
     if (s.timeLeft <= 0) endLightning();
   }, 1000);
 }
@@ -300,6 +301,7 @@ function answerLightning(i) {
     if (buttons[i]) buttons[i].classList.add('correct');
     playSound('correct');
     if (s.streak % 3 === 0) {
+      T.after(() => playSound(s.streak % 6 === 0 ? 'streak' : 'points'), 160);
       s.timeLeft += 2;
       document.getElementById('lt-time').textContent = s.timeLeft;
       showPointsPopup(2);   // shows "+2" (seconds)

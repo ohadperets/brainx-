@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrainX Sound Preview</title>
+<!-- Local developer tool (tools/** is not deployed). Open via: node .claude/skills/game-audio/scripts/preview.mjs -->
+<style>
+  :root { --bg: #f6f7fb; --card: #fff; --text: #1d2233; --muted: #667; --brand: #6c5ce7; --border: #e2e4ee; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #14161f; --card: #1e2130; --text: #eef0f7; --muted: #9aa; --border: #30344a; } }
+  body { margin: 0; padding: 16px; background: var(--bg); color: var(--text); font: 15px/1.4 system-ui, sans-serif; }
+  h1 { font-size: 1.3rem; margin: 0 0 4px; } p { color: var(--muted); margin: 0 0 12px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; align-items: center; }
+  button, select { font: inherit; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--text); cursor: pointer; min-height: 36px; }
+  button.on { background: var(--brand); color: #fff; border-color: var(--brand); }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: start; }
+  td code { color: var(--muted); font-size: 0.8rem; }
+  .cat { color: var(--brand); font-size: 0.8rem; }
+  @media (max-width: 640px) { td:nth-child(2), th:nth-child(2) { display: none; } }
+</style>
+</head>
+<body>
+<h1>🎧 BrainX — תצוגה מקדימה של צלילים</h1>
+<p>כל הצלילים נוצרים בזמן אמת ב-core/audio.js. בחרו ערכה, השמיעו וריאציות, וייצאו WAV.</p>
+<div class="bar" id="themes"></div>
+<div class="bar">
+  <button id="music">🎵 מוזיקת רקע (12 ש׳)</button>
+  <button id="stop">⏹ עצור</button>
+  <button id="all">▶ השמע הכל ברצף</button>
+</div>
+<table><thead><tr><th>אירוע</th><th>קטגוריה</th><th>וריאציות</th><th>WAV</th></tr></thead><tbody id="rows"></tbody></table>
+<script src="../core/audio.js"></script>
+<script>
+  let theme = AudioManager.getStudio().defaultTheme;
+  const $ = id => document.getElementById(id);
+  function drawThemes() {
+    $('themes').innerHTML = Object.entries(AudioManager.THEMES).map(([id, t]) =>
+      `<button data-theme="${id}" class="${id === theme ? 'on' : ''}">${t.icon} ${t.name}</button>`).join('');
+  }
+  function drawRows() {
+    $('rows').innerHTML = Object.entries(AudioManager.EVENTS).map(([id, e]) => `<tr>
+      <td><b>${e.label}</b><br><code dir="ltr">${id}</code></td>
+      <td class="cat">${AudioManager.CATEGORIES[e.cat]}</td>
+      <td>${[0, 1, 2].map(v => `<button data-play="${id}" data-v="${v}">▶${v + 1}</button>`).join(' ')}</td>
+      <td><button data-wav="${id}">⬇</button></td></tr>`).join('');
+  }
+  // 16-bit PCM WAV encoder
+  function toWav(buf) {
+    const ch = buf.numberOfChannels, len = buf.length, rate = buf.sampleRate;
+    const out = new DataView(new ArrayBuffer(44 + len * ch * 2));
+    const str = (o, s) => [...s].forEach((c, i) => out.setUint8(o + i, c.charCodeAt(0)));
+    str(0, 'RIFF'); out.setUint32(4, 36 + len * ch * 2, true); str(8, 'WAVEfmt ');
+    out.setUint32(16, 16, true); out.setUint16(20, 1, true); out.setUint16(22, ch, true);
+    out.setUint32(24, rate, true); out.setUint32(28, rate * ch * 2, true); out.setUint16(32, ch * 2, true);
+    out.setUint16(34, 16, true); str(36, 'data'); out.setUint32(40, len * ch * 2, true);
+    const data = [...Array(ch)].map((_, c) => buf.getChannelData(c));
+    for (let i = 0, o = 44; i < len; i++) for (let c = 0; c < ch; c++, o += 2) {
+      const x = Math.max(-1, Math.min(1, data[c][i])); out.setInt16(o, x < 0 ? x * 0x8000 : x * 0x7fff, true);
+    }
+    return new Blob([out], { type: 'audio/wav' });
+  }
+  document.addEventListener('click', async e => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.theme) { theme = b.dataset.theme; drawThemes(); AudioManager.preview('correct', 0, theme); }
+    else if (b.dataset.play) AudioManager.preview(b.dataset.play, Number(b.dataset.v), theme);
+    else if (b.dataset.wav) {
+      const buf = await AudioManager.renderOffline(b.dataset.wav, 0, theme);
+      if (!buf) return alert('OfflineAudioContext לא נתמך בדפדפן הזה');
+      const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(toWav(buf)), download: `brainx-${theme}-${b.dataset.wav}.wav` });
+      a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    }
+    else if (b.id === 'music') AudioManager.previewMusic(theme, 12);
+    else if (b.id === 'stop') AudioManager.stopMusic();
+    else if (b.id === 'all') Object.keys(AudioManager.EVENTS).forEach((id, i) => setTimeout(() => AudioManager.preview(id, 0, theme), i * 1100));
+  });
+  drawThemes(); drawRows();
+</script>
+</body>
+</html>

@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
+import { runAudioChecks } from './audio-check.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
@@ -106,7 +107,8 @@ function makeContext() {
 }
 
 // ---------- load the app ----------
-const SCRIPTS = ['version.js', 'core/timers.js', 'core/feedback.js', 'core/game-kit.js', 'core/rewards.js', 'core/cloud.js', 'data.js', 'content-imports.js', 'app.js', 'core/games-extra.js', 'core/classroom.js'];
+// the same classic scripts, in the same order, as index.html (module scripts = Firebase, skipped)
+const SCRIPTS = [...read('index.html').matchAll(/<script\s+src="([^"]+)"><\/script>/g)].map(m => m[1]);
 const failures = [];
 
 function load(ctx) {
@@ -346,6 +348,11 @@ if (/googletagmanager|gtag\(/.test(indexHtml)) failures.push('analytics script i
 if (/wa\.me|972544756518/.test(indexHtml + appSrc)) failures.push('personal phone number / WhatsApp link is back');
 if (/ADMIN_CREDENTIALS|password:\s*'[^']+'/.test(appSrc)) failures.push('hardcoded admin credentials are back in app.js');
 if (/admin-password|admin-username/.test(indexHtml)) failures.push('password login form is back in index.html');
+
+// audio requirements (/game-audio skill): registered events, themes render, timers tick, licensing
+const audio = runAudioChecks();
+failures.push(...audio.failures);
+console.log(`audio: ${audio.summary}`);
 
 if (failures.length) {
   console.log(`\n❌ ${failures.length} problem(s):`);

@@ -325,7 +325,7 @@ const ClassRoom = (() => {
       <div class="class-card class-race-intro">
         <div class="class-title">${esc(current.name)}</div>
         <p>⏱️ יש לך <b>60 שניות</b>. ענו נכון על כמה שיותר תרגילים!</p>
-        <button class="btn-primary class-go" onclick="ClassRoom.start()">⚡ התחל!</button>
+        <button class="btn-primary class-go" onclick="ClassRoom.start()">התחל!</button>
       </div>`;
   }
 

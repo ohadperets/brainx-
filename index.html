@@ -382,7 +382,7 @@
             <div class="feature-name">פיצוץ בלונים</div>
             <div class="feature-desc">לחץ על הבלון הנכון!</div>
           </button>
-          <button class="feature-card" onclick="navigate('game-hangman')" data-tone="rose">
+          <button id="game-hangman-btn" class="feature-card" onclick="navigate('game-hangman')" data-tone="rose">
             <div class="feature-icon">🎯</div>
             <div class="feature-name">תלייה</div>
             <div class="feature-desc">נחש את המילה</div>
@@ -513,7 +513,7 @@
           <div class="race-question" id="race-question"></div>
           <div class="race-options" id="race-options"></div>
           <div id="race-result" class="game-result hidden"></div>
-          <button id="race-start" class="btn-primary" onclick="startRace()">התחל! 🏁</button>
+          <button id="race-start" class="btn-primary" onclick="startRace()">התחל!</button>
         </div>
       </section>
 
@@ -541,7 +541,7 @@
           <input type="number" id="speed-math-input" class="speed-math-input" placeholder="?" autocomplete="off">
           <button class="btn-primary" onclick="checkSpeedMathAnswer()" id="speed-math-submit">✓ בדוק</button>
           <div id="speed-math-result" class="game-result hidden"></div>
-          <button id="speed-math-start" class="btn-primary" onclick="startSpeedMath()">התחל! ⚡</button>
+          <button id="speed-math-start" class="btn-primary" onclick="startSpeedMath()">התחל!</button>
         </div>
       </section>
 

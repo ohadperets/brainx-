@@ -921,6 +921,8 @@ function navigate(screen, subject, skipHistory = false) {
       // Hide Speed Math in non-math subjects
       const speedMathBtn = document.getElementById('game-speed-math-btn');
       if (speedMathBtn) speedMathBtn.style.display = currentSubject === 'math' ? '' : 'none';
+      const hangmanBtn = document.getElementById('game-hangman-btn');
+      if (hangmanBtn) hangmanBtn.style.display = currentSubject === 'math' ? 'none' : '';
       // Games are shown only when the current grade has content for them
       // (grade 3 has no spelling list, word problems, or fill-blank sources for English/Math).
       const gd = getData();
@@ -2288,6 +2290,7 @@ function initRace() {
   document.getElementById('race-score').textContent = '0';
   document.getElementById('race-timer').textContent = '30';
   document.getElementById('race-question').textContent = 'לחץ "התחל" כדי להתחיל!';
+  document.getElementById('race-question').style.direction = 'rtl';
   document.getElementById('race-options').innerHTML = '';
   document.getElementById('race-result').classList.add('hidden');
   document.getElementById('race-start').classList.remove('hidden');
@@ -2587,6 +2590,7 @@ function initSpeedMath() {
   document.getElementById('speed-math-correct').textContent = '0';
   document.getElementById('speed-math-wrong').textContent = '0';
   document.getElementById('speed-math-problem').textContent = 'לחץ "התחל" כדי להתחיל!';
+  document.getElementById('speed-math-problem').style.direction = 'rtl';
   document.getElementById('speed-math-input').value = '';
   document.getElementById('speed-math-input').style.display = 'none';
   document.getElementById('speed-math-submit').style.display = 'none';
@@ -6524,7 +6528,7 @@ const hasItems = arr => Array.isArray(arr) && arr.length > 0;
 const GAME_REGISTRY = [
   { route: 'quiz', title: 'חידון', icon: '❓', tone: 'blue', subjects: ALL_SUBJECTS, has: (d, s) => s === 'math' || hasItems(d[s]?.quiz) },
   { route: 'balloon-pop', title: 'פיצוץ בלונים', icon: '🎈', tone: 'rose', subjects: ALL_SUBJECTS, has: (d, s) => hasItems(d[s]?.flashcards) },
-  { route: 'game-hangman', title: 'תלייה', icon: '🎯', tone: 'orange', subjects: ALL_SUBJECTS, has: (d, s) => hasItems(d.hangman?.[s]) },
+  { route: 'game-hangman', title: 'תלייה', icon: '🎯', tone: 'orange', subjects: ['hebrew', 'english'], has: (d, s) => hasItems(d.hangman?.[s]) },
   { route: 'game-memory', title: 'זיכרון', icon: '🧠', tone: 'green', subjects: ALL_SUBJECTS, has: (d, s) => hasItems(d.memory?.[s]) },
   { route: 'game-race', title: 'מרוץ ידע', icon: '🏎️', tone: 'blue', subjects: ALL_SUBJECTS, has: (d, s) => s === 'math' || hasItems(d[s]?.quiz) },
   { route: 'game-fill-blank', title: 'השלם את החסר', icon: '✏️', tone: 'teal', subjects: ALL_SUBJECTS, has: (d, s) => hasItems(getFillBlankSource(s)) },

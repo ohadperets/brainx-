@@ -1,14 +1,14 @@
 name: Android build
 
 # Builds the BrainX Android app (Capacitor) in the cloud — no local Gradle download needed.
-# - push to the "android-app" branch, or run manually (Actions → Android build → Run workflow)
+# - push to "main" (same code as the website) or "android-app", or run manually (Actions → Android build → Run workflow)
 # - output: debug APK as a build artifact (14 days)
 # - never touches the live website
 # (Firebase Hosting can't serve .apk files on the free Spark plan; Firebase App Distribution is the
 #  free option for emailing test builds — see ANDROID.md)
 on:
   push:
-    branches: [android-app]
+    branches: [main, android-app]
   workflow_dispatch:
 
 jobs:

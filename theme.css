@@ -630,3 +630,8 @@ button.daily-challenge-card { width: 100%; font: inherit; text-align: start; }
 .main-content { display: flex; flex-direction: column; }
 .main-content > .screen.active { flex: 1 0 auto; }
 .app-version-footer { margin-top: auto; flex-shrink: 0; font-size: 0.6rem; padding: 10px 0 4px; opacity: .7; letter-spacing: .02em; }
+
+/* header (RTL): preferences group on the right, title in the middle, back button on the left */
+.app-header .header-right { order: 1; }
+.app-header .header-logo { order: 2; }
+.app-header .btn-back { order: 3; }

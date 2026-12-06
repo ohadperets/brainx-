@@ -11,7 +11,7 @@
  * Routes: class (hub + join), class-create, class-admin, class-race
  */
 const ClassRoom = (() => {
-  const CODE_CHARS = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // no 0/O/1/I
+  const CODE_CHARS = '0123456789'; // 6-digit numeric codes (1,000,000 combinations; uniqueness checked on create)
   const RACE_SECONDS = 60;
   const GAME = 'math-race-60';
   const OWNED_KEY = 'brainx-classes-owned';
@@ -75,8 +75,8 @@ const ClassRoom = (() => {
       <div class="class-card">
         <div class="class-title">🏆 הצטרפות לתחרות</div>
         <p class="muted">הכנס את הקוד שקיבלת מהמורה</p>
-        <input id="class-code-input" class="text-input class-code-input" maxlength="7" placeholder="ABC123"
-               autocomplete="off" autocapitalize="characters" dir="ltr" inputmode="text">
+        <input id="class-code-input" class="text-input class-code-input" maxlength="6" placeholder="123456"
+               autocomplete="off" dir="ltr" inputmode="numeric" pattern="[0-9]*">
         <button class="btn-primary" onclick="ClassRoom.lookup()">המשך</button>
         <div id="class-join-msg" class="class-msg" role="status"></div>
       </div>
@@ -99,7 +99,7 @@ const ClassRoom = (() => {
   async function lookup(codeArg) {
     const msg = el('class-join-msg');
     const code = normCode(codeArg || (el('class-code-input') || {}).value);
-    if (code.length !== 6) { if (msg) msg.textContent = 'הקוד צריך להיות באורך 6 תווים'; return; }
+    if (code.length !== 6) { if (msg) msg.textContent = 'הקוד צריך להיות 6 ספרות'; return; }
     if (msg) msg.textContent = 'מחפשים…';
     if (!(await waitCloud())) { if (msg) msg.textContent = cloudProblem(); return; }
     try {
@@ -204,7 +204,7 @@ const ClassRoom = (() => {
     if (name.length < 2) { if (msg) msg.textContent = 'תנו לכיתה שם'; return; }
     if (msg) msg.textContent = 'יוצרים…';
     if (!(await waitCloud())) { if (msg) msg.textContent = cloudProblem(); return; }
-    for (let attempt = 0; attempt < 5; attempt++) {
+    for (let attempt = 0; attempt < 10; attempt++) {  // retry on the rare collision with an existing class
       const code = newCode();
       try {
         const exists = await window.firebaseGetDoc(classRef(code));

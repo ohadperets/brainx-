@@ -272,13 +272,14 @@ describe('class competitions: classes/{code}', () => {
       { ...member(extra), joinedAt: Timestamp.fromMillis(1700000000000), updatedAt: Timestamp.now() });
   });
 
-  test('a device can create a class it owns; not for someone else, not with a bad code or junk', async () => {
-    await assertSucceeds(setDoc(doc(kid('teacher'), 'classes/XYZ789'), classDoc('teacher')));
-    await assertFails(setDoc(doc(kid('teacher'), 'classes/XYZ788'), classDoc('someone-else')));
-    await assertFails(setDoc(doc(kid('teacher'), 'classes/abc123'), classDoc('teacher')));
-    await assertFails(setDoc(doc(kid('teacher'), 'classes/XYZ787'), classDoc('teacher', { grade: 5 })));
-    await assertFails(setDoc(doc(kid('teacher'), 'classes/XYZ786'), classDoc('teacher', { isAdmin: true })));
-    await assertFails(setDoc(doc(nobody(), 'classes/XYZ785'), classDoc('teacher')));
+  test('a device can create a class it owns (6-digit code); not for someone else, not with a bad code or junk', async () => {
+    await assertSucceeds(setDoc(doc(kid('teacher'), 'classes/482913'), classDoc('teacher')));
+    await assertFails(setDoc(doc(kid('teacher'), 'classes/482914'), classDoc('someone-else')));
+    await assertFails(setDoc(doc(kid('teacher'), 'classes/XYZ789'), classDoc('teacher')));   // letters: no longer for new classes
+    await assertFails(setDoc(doc(kid('teacher'), 'classes/48291'), classDoc('teacher')));    // 5 digits
+    await assertFails(setDoc(doc(kid('teacher'), 'classes/482915'), classDoc('teacher', { grade: 5 })));
+    await assertFails(setDoc(doc(kid('teacher'), 'classes/482916'), classDoc('teacher', { isAdmin: true })));
+    await assertFails(setDoc(doc(nobody(), 'classes/482917'), classDoc('teacher')));
   });
 
   test('students read a class by exact code but cannot list or search classes', async () => {

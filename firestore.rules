@@ -137,7 +137,7 @@ service cloud.firestore {
     }
 
     // ---------- class competitions (core/classroom.js) ----------
-    // A device creates a class (it becomes the owner). Students join with the 6-character code:
+    // A device creates a class (it becomes the owner). Students join with the 6-digit code:
     // they can read the class by its exact code (no listing/searching), and write ONLY their own member doc
     // while the class is open. Members and scores are readable only by the class owner (and each student's own doc).
     function classOwner(code) {
@@ -145,7 +145,7 @@ service cloud.firestore {
     }
     match /classes/{code} {
       function validClass(d) {
-        return code.matches('^[A-HJ-NP-Z2-9]{6}$')
+        return code.matches('^[0-9]{6}$')   // new classes: 6-digit codes (older letter codes keep working)
           && d.keys().hasOnly(['ownerUid', 'name', 'grade', 'game', 'open', 'createdAt'])
           && d.ownerUid == request.auth.uid
           && isStr(d.name, 40)

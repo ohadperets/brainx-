@@ -280,6 +280,9 @@ describe('class competitions: classes/{code}', () => {
     await assertFails(setDoc(doc(kid('teacher'), 'classes/482915'), classDoc('teacher', { grade: 5 })));
     await assertFails(setDoc(doc(kid('teacher'), 'classes/482916'), classDoc('teacher', { isAdmin: true })));
     await assertFails(setDoc(doc(nobody(), 'classes/482917'), classDoc('teacher')));
+    await assertSucceeds(setDoc(doc(kid('teacher'), 'classes/482918'), classDoc('teacher', { game: 'hebrew-race-60' })));
+    await assertSucceeds(setDoc(doc(kid('teacher'), 'classes/482919'), classDoc('teacher', { game: 'english-race-60' })));
+    await assertFails(setDoc(doc(kid('teacher'), 'classes/482920'), classDoc('teacher', { game: 'chess' })));
   });
 
   test('students read a class by exact code but cannot list or search classes', async () => {

@@ -648,3 +648,5 @@ button.daily-challenge-card { width: 100%; font: inherit; text-align: start; }
   .app-header .btn-header-icon, .app-header .btn-back { width: 36px !important; height: 36px !important; font-size: 1rem; }
   .app-header .header-logo { max-width: calc(100vw - 2 * 128px); }
 }
+
+.class-subject-sel { grid-template-columns: repeat(3, 1fr); }

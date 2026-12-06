@@ -13,7 +13,15 @@
 const ClassRoom = (() => {
   const CODE_CHARS = '0123456789'; // 6-digit numeric codes (1,000,000 combinations; uniqueness checked on create)
   const RACE_SECONDS = 60;
-  const GAME = 'math-race-60';
+  // the teacher picks the subject; each is a 60-second race of questions for the class's grade
+  const SUBJECTS = {
+    math: { game: 'math-race-60', label: 'חשבון', icon: '🔢', title: 'מרוץ חשבון', unit: 'תרגילים' },
+    hebrew: { game: 'hebrew-race-60', label: 'עברית', icon: '📖', title: 'מרוץ עברית', unit: 'שאלות' },
+    english: { game: 'english-race-60', label: 'אנגלית', icon: '🔤', title: 'מרוץ אנגלית', unit: 'שאלות' },
+  };
+  const subjectOf = (game) => Object.keys(SUBJECTS).find((k) => SUBJECTS[k].game === game) || 'math';
+  const subj = (c) => SUBJECTS[subjectOf(c && c.game)];
+  function setHeader(t) { const h = document.getElementById('header-title'); if (h) h.textContent = t; }
   const OWNED_KEY = 'brainx-classes-owned';
   const esc = (s) => (typeof escapeText === 'function' ? escapeText(String(s ?? '')) :
     String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])));
@@ -83,14 +91,14 @@ const ClassRoom = (() => {
       <div id="class-join-step"></div>
       ${joined.length ? `<div class="class-card"><div class="class-subtitle">התחרויות שלי</div>
         ${joined.map((c) => `<button class="class-row" onclick="ClassRoom.lookup('${esc(c.code)}')">
-          <span>${esc(c.name)}</span><span class="muted">${esc(gradeName(c.grade))} · ${esc(c.code)}</span></button>`).join('')}
+          <span>${subj(c).icon} ${esc(c.name)}</span><span class="muted">${esc(gradeName(c.grade))} · ${esc(c.code)}</span></button>`).join('')}
       </div>` : ''}
       <div class="class-card">
         <div class="class-subtitle">👩‍🏫 למורים</div>
         <p class="muted">צרו כיתה, שתפו את הקוד, וראו את התוצאות של כל התלמידים.</p>
         <button class="btn-secondary" onclick="navigate('class-create')">➕ יצירת כיתה</button>
         ${owned.map((c) => `<button class="class-row" onclick="ClassRoom.openAdmin('${esc(c.code)}')">
-          <span>${esc(c.name)}</span><span class="muted">${esc(gradeName(c.grade))} · ${esc(c.code)}</span></button>`).join('')}
+          <span>${subj(c).icon} ${esc(c.name)}</span><span class="muted">${esc(gradeName(c.grade))} · ${esc(c.code)}</span></button>`).join('')}
       </div>`;
     const input = el('class-code-input');
     if (input) input.addEventListener('keydown', (e) => { if (e.key === 'Enter') lookup(); });
@@ -107,14 +115,14 @@ const ClassRoom = (() => {
       if (!snap.exists()) { if (msg) msg.textContent = 'לא מצאנו כיתה עם הקוד הזה'; return; }
       const c = snap.data();
       if (!c.open) { if (msg) msg.textContent = 'התחרות בכיתה הזו סגורה כרגע'; return; }
-      pendingJoin = { code, name: c.name, grade: c.grade, open: c.open };
+      pendingJoin = { code, name: c.name, grade: c.grade, open: c.open, game: c.game };
       const mine = await window.firebaseGetDoc(memberRef(code, window.firebaseUid)).catch(() => null);
       const prevName = mine && mine.exists() ? mine.data().name : (typeof profile !== 'undefined' && profile ? profile.name : '');
       if (msg) msg.textContent = '';
       el('class-join-step').innerHTML = `
         <div class="class-card class-join">
           <div class="class-title">${esc(c.name)}</div>
-          <p class="muted">${esc(gradeName(c.grade))} · מרוץ חשבון של 60 שניות</p>
+          <p class="muted">${subj(c).icon} ${esc(subj(c).title)} · ${esc(gradeName(c.grade))} · 60 שניות</p>
           <label class="class-label" for="class-name-input">איך המורה יראה אותך?</label>
           <input id="class-name-input" class="text-input" maxlength="24" value="${esc(prevName)}" placeholder="שם פרטי ואות משפחה">
           <p class="muted small">השם והתוצאות נשלחים רק למי שיצר את הכיתה.</p>
@@ -136,7 +144,7 @@ const ClassRoom = (() => {
     try {
       await saveMember(pendingJoin.code, { name });
       current = pendingJoin;
-      remember(joinedKey(), { code: current.code, name: current.name, grade: current.grade, at: Date.now() });
+      remember(joinedKey(), { code: current.code, name: current.name, grade: current.grade, game: current.game, at: Date.now() });
       navigate('class-race');
     } catch (e) {
       console.warn('class join', e);
@@ -180,16 +188,24 @@ const ClassRoom = (() => {
       <div class="class-card">
         <div class="class-title">👩‍🏫 כיתה חדשה</div>
         <label class="class-label" for="class-new-name">שם הכיתה</label>
-        <input id="class-new-name" class="text-input" maxlength="40" placeholder="למשל: ו׳2 – תחרות חשבון">
+        <input id="class-new-name" class="text-input" maxlength="40" placeholder="למשל: ו׳2 – תחרות">
+        <label class="class-label">מקצוע</label>
+        <div class="grade-selector class-subject-sel" id="class-subject-sel">
+          ${Object.entries(SUBJECTS).map(([k, v], i) => `<button class="grade-option ${i === 0 ? 'selected' : ''}" data-subject="${k}" onclick="ClassRoom.pickSubject(this)"><span class="grade-icon">${v.icon}</span><span class="grade-label">${v.label}</span></button>`).join('')}
+        </div>
         <label class="class-label">כיתה</label>
         <div class="grade-selector" id="class-grade-sel">
           <button class="grade-option ${g === 3 ? 'selected' : ''}" data-grade="3" onclick="ClassRoom.pickGrade(this)"><span class="grade-icon">📙</span><span class="grade-label">כיתה ג׳</span></button>
           <button class="grade-option ${g === 6 ? 'selected' : ''}" data-grade="6" onclick="ClassRoom.pickGrade(this)"><span class="grade-icon">📕</span><span class="grade-label">כיתה ו׳</span></button>
         </div>
-        <p class="muted small">המשחק: מרוץ חשבון של 60 שניות בהתאם לכיתה. הכיתה מנוהלת מהמכשיר הזה בלבד.</p>
+        <p class="muted small">מרוץ של 60 שניות בשאלות המתאימות לכיתה. הכיתה מנוהלת מהמכשיר הזה בלבד.</p>
         <button class="btn-primary" onclick="ClassRoom.create()">צור כיתה וקבל קוד</button>
         <div id="class-create-msg" class="class-msg" role="status"></div>
       </div>`;
+  }
+  function pickSubject(btn) {
+    document.querySelectorAll('#class-subject-sel .grade-option').forEach((b) => b.classList.remove('selected'));
+    btn.classList.add('selected');
   }
   function pickGrade(btn) {
     document.querySelectorAll('#class-grade-sel .grade-option').forEach((b) => b.classList.remove('selected'));
@@ -201,6 +217,8 @@ const ClassRoom = (() => {
     const name = ((el('class-new-name') || {}).value || '').trim().slice(0, 40);
     const sel = document.querySelector('#class-grade-sel .grade-option.selected');
     const grade = sel ? Number(sel.dataset.grade) : 3;
+    const ssel = document.querySelector('#class-subject-sel .grade-option.selected');
+    const game = SUBJECTS[(ssel && ssel.dataset.subject) || 'math'].game;
     if (name.length < 2) { if (msg) msg.textContent = 'תנו לכיתה שם'; return; }
     if (msg) msg.textContent = 'יוצרים…';
     if (!(await waitCloud())) { if (msg) msg.textContent = cloudProblem(); return; }
@@ -210,10 +228,10 @@ const ClassRoom = (() => {
         const exists = await window.firebaseGetDoc(classRef(code));
         if (exists.exists()) continue;
         await window.firebaseSetDoc(classRef(code), {
-          ownerUid: window.firebaseUid, name, grade, game: GAME, open: true, createdAt: window.firebaseServerTimestamp(),
+          ownerUid: window.firebaseUid, name, grade, game, open: true, createdAt: window.firebaseServerTimestamp(),
         });
-        remember(OWNED_KEY, { code, name, grade, at: Date.now() });
-        current = { code, name, grade, open: true };
+        remember(OWNED_KEY, { code, name, grade, game, at: Date.now() });
+        current = { code, name, grade, game, open: true };
         navigate('class-admin');
         return;
       } catch (e) {
@@ -249,7 +267,7 @@ const ClassRoom = (() => {
       if (!snap.exists()) { box.innerHTML = '<div class="class-card class-empty">הכיתה נמחקה.</div>'; return; }
       c = snap.data();
       if (c.ownerUid !== window.firebaseUid) { box.innerHTML = '<div class="class-card class-empty">רק מי שיצר את הכיתה יכול לראות את התוצאות.</div>'; return; }
-      current = { code: current.code, name: c.name, grade: c.grade, open: c.open };
+      current = { code: current.code, name: c.name, grade: c.grade, game: c.game, open: c.open };
       const ms = await window.firebaseGetDocs(membersCol(current.code));
       ms.forEach((d) => members.push(d.data()));
     } catch (e) {
@@ -263,7 +281,7 @@ const ClassRoom = (() => {
     const medal = (i) => ['🥇', '🥈', '🥉'][i] || String(i + 1);
     box.innerHTML = `
       <div class="class-card class-code-card">
-        <div class="class-subtitle">${esc(c.name)} · ${esc(gradeName(c.grade))}</div>
+        <div class="class-subtitle">${subj(c).icon} ${esc(c.name)} · ${esc(subj(c).label)} · ${esc(gradeName(c.grade))}</div>
         <div class="class-code" dir="ltr">${esc(current.code)}</div>
         <p class="muted small">התלמידים נכנסים ל״תחרות כיתתית״ ומקלידים את הקוד</p>
         <div class="class-actions">
@@ -289,7 +307,7 @@ const ClassRoom = (() => {
 
   async function share() {
     if (!current) return;
-    const text = `הצטרפו לתחרות החשבון "${current.name}" ב-BrainX! קוד הכיתה: ${current.code}`;
+    const text = `הצטרפו ל${subj(current).title} "${current.name}" ב-BrainX! קוד הכיתה: ${current.code}`;
     try {
       if (navigator.share) await navigator.share({ text });
       else { await navigator.clipboard.writeText(text); alertToast('הקוד הועתק'); }
@@ -321,10 +339,12 @@ const ClassRoom = (() => {
     if (!box) return;
     stopRace();
     if (!current) { box.innerHTML = '<div class="class-card class-empty">הצטרפו לכיתה עם קוד כדי להתחיל.</div>'; return; }
+    setHeader(subj(current).title);
     box.innerHTML = `
       <div class="class-card class-race-intro">
         <div class="class-title">${esc(current.name)}</div>
-        <p>⏱️ יש לך <b>60 שניות</b>. ענו נכון על כמה שיותר תרגילים!</p>
+        <p>${subj(current).icon} ${esc(subj(current).title)}</p>
+        <p>⏱️ יש לך <b>60 שניות</b>. ענו נכון על כמה שיותר ${esc(subj(current).unit)}!</p>
         <button class="btn-primary class-go" onclick="ClassRoom.start()">התחל!</button>
       </div>`;
   }
@@ -337,7 +357,7 @@ const ClassRoom = (() => {
       <div class="class-race-top"><span class="class-timer" id="class-timer">⏱️ ${RACE_SECONDS}</span>
         <span class="class-score">✅ <b id="class-correct">0</b> · ❌ <b id="class-wrong">0</b></span></div>
       <div class="class-race-bar"><div id="class-race-fill" style="width:100%"></div></div>
-      <div class="quiz-question class-question" id="class-q" dir="ltr"></div>
+      <div class="quiz-question class-question" id="class-q" dir="auto"></div>
       <div class="options-grid class-options" id="class-opts"></div>`;
     nextQuestion();
     race.timer = (typeof T !== 'undefined' ? T.every : setInterval)(() => {
@@ -350,14 +370,28 @@ const ClassRoom = (() => {
     }, 1000);
   }
 
+  // a shuffled batch for the class's subject + grade (Hebrew/English: the grade's quiz bank, answers shuffled)
+  function questionBatch() {
+    const key = subjectOf(current.game);
+    if (key === 'math') return generateMathQuestions(current.grade, 20);
+    const data = current.grade === 6 ? APP_DATA_GRADE6 : APP_DATA_GRADE3;
+    const bank = ((data[key] || {}).quiz || []).filter((q) => q && Array.isArray(q.options) && q.options.length >= 2);
+    if (!bank.length) return generateMathQuestions(current.grade, 20);
+    const mix = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    return mix(bank.slice()).map((q) => {
+      const order = mix(q.options.map((_, i) => i));
+      return { question: q.question, options: order.map((i) => q.options[i]), correct: order.indexOf(q.correct) };
+    });
+  }
+
   function nextQuestion() {
     if (!race || race.over) return;
-    if (!race.queue.length) race.queue = generateMathQuestions(current.grade, 20);
+    if (!race.queue.length) race.queue = questionBatch();
     race.q = race.queue.shift();
     race.locked = false;
     el('class-q').textContent = race.q.question;
     el('class-opts').innerHTML = race.q.options.map((o, i) =>
-      `<button class="quiz-option" onclick="ClassRoom.answer(${i}, this)" dir="ltr">${esc(o)}</button>`).join('');
+      `<button class="quiz-option" onclick="ClassRoom.answer(${i}, this)" dir="auto">${esc(o)}</button>`).join('');
   }
 
   function answer(i, btn) {
@@ -384,7 +418,7 @@ const ClassRoom = (() => {
     const result = { correct: race.correct, wrong: race.wrong };
     const box = el('class-race');
     box.innerHTML = `<div class="class-card class-result"><div class="class-big">🎉</div>
-      <div class="class-title">ענית נכון על ${result.correct} תרגילים!</div>
+      <div class="class-title">ענית נכון על ${result.correct} ${esc(subj(current).unit)}!</div>
       <p class="muted">שגיאות: ${result.wrong}</p><p id="class-send" class="muted">שולחים את התוצאה למורה…</p></div>`;
     if (typeof playSound === 'function') playSound('win');
     let doc = null;
@@ -409,5 +443,5 @@ const ClassRoom = (() => {
   }
 
   return { showHub, lookup, join, showCreate, pickGrade, create, openAdmin, showAdmin, refresh: refreshAdmin,
-           share, toggleOpen, remove, showRace, start, answer, stop: stopRace, _normCode: normCode, _newCode: newCode };
+           share, toggleOpen, remove, showRace, start, answer, stop: stopRace, pickSubject, _normCode: normCode, _newCode: newCode };
 })();

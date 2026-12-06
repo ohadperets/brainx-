@@ -114,7 +114,7 @@ service cloud.firestore {
           && d.ownerUid == request.auth.uid
           && isStr(d.name, 40)
           && d.grade in [3, 6]
-          && d.game == 'math-race-60'
+          && d.game in ['math-race-60', 'hebrew-race-60', 'english-race-60']
           && d.open is bool
           && d.createdAt == request.time;
       }

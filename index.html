@@ -220,25 +220,27 @@
           </div>
         </button>
 
-        <!-- Daily challenge -->
-        <button id="home-daily-card" class="home-card home-card-daily" onclick="navigate('daily-challenge')">
-          <span class="home-card-icon">🎯</span>
-          <span class="home-card-text">
-            <span class="home-card-title">אתגר יומי</span>
-            <span class="home-card-sub" id="home-daily-sub">5 שאלות מכל המקצועות · XP כפול</span>
-          </span>
-          <span class="home-card-arrow">←</span>
-        </button>
+        <div class="home-quick">
+          <!-- Daily challenge -->
+          <button id="home-daily-card" class="home-card home-card-daily" onclick="navigate('daily-challenge')">
+            <span class="home-card-icon">🎯</span>
+            <span class="home-card-text">
+              <span class="home-card-title">אתגר יומי</span>
+              <span class="home-card-sub" id="home-daily-sub">5 שאלות מכל המקצועות · XP כפול</span>
+            </span>
+            <span class="home-card-arrow">←</span>
+          </button>
 
-        <!-- Class competition -->
-        <button id="home-class-card" class="home-card home-card-class" onclick="navigate('class')">
-          <span class="home-card-icon">🏆</span>
-          <span class="home-card-text">
-            <span class="home-card-title">תחרות כיתתית</span>
-            <span class="home-card-sub">הצטרפות עם קוד מהמורה · או יצירת כיתה</span>
-          </span>
-          <span class="home-card-arrow">←</span>
-        </button>
+          <!-- Class competition -->
+          <button id="home-class-card" class="home-card home-card-class" onclick="navigate('class')">
+            <span class="home-card-icon">🏆</span>
+            <span class="home-card-text">
+              <span class="home-card-title">תחרות כיתתית</span>
+              <span class="home-card-sub">קוד מהמורה או כיתה חדשה</span>
+            </span>
+            <span class="home-card-arrow">←</span>
+          </button>
+        </div>
 
         <!-- Continue last game -->
         <button id="home-continue-card" class="home-card home-card-continue hidden" onclick="continueLastGame()">

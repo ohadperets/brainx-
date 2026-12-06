@@ -485,3 +485,42 @@ button.daily-challenge-card { width: 100%; font: inherit; text-align: start; }
 }
 .app-header { height: calc(var(--header-height) + var(--sai-top)); padding-top: var(--sai-top); }
 .bottom-nav { height: calc(var(--nav-height) + var(--sai-bottom)); padding-bottom: var(--sai-bottom); }
+
+/* ---------- class competition (core/classroom.js) ---------- */
+.class-wrap { display: flex; flex-direction: column; gap: 14px; padding: 16px; max-width: 720px; margin: 0 auto; }
+.class-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-xl, 20px); padding: 18px; display: flex; flex-direction: column; gap: 10px; box-shadow: var(--e1, none); }
+.class-empty { align-items: center; text-align: center; color: var(--text-2); font-size: 1rem; }
+.class-title { font-size: 1.25rem; font-weight: 700; color: var(--text); }
+.class-subtitle { font-weight: 700; color: var(--text); display: flex; justify-content: space-between; align-items: center; }
+.class-label { font-weight: 600; color: var(--text); margin-top: 4px; }
+.class-msg { min-height: 1.2em; color: var(--danger, #d64545); font-size: .95rem; }
+.class-code-input { text-align: center; font-size: 1.6rem; letter-spacing: .35em; font-weight: 700; text-transform: uppercase; }
+.class-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; width: 100%; padding: 12px 14px; border-radius: var(--r-md, 12px); border: 1px solid var(--border); background: var(--surface-2, var(--bg)); color: var(--text); font: inherit; cursor: pointer; text-align: start; }
+.class-code-card { align-items: center; text-align: center; }
+.class-code { font-size: 2.6rem; font-weight: 800; letter-spacing: .3em; color: var(--brand); padding: 6px 14px; border: 2px dashed var(--brand); border-radius: var(--r-md, 12px); }
+.class-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.class-actions > button { flex: 1 1 140px; }
+.class-status { font-weight: 600; font-size: .95rem; }
+.class-status.is-open { color: var(--success, #1f9d55); }
+.class-status.is-closed { color: var(--text-3, #8a93a3); }
+.class-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.class-stats > div { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md, 12px); padding: 12px; text-align: center; display: flex; flex-direction: column; }
+.class-stats b { font-size: 1.5rem; color: var(--brand); }
+.class-stats span { font-size: .85rem; color: var(--text-2); }
+.class-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.class-table th, .class-table td { padding: 9px 6px; border-bottom: 1px solid var(--border); text-align: start; }
+.class-table th { color: var(--text-2); font-weight: 600; font-size: .85rem; }
+.class-av { margin-inline-end: 6px; }
+.class-refresh { background: none; border: none; font-size: 1.1rem; cursor: pointer; }
+.class-delete { align-self: center; color: var(--danger, #d64545); background: none; border: none; font: inherit; cursor: pointer; padding: 10px; }
+.class-race-top { display: flex; justify-content: space-between; align-items: center; font-size: 1.15rem; font-weight: 700; }
+.class-timer { color: var(--brand); font-size: 1.4rem; }
+.class-race-bar { height: 8px; background: var(--border); border-radius: 99px; overflow: hidden; }
+.class-race-bar > div { height: 100%; background: var(--brand); transition: width 1s linear; }
+.class-question { font-size: 2rem; font-weight: 800; text-align: center; padding: 18px; }
+.class-options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.class-options .quiz-option { font-size: 1.4rem; font-weight: 700; min-height: 64px; }
+.class-race-intro, .class-result { align-items: center; text-align: center; }
+.class-go { font-size: 1.2rem; min-width: 60%; }
+.class-big { font-size: 3rem; }
+.small { font-size: .85rem; }

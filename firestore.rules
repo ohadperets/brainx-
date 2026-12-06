@@ -136,6 +136,62 @@ service cloud.firestore {
         && isCount(request.resource.data.gamesPlayed);
     }
 
+    // ---------- class competitions (core/classroom.js) ----------
+    // A device creates a class (it becomes the owner). Students join with the 6-character code:
+    // they can read the class by its exact code (no listing/searching), and write ONLY their own member doc
+    // while the class is open. Members and scores are readable only by the class owner (and each student's own doc).
+    function classOwner(code) {
+      return signedIn() && get(/databases/$(database)/documents/classes/$(code)).data.ownerUid == request.auth.uid;
+    }
+    match /classes/{code} {
+      function validClass(d) {
+        return code.matches('^[A-HJ-NP-Z2-9]{6}$')
+          && d.keys().hasOnly(['ownerUid', 'name', 'grade', 'game', 'open', 'createdAt'])
+          && d.ownerUid == request.auth.uid
+          && isStr(d.name, 40)
+          && d.grade in [3, 6]
+          && d.game == 'math-race-60'
+          && d.open is bool
+          && d.createdAt == request.time;
+      }
+      allow get: if signedIn();
+      allow list: if false;
+      allow create: if signedIn() && validClass(request.resource.data);
+      allow update: if signedIn() && resource.data.ownerUid == request.auth.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['open', 'name'])
+        && request.resource.data.open is bool && isStr(request.resource.data.name, 40);
+      allow delete: if signedIn() && resource.data.ownerUid == request.auth.uid;
+
+      match /members/{uid} {
+        function cls() { return get(/databases/$(database)/documents/classes/$(code)).data; }
+        function score(v) { return v is int && v >= 0 && v <= 300; }
+        function validMember(d) {
+          return d.keys().hasOnly(['name', 'avatar', 'grade', 'best', 'last', 'attempts', 'correct', 'wrong', 'joinedAt', 'updatedAt'])
+            && isStr(d.name, 24) && isStr(d.avatar, 16)
+            && d.grade == cls().grade
+            && score(d.best) && score(d.last) && score(d.correct) && score(d.wrong)
+            && d.attempts is int && d.attempts >= 0 && d.attempts <= 10000
+            && d.best >= d.last && d.best == d.correct
+            && d.updatedAt == request.time;
+        }
+        function isSelf() { return signedIn() && request.auth.uid == uid; }
+
+        allow get: if isSelf() || classOwner(code);
+        allow list: if classOwner(code);
+        allow create: if isSelf() && exists(/databases/$(database)/documents/classes/$(code)) && cls().open == true
+          && validMember(request.resource.data)
+          && request.resource.data.joinedAt == request.time
+          && request.resource.data.attempts <= 1;
+        allow update: if isSelf() && cls().open == true
+          && validMember(request.resource.data)
+          && request.resource.data.joinedAt == resource.data.joinedAt
+          && request.resource.data.best >= resource.data.best
+          && (request.resource.data.attempts == resource.data.attempts
+              || request.resource.data.attempts == resource.data.attempts + 1);
+        allow delete: if isSelf() || classOwner(code);
+      }
+    }
+
     // ---------- everything else is closed ----------
     match /{document=**} {
       allow read, write: if false;

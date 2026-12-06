@@ -213,6 +213,16 @@
           <span class="home-card-arrow">←</span>
         </button>
 
+        <!-- Class competition -->
+        <button id="home-class-card" class="home-card home-card-class" onclick="navigate('class')">
+          <span class="home-card-icon">🏆</span>
+          <span class="home-card-text">
+            <span class="home-card-title">תחרות כיתתית</span>
+            <span class="home-card-sub">הצטרפות עם קוד מהמורה · או יצירת כיתה</span>
+          </span>
+          <span class="home-card-arrow">←</span>
+        </button>
+
         <!-- Continue last game -->
         <button id="home-continue-card" class="home-card home-card-continue hidden" onclick="continueLastGame()">
           <span class="home-card-icon" id="home-continue-icon">▶️</span>
@@ -565,6 +575,12 @@
           <div id="spelling-result" class="game-result hidden"></div>
         </div>
       </section>
+
+      <!-- Class competition screens (core/classroom.js) -->
+      <section id="screen-class" class="screen"><div id="class-hub" class="class-wrap"></div></section>
+      <section id="screen-class-create" class="screen"><div id="class-create" class="class-wrap"></div></section>
+      <section id="screen-class-admin" class="screen"><div id="class-admin" class="class-wrap"></div></section>
+      <section id="screen-class-race" class="screen"><div id="class-race" class="class-wrap"></div></section>
 
       <!-- Daily Challenge Screen -->
       <section id="screen-daily-challenge" class="screen">
@@ -1589,5 +1605,6 @@
   <script src="content-imports.js"></script>
   <script src="app.js"></script>
   <script src="core/games-extra.js"></script>
+  <script src="core/classroom.js"></script>
 </body>
 </html>

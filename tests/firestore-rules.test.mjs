@@ -259,6 +259,97 @@ describe('legacy collections users/ and progress/', () => {
 });
 
 // =====================================================================
+describe('class competitions: classes/{code}', () => {
+  const classDoc = (owner, extra = {}) => ({ ownerUid: owner, name: 'ו׳2 חשבון', grade: 6, game: 'math-race-60', open: true,
+    createdAt: serverTimestamp(), ...extra });
+  const member = (extra = {}) => ({ name: 'נועה כ.', avatar: '🦊', grade: 6, best: 0, last: 0, attempts: 0, correct: 0, wrong: 0,
+    joinedAt: serverTimestamp(), updatedAt: serverTimestamp(), ...extra });
+  const seedClass = (open = true) => env.withSecurityRulesDisabled(async (ctx) => {
+    await setDoc(doc(ctx.firestore(), 'classes/ABC234'), { ...classDoc('teacher', { open }), createdAt: Timestamp.now() });
+  });
+  const seedMember = (uid, extra = {}) => env.withSecurityRulesDisabled(async (ctx) => {
+    await setDoc(doc(ctx.firestore(), `classes/ABC234/members/${uid}`),
+      { ...member(extra), joinedAt: Timestamp.fromMillis(1700000000000), updatedAt: Timestamp.now() });
+  });
+
+  test('a device can create a class it owns; not for someone else, not with a bad code or junk', async () => {
+    await assertSucceeds(setDoc(doc(kid('teacher'), 'classes/XYZ789'), classDoc('teacher')));
+    await assertFails(setDoc(doc(kid('teacher'), 'classes/XYZ788'), classDoc('someone-else')));
+    await assertFails(setDoc(doc(kid('teacher'), 'classes/abc123'), classDoc('teacher')));
+    await assertFails(setDoc(doc(kid('teacher'), 'classes/XYZ787'), classDoc('teacher', { grade: 5 })));
+    await assertFails(setDoc(doc(kid('teacher'), 'classes/XYZ786'), classDoc('teacher', { isAdmin: true })));
+    await assertFails(setDoc(doc(nobody(), 'classes/XYZ785'), classDoc('teacher')));
+  });
+
+  test('students read a class by exact code but cannot list or search classes', async () => {
+    await seedClass();
+    await assertSucceeds(getDoc(doc(kid('kid-a'), 'classes/ABC234')));
+    await assertFails(getDocs(collection(kid('kid-a'), 'classes')));
+    await assertFails(getDoc(doc(nobody(), 'classes/ABC234')));
+  });
+
+  test('only the owner can open/close, rename or delete a class; owner cannot change grade or owner', async () => {
+    await seedClass();
+    await assertSucceeds(setDoc(doc(kid('teacher'), 'classes/ABC234'), { open: false }, { merge: true }));
+    await assertFails(setDoc(doc(kid('kid-a'), 'classes/ABC234'), { open: false }, { merge: true }));
+    await assertFails(setDoc(doc(kid('teacher'), 'classes/ABC234'), { grade: 3 }, { merge: true }));
+    await assertFails(setDoc(doc(kid('teacher'), 'classes/ABC234'), { ownerUid: 'kid-a' }, { merge: true }));
+    await assertFails(deleteDoc(doc(kid('kid-a'), 'classes/ABC234')));
+    await assertSucceeds(deleteDoc(doc(kid('teacher'), 'classes/ABC234')));
+  });
+
+  test('a student joins (own doc only) while the class is open', async () => {
+    await seedClass();
+    await assertSucceeds(setDoc(doc(kid('kid-a'), 'classes/ABC234/members/kid-a'), member()));
+    await assertFails(setDoc(doc(kid('kid-a'), 'classes/ABC234/members/kid-b'), member()));
+    await assertFails(setDoc(doc(kid('kid-a'), 'classes/ABC234/members/kid-a2'), member({ grade: 3 })));
+    await assertFails(setDoc(doc(kid('kid-c'), 'classes/ABC234/members/kid-c'), member({ phone: '050' })));
+    await assertFails(setDoc(doc(kid('kid-d'), 'classes/NOPE22/members/kid-d'), member()));
+  });
+
+  test('no joining or new results when the class is closed', async () => {
+    await seedClass(false);
+    await assertFails(setDoc(doc(kid('kid-a'), 'classes/ABC234/members/kid-a'), member()));
+  });
+
+  test('results: one attempt at a time, best never goes down, scores are bounded', async () => {
+    await seedClass();
+    await seedMember('kid-a', { best: 20, last: 20, correct: 20, wrong: 2, attempts: 3 });
+    const ref = (db) => doc(db, 'classes/ABC234/members/kid-a');
+    const base = { ...member(), joinedAt: Timestamp.fromMillis(1700000000000) };
+    await assertSucceeds(setDoc(ref(kid('kid-a')), { ...base, best: 25, last: 25, correct: 25, wrong: 1, attempts: 4 }));
+    await assertSucceeds(setDoc(ref(kid('kid-a')), { ...base, best: 25, last: 10, correct: 25, wrong: 1, attempts: 5 }));
+    await assertFails(setDoc(ref(kid('kid-a')), { ...base, best: 5, last: 5, correct: 5, wrong: 0, attempts: 6 }));      // lower best
+    await assertFails(setDoc(ref(kid('kid-a')), { ...base, best: 30, last: 30, correct: 30, wrong: 0, attempts: 9 }));   // skipped attempts
+    await assertFails(setDoc(ref(kid('kid-a')), { ...base, best: 999, last: 999, correct: 999, wrong: 0, attempts: 6 })); // impossible score
+    await assertFails(setDoc(ref(kid('kid-a')), { ...base, best: 25, last: 10, correct: 25, wrong: 1, attempts: 5,
+      joinedAt: Timestamp.now() }));                                                                                     // joinedAt rewritten
+    await assertFails(setDoc(ref(kid('kid-b')), { ...base, best: 25, last: 25, correct: 25, wrong: 0, attempts: 6 }));    // someone else
+  });
+
+  test('only the class owner sees members and scores; a student sees only their own', async () => {
+    await seedClass();
+    await seedMember('kid-a');
+    await seedMember('kid-b');
+    await assertSucceeds(getDocs(collection(kid('teacher'), 'classes/ABC234/members')));
+    await assertSucceeds(getDoc(doc(kid('kid-a'), 'classes/ABC234/members/kid-a')));
+    await assertFails(getDoc(doc(kid('kid-a'), 'classes/ABC234/members/kid-b')));
+    await assertFails(getDocs(collection(kid('kid-a'), 'classes/ABC234/members')));
+    await assertFails(getDocs(collection(nobody(), 'classes/ABC234/members')));
+    await assertFails(getDocs(collectionGroup(kid('kid-a'), 'members')));
+  });
+
+  test('the owner can remove a member; a student can leave', async () => {
+    await seedClass();
+    await seedMember('kid-a');
+    await seedMember('kid-b');
+    await assertSucceeds(deleteDoc(doc(kid('teacher'), 'classes/ABC234/members/kid-a')));
+    await assertSucceeds(deleteDoc(doc(kid('kid-b'), 'classes/ABC234/members/kid-b')));
+    await assertFails(deleteDoc(doc(kid('kid-c'), 'classes/ABC234/members/kid-b')));
+  });
+});
+
+// =====================================================================
 describe('everything else is closed', () => {
   test('unknown collections are denied for everyone, including the admin', async () => {
     for (const db of [nobody(), kid('kid-a'), admin()]) {

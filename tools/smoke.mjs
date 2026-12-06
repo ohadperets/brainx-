@@ -106,7 +106,7 @@ function makeContext() {
 }
 
 // ---------- load the app ----------
-const SCRIPTS = ['version.js', 'core/timers.js', 'core/feedback.js', 'core/game-kit.js', 'core/rewards.js', 'core/cloud.js', 'data.js', 'content-imports.js', 'app.js', 'core/games-extra.js'];
+const SCRIPTS = ['version.js', 'core/timers.js', 'core/feedback.js', 'core/game-kit.js', 'core/rewards.js', 'core/cloud.js', 'data.js', 'content-imports.js', 'app.js', 'core/games-extra.js', 'core/classroom.js'];
 const failures = [];
 
 function load(ctx) {

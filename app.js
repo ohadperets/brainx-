@@ -988,6 +988,30 @@ function navigate(screen, subject, skipHistory = false) {
       startSpelling();
       break;
 
+    case 'class':
+      document.getElementById('screen-class').classList.add('active');
+      headerTitle.textContent = 'תחרות כיתתית';
+      ClassRoom.showHub();
+      break;
+
+    case 'class-create':
+      document.getElementById('screen-class-create').classList.add('active');
+      headerTitle.textContent = 'כיתה חדשה';
+      ClassRoom.showCreate();
+      break;
+
+    case 'class-admin':
+      document.getElementById('screen-class-admin').classList.add('active');
+      headerTitle.textContent = 'ניהול כיתה';
+      ClassRoom.showAdmin();
+      break;
+
+    case 'class-race':
+      document.getElementById('screen-class-race').classList.add('active');
+      headerTitle.textContent = 'מרוץ חשבון';
+      ClassRoom.showRace();
+      break;
+
     case 'daily-challenge':
       document.getElementById('screen-daily-challenge').classList.add('active');
       headerTitle.textContent = 'אתגר יומי';

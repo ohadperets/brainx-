@@ -625,3 +625,8 @@ button.daily-challenge-card { width: 100%; font: inherit; text-align: start; }
 .home-quick .home-card-sub { display: none !important; }
 .home-quick .home-card { flex-direction: row; align-items: center; gap: 10px; }
 #screen-home .subject-card { padding: 14px 6px; }
+
+/* version footer: always at the very bottom of the page (after the content), small and quiet */
+.main-content { display: flex; flex-direction: column; }
+.main-content > .screen.active { flex: 1 0 auto; }
+.app-version-footer { margin-top: auto; flex-shrink: 0; font-size: 0.6rem; padding: 10px 0 4px; opacity: .7; letter-spacing: .02em; }

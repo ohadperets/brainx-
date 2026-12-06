@@ -38,17 +38,13 @@ const ClassRoom = (() => {
       window.addEventListener('firebaseError', () => { clearTimeout(t); res(false); }, { once: true });
     });
   }
-  // human-readable reason when the cloud isn't available (shown instead of a generic "no internet")
+  // friendly message when the cloud isn't available; technical details go to the console only
   function cloudProblem() {
-    if (window.brainxCloudDisabled) return `התחרויות פועלות רק ב-brainxiq.com ובאפליקציה (כתובת נוכחית: ${location.hostname})`;
-    const e = String(window.brainxCloudError || '');
-    if (/admin-restricted|ADMIN_ONLY/i.test(e)) return 'ההתחברות לשרת חסומה בהגדרות Firebase (Anonymous) · ' + e;
-    if (/api-key|referer|requests-from-referer|blocked/i.test(e)) return 'מפתח ה-API חוסם את הכתובת הזו · ' + e;
-    if (/network|failed to fetch|import|dynamically imported/i.test(e)) return 'הרשת חוסמת את Firebase (נסו רשת אחרת) · ' + e;
-    if (e) return 'שגיאת התחברות לשרת · ' + e;
-    if (!navigator.onLine) return 'אין חיבור לאינטרנט';
-    return 'השרת לא הגיב בזמן (רשת איטית או חסומה) · נסו שוב';
+    console.warn('BrainX cloud unavailable:', window.brainxCloudDisabled ? 'host ' + location.hostname : (window.brainxCloudError || 'timeout'));
+    if (window.brainxCloudDisabled) return 'תחרויות כיתתיות זמינות באתר brainxiq.com 🙂';
+    return 'לא הצלחנו להתחבר כרגע. בדקו שיש אינטרנט ונסו שוב בעוד רגע.';
   }
+
   const classRef = (code) => window.firebaseDoc(window.firebaseDB, 'classes', code);
   const memberRef = (code, uid) => window.firebaseDoc(window.firebaseDB, 'classes', code, 'members', uid);
   const membersCol = (code) => window.firebaseCollection(window.firebaseDB, 'classes', code, 'members');

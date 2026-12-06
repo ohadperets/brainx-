@@ -56,7 +56,7 @@
 
     async function initFirebase() {
       // core/cloud.js is a classic script that runs before this (deferred) module
-      const prodHost = window.BrainXCloud && BrainXCloud.cloudAllowed(location.hostname);
+      const prodHost = typeof BrainXCloud !== 'undefined' && BrainXCloud.cloudAllowed(location.hostname);
       if (!prodHost) {
         console.info('BrainX: cloud features are off on this host (' + location.hostname + ')');
         window.firebaseReady = false;

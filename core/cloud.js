@@ -94,4 +94,6 @@ const BrainXCloud = (() => {
   return { PRODUCTION_HOSTS, isProductionHost, isNativeApp, cloudAllowed, makeTag, buildProfileDoc, recordDocId, buildRecordDoc, displayName, AVATAR_WORDS };
 })();
 
+// top-level `const` is not a window property: expose it explicitly (the Firebase module checks window.BrainXCloud)
+if (typeof window !== 'undefined') window.BrainXCloud = BrainXCloud;
 if (typeof module !== 'undefined' && module.exports) module.exports = BrainXCloud;

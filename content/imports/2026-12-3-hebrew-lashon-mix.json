@@ -1,0 +1,300 @@
+{
+  "dataset": "Grade 3 Hebrew – Language mix (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "curriculum_enrichment: Hebrew language topics (antonyms, synonyms, roots, plurals, prefix letters, alphabet order) authored originally",
+    "curriculum_enrichment: original items"
+  ],
+  "questions": [
+    {
+      "id": "bx-3-hebrew-0063",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "הפכים",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "מהו ההפך של ״חם״?",
+      "options": [
+        "קר",
+        "רטוב",
+        "חזק",
+        "שקט"
+      ],
+      "correctAnswer": "קר",
+      "explanation": "ההפך של חם הוא קר: מים חמים – מים קרים.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0064",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "הפכים",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "מהו ההפך של ״פתוח״?",
+      "options": [
+        "סגור",
+        "רחוק",
+        "ריק",
+        "נמוך"
+      ],
+      "correctAnswer": "סגור",
+      "explanation": "ההפך של פתוח הוא סגור: חלון פתוח – חלון סגור.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0065",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "מילים נרדפות",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזו מילה דומה במשמעותה ל״מהר״?",
+      "options": [
+        "במהירות",
+        "לאט",
+        "בשקט",
+        "בזהירות"
+      ],
+      "correctAnswer": "במהירות",
+      "explanation": "״מהר״ ו״במהירות״ אומרות אותו דבר. ״לאט״ היא ההפך.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0066",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "מילים נרדפות",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מהי מילה נרדפת ל״יפה״?",
+      "options": [
+        "נאה",
+        "גבוה",
+        "חכם",
+        "עצוב"
+      ],
+      "correctAnswer": "נאה",
+      "explanation": "״נאה״ פירושה יפה. גבוה וחכם מתארים תכונות אחרות.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0067",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "זכר ונקבה",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "מהי צורת הנקבה של ״חבר״?",
+      "options": [
+        "חברה",
+        "חברים",
+        "חברות",
+        "חברו"
+      ],
+      "correctAnswer": "חברה",
+      "explanation": "לנקבה מוסיפים ה: חבר – חברה. ״חברים״ ו״חברות״ הן צורות רבים.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0068",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "יחיד ורבים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מהו הרבים של ״מחברת״?",
+      "options": [
+        "מחברות",
+        "מחברים",
+        "מחברתים",
+        "מחברת"
+      ],
+      "correctAnswer": "מחברות",
+      "explanation": "מילה בנקבה שמסתיימת ב־ת מקבלת לרוב ות ברבים: מחברת – מחברות.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0069",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "יחיד ורבים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מהו הרבים של ״עיר״?",
+      "options": [
+        "ערים",
+        "עירים",
+        "עירות",
+        "עיריים"
+      ],
+      "correctAnswer": "ערים",
+      "explanation": "עיר היא מילה יוצאת דופן: היא בנקבה, אבל הרבים שלה הוא ״ערים״.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0070",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "יחיד ורבים",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "מהו הרבים של ״בית ספר״?",
+      "options": [
+        "בתי ספר",
+        "בתים ספרים",
+        "בית ספרים",
+        "בתי ספרים"
+      ],
+      "correctAnswer": "בתי ספר",
+      "explanation": "בצירוף ״בית ספר״ רק המילה הראשונה משתנה: בית – בתי, ו״ספר״ נשאר כמו שהוא.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0071",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "אותיות השימוש",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "באיזו מילה האות ה׳ היא ה׳ הידיעה?",
+      "options": [
+        "הכלב",
+        "הלך",
+        "היה",
+        "הגיע"
+      ],
+      "correctAnswer": "הכלב",
+      "explanation": "״הכלב״ = ה + כלב, כלב מסוים. בהלך, היה והגיע ה׳ היא חלק מהפועל.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0072",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "אותיות השימוש",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״אבא ואמא הלכו לים.״ מה תפקיד האות ו׳ במילה ״ואמא״?",
+      "options": [
+        "מחברת בין שתי מילים",
+        "מציינת שאלה",
+        "מציינת זמן עבר",
+        "מציינת רבים"
+      ],
+      "correctAnswer": "מחברת בין שתי מילים",
+      "explanation": "ו׳ החיבור מחברת בין אבא לבין אמא, כמו המילה ״וגם״.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0073",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "אלף־בית",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איזו אות באה אחרי ג׳ באלף־בית?",
+      "options": [
+        "ד",
+        "ב",
+        "ה",
+        "ז"
+      ],
+      "correctAnswer": "ד",
+      "explanation": "הסדר הוא: א, ב, ג, ד – לכן אחרי ג׳ באה ד׳.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0074",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "אלף־בית",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזו מילה תופיע ראשונה במילון?",
+      "options": [
+        "אריה",
+        "בית",
+        "גמל",
+        "דג"
+      ],
+      "correctAnswer": "אריה",
+      "explanation": "במילון המילים מסודרות לפי האלף־בית. ״אריה״ מתחילה ב־א׳, שהיא האות הראשונה.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0075",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "שורש",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מהו השורש של ״שומר״?",
+      "options": [
+        "שמ״ר",
+        "שו״מ",
+        "ומ״ר",
+        "שמ״ו"
+      ],
+      "correctAnswer": "שמ״ר",
+      "explanation": "שומר, שמירה, שמר – כולן מהשורש שמ״ר. האות ו׳ היא תוספת.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0076",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "שורש",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "איזו מילה אינה ממשפחת המילים של ״סגר״?",
+      "options": [
+        "סוכר",
+        "סוגר",
+        "מסגרת",
+        "סגור"
+      ],
+      "correctAnswer": "סוכר",
+      "explanation": "סוגר, מסגרת וסגור הן מהשורש סג״ר. ״סוכר״ נשמעת דומה, אבל השורש שלה הוא סכ״ר.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0077",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "הבנת הנקרא",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״דני לקח מטרייה כי ירד גשם.״ למה דני לקח מטרייה?",
+      "options": [
+        "כי ירד גשם",
+        "כי היה חם",
+        "כי הלך לים",
+        "כי איבד אותה"
+      ],
+      "correctAnswer": "כי ירד גשם",
+      "explanation": "המילה ״כי״ מציגה את הסיבה: ירד גשם, ולכן דני לקח מטרייה.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0078",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "גוף וזמן",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "השלימו: ״אתמול אנחנו ___ לגן החיות.״",
+      "options": [
+        "הלכנו",
+        "הלכתם",
+        "הלכו",
+        "הלכתי"
+      ],
+      "correctAnswer": "הלכנו",
+      "explanation": "עם ״אנחנו״ בזמן עבר מוסיפים נו: הלכנו. הלכתם = אתם, הלכו = הם, הלכתי = אני.",
+      "sourceTag": "curriculum"
+    }
+  ]
+}

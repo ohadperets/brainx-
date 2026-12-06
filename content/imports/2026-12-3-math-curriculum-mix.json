@@ -1,0 +1,356 @@
+{
+  "dataset": "Grade 3 Math – Curriculum mix (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/kita3.pdf",
+    "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/mavo1.pdf"
+  ],
+  "questions": [
+    {
+      "id": "bx-3-math-0053",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "ערך המקום",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "7,000 + 400 + 30 + 5 = ?",
+      "options": [
+        "7,435",
+        "7,354",
+        "4,735",
+        "7,453"
+      ],
+      "correctAnswer": "7,435",
+      "explanation": "7 אלפים, 4 מאות, 3 עשרות ו־5 יחידות: 7,435.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0054",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "כפל ב־10 וב־100",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "23 × 10 = ?",
+      "options": [
+        "230",
+        "2,300",
+        "33",
+        "203"
+      ],
+      "correctAnswer": "230",
+      "explanation": "כפל ב־10 מוסיף אפס אחד: 23 → 230.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0055",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "כפל ב־10 וב־100",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "45 × 100 = ?",
+      "options": [
+        "4,500",
+        "450",
+        "4,050",
+        "45,000"
+      ],
+      "correctAnswer": "4,500",
+      "explanation": "כפל ב־100 מוסיף שני אפסים: 45 → 4,500.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0056",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "חילוק עם שארית",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "17 ÷ 5 = ?",
+      "options": [
+        "3 ושארית 2",
+        "3 ושארית 1",
+        "4",
+        "2 ושארית 2"
+      ],
+      "correctAnswer": "3 ושארית 2",
+      "explanation": "5 × 3 = 15, ו־17 − 15 = 2. לכן 3 ושארית 2.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0057",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "חילוק עם שארית",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "29 ÷ 4 = ?",
+      "options": [
+        "7 ושארית 1",
+        "7 ושארית 2",
+        "6 ושארית 1",
+        "8 ושארית 1"
+      ],
+      "correctAnswer": "7 ושארית 1",
+      "explanation": "4 × 7 = 28, ו־29 − 28 = 1. לכן 7 ושארית 1.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0058",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "סדר פעולות",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "4 + 3 × 5 = ?",
+      "options": [
+        "19",
+        "35",
+        "12",
+        "23"
+      ],
+      "correctAnswer": "19",
+      "explanation": "קודם כפל: 3 × 5 = 15, ואז חיבור: 4 + 15 = 19.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0059",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "סדר פעולות",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "(8 − 2) × 4 = ?",
+      "options": [
+        "24",
+        "0",
+        "30",
+        "14"
+      ],
+      "correctAnswer": "24",
+      "explanation": "קודם מה שבסוגריים: 8 − 2 = 6, ואז 6 × 4 = 24.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0060",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "חיבור במאונך",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "2,345 + 1,478 = ?",
+      "options": [
+        "3,823",
+        "3,813",
+        "3,723",
+        "3,833"
+      ],
+      "correctAnswer": "3,823",
+      "explanation": "5+8=13 (רושמים 3, מעבירים 1), 4+7+1=12 (2, מעבירים 1), 3+4+1=8, 2+1=3 → 3,823.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0061",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "חיסור במאונך",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "5,000 − 1,236 = ?",
+      "options": [
+        "3,764",
+        "4,236",
+        "3,864",
+        "3,774"
+      ],
+      "correctAnswer": "3,764",
+      "explanation": "בדיקה: 3,764 + 1,236 = 5,000. לכן 5,000 − 1,236 = 3,764.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0062",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "כפל במאונך",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "123 × 3 = ?",
+      "options": [
+        "369",
+        "366",
+        "396",
+        "126"
+      ],
+      "correctAnswer": "369",
+      "explanation": "100×3=300, 20×3=60, 3×3=9 → 300+60+9 = 369.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0063",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "משולשים",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איך נקרא משולש שיש בו זווית ישרה?",
+      "options": [
+        "משולש ישר־זווית",
+        "משולש שווה־צלעות",
+        "משולש קהה־זווית",
+        "ריבוע"
+      ],
+      "correctAnswer": "משולש ישר־זווית",
+      "explanation": "משולש עם זווית של 90° (זווית ישרה) נקרא משולש ישר־זווית.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0064",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "משולשים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איך נקרא משולש שאין בו אף שתי צלעות שוות?",
+      "options": [
+        "משולש שונה־צלעות",
+        "משולש שווה־שוקיים",
+        "משולש שווה־צלעות",
+        "ריבוע"
+      ],
+      "correctAnswer": "משולש שונה־צלעות",
+      "explanation": "כשכל שלוש הצלעות באורכים שונים – המשולש שונה־צלעות. בשווה־שוקיים יש שתי צלעות שוות.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0065",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "שאלות מילוליות",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "ביום ראשון נמכרו 125 כרטיסים, וביום שני נמכרו פי 2. כמה כרטיסים נמכרו בשני הימים יחד?",
+      "options": [
+        "375",
+        "250",
+        "127",
+        "500"
+      ],
+      "correctAnswer": "375",
+      "explanation": "ביום שני: 125 × 2 = 250. יחד: 125 + 250 = 375.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0066",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "כסף",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "יואב קנה מחברת ב־8 ₪ ועט ב־5 ₪, ושילם בשטר של 20 ₪. כמה עודף קיבל?",
+      "options": [
+        "7 ₪",
+        "13 ₪",
+        "3 ₪",
+        "12 ₪"
+      ],
+      "correctAnswer": "7 ₪",
+      "explanation": "הקנייה עלתה 8 + 5 = 13 ₪. העודף: 20 − 13 = 7 ₪.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0067",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "זמן",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "כמה דקות יש בשעה?",
+      "options": [
+        "60",
+        "100",
+        "30",
+        "24"
+      ],
+      "correctAnswer": "60",
+      "explanation": "בשעה אחת יש 60 דקות. 24 הוא מספר השעות ביממה.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0068",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "זמן (העשרה – רבע שעה, תוכנית 2006)",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "רבע שעה = כמה דקות?",
+      "options": [
+        "15",
+        "25",
+        "4",
+        "30"
+      ],
+      "correctAnswer": "15",
+      "explanation": "שעה = 60 דקות. רבע מ־60 הוא 60 ÷ 4 = 15.",
+      "sourceTag": "curriculum_enrichment",
+      "curriculumTopic": "math-3-unit-fractions-legacy"
+    },
+    {
+      "id": "bx-3-math-0069",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "מדידות (העשרה – אורך, תוכנית 2006)",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "כמה סנטימטרים יש במטר?",
+      "options": [
+        "100",
+        "10",
+        "1,000",
+        "60"
+      ],
+      "correctAnswer": "100",
+      "explanation": "מטר אחד = 100 ס״מ. 1,000 הוא מספר המטרים בקילומטר.",
+      "sourceTag": "curriculum_enrichment",
+      "curriculumTopic": "math-3-length-weight-legacy"
+    },
+    {
+      "id": "bx-3-math-0070",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "אומדן ועיגול",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "עגלו את 3,468 למאות השלמות הקרובות.",
+      "options": [
+        "3,500",
+        "3,400",
+        "3,000",
+        "3,470"
+      ],
+      "correctAnswer": "3,500",
+      "explanation": "ספרת העשרות היא 6 (5 או יותר), לכן מעגלים למעלה: 3,500.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0071",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "זוגי ואי־זוגי",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה מספר הוא זוגי?",
+      "options": [
+        "346",
+        "275",
+        "1,001",
+        "89"
+      ],
+      "correctAnswer": "346",
+      "explanation": "מספר זוגי מסתיים ב־0, 2, 4, 6 או 8. 346 מסתיים ב־6.",
+      "sourceTag": "curriculum"
+    }
+  ]
+}

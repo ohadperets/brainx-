@@ -1,0 +1,373 @@
+{
+  "dataset": "Grade 3 English – Early literacy & greetings (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/curriculum2020Elementary.pdf",
+    "references/curriculum/english/grade-3.md"
+  ],
+  "questions": [
+    {
+      "id": "bx-3-english-0091",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Alphabet",
+      "curriculumTopic": "english-3-alphabet-letters",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Which letter comes after \"b\"?",
+      "options": [
+        "c",
+        "d",
+        "a",
+        "e"
+      ],
+      "correctAnswer": "c",
+      "explanation": "a, b, c – after b comes c.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0092",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Alphabet",
+      "curriculumTopic": "english-3-alphabet-letters",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Which is the capital (big) letter of \"g\"?",
+      "options": [
+        "G",
+        "Q",
+        "C",
+        "J"
+      ],
+      "correctAnswer": "G",
+      "explanation": "g is small, G is capital.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0093",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Alphabet",
+      "curriculumTopic": "english-3-alphabet-letters",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which is the small letter of \"D\"?",
+      "options": [
+        "d",
+        "b",
+        "p",
+        "q"
+      ],
+      "correctAnswer": "d",
+      "explanation": "D → d. Be careful: b, p and q look similar but face other ways.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0094",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Phonics",
+      "curriculumTopic": "english-3-letter-sounds-phonics",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Which word starts with the sound /m/?",
+      "options": [
+        "map",
+        "cap",
+        "bag",
+        "sun"
+      ],
+      "correctAnswer": "map",
+      "explanation": "map starts with m /m/. cap starts with /k/, bag with /b/, sun with /s/.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0095",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Phonics",
+      "curriculumTopic": "english-3-letter-sounds-phonics",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which word ends with the sound /t/?",
+      "options": [
+        "cat",
+        "dog",
+        "bus",
+        "pen"
+      ],
+      "correctAnswer": "cat",
+      "explanation": "c-a-t ends with t /t/.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0096",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Phonics",
+      "curriculumTopic": "english-3-letter-sounds-phonics",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which word starts with \"sh\" (ש)?",
+      "options": [
+        "ship",
+        "chip",
+        "sip",
+        "hip"
+      ],
+      "correctAnswer": "ship",
+      "explanation": "s + h together make the sound /sh/: ship (אונייה). chip starts with /ch/.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0097",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Spelling",
+      "curriculumTopic": "english-3-cvc-decoding",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Choose the word for כוס.",
+      "options": [
+        "cup",
+        "cap",
+        "cop",
+        "cip"
+      ],
+      "correctAnswer": "cup",
+      "explanation": "c-u-p = cup (כוס). cap = כובע.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0098",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Spelling",
+      "curriculumTopic": "english-3-cvc-decoding",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Fill in the missing letter: d _ g (כלב)",
+      "options": [
+        "o",
+        "a",
+        "i",
+        "u"
+      ],
+      "correctAnswer": "o",
+      "explanation": "d-o-g = dog (כלב). dig = לחפור.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0099",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Spelling",
+      "curriculumTopic": "english-3-cvc-decoding",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Fill in the missing letter: b _ d (מיטה)",
+      "options": [
+        "e",
+        "a",
+        "i",
+        "u"
+      ],
+      "correctAnswer": "e",
+      "explanation": "b-e-d = bed (מיטה). bad = רע.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0100",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Rhymes",
+      "curriculumTopic": "english-3-rhyme-phonological-awareness",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which word rhymes with \"cat\"?",
+      "options": [
+        "hat",
+        "cup",
+        "dog",
+        "sun"
+      ],
+      "correctAnswer": "hat",
+      "explanation": "cat – hat: both end with -at.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0101",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Rhymes",
+      "curriculumTopic": "english-3-rhyme-phonological-awareness",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which word rhymes with \"pen\"?",
+      "options": [
+        "ten",
+        "pin",
+        "pan",
+        "pet"
+      ],
+      "correctAnswer": "ten",
+      "explanation": "pen – ten: both end with -en. pin and pan change the middle sound.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0102",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Greetings",
+      "curriculumTopic": "english-3-greetings",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "What do we say in the morning?",
+      "options": [
+        "Good morning!",
+        "Good night!",
+        "Goodbye!",
+        "Thank you!"
+      ],
+      "correctAnswer": "Good morning!",
+      "explanation": "Good morning = בוקר טוב. Good night = לילה טוב.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0103",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Polite words",
+      "curriculumTopic": "english-3-greetings",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Your friend gives you a present. What do you say?",
+      "options": [
+        "Thank you!",
+        "Sorry!",
+        "Goodbye!",
+        "Good night!"
+      ],
+      "correctAnswer": "Thank you!",
+      "explanation": "Thank you = תודה. Sorry = סליחה.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0104",
+      "grade": 3,
+      "subject": "English",
+      "topic": "What is this?",
+      "curriculumTopic": "english-3-what-is-this",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "\"What is this?\" (עט) Choose the answer.",
+      "options": [
+        "It is a pen.",
+        "I am a pen.",
+        "It is pens.",
+        "Is it a pen?"
+      ],
+      "correctAnswer": "It is a pen.",
+      "explanation": "We answer \"What is this?\" with \"It is a …\". \"Is it a pen?\" is a question, not an answer.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0105",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Sight words",
+      "curriculumTopic": "english-3-sight-words",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Choose the word for \"אני\".",
+      "options": [
+        "I",
+        "a",
+        "is",
+        "it"
+      ],
+      "correctAnswer": "I",
+      "explanation": "I = אני. It is always a capital letter.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0106",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Feelings",
+      "curriculumTopic": "english-3-feelings",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Which word means שמח?",
+      "options": [
+        "happy",
+        "sad",
+        "hot",
+        "big"
+      ],
+      "correctAnswer": "happy",
+      "explanation": "happy = שמח, sad = עצוב.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0107",
+      "grade": 3,
+      "subject": "English",
+      "topic": "About me",
+      "curriculumTopic": "english-3-about-me",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "\"How old are you?\" Choose the answer.",
+      "options": [
+        "I am eight.",
+        "My name is Tom.",
+        "I am fine.",
+        "I like red."
+      ],
+      "correctAnswer": "I am eight.",
+      "explanation": "\"How old\" asks about age (גיל), so we answer with a number: I am eight.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0108",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Likes",
+      "curriculumTopic": "english-3-likes-dislikes",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "\"Do you like pizza?\" \"Yes, I ___.\"",
+      "options": [
+        "do",
+        "am",
+        "like",
+        "is"
+      ],
+      "correctAnswer": "do",
+      "explanation": "We answer a \"Do you …?\" question with \"Yes, I do.\" or \"No, I don't.\"",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0109",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Writing",
+      "curriculumTopic": "english-3-sentence-punctuation",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "A sentence starts with a ___ letter.",
+      "options": [
+        "capital",
+        "small",
+        "red",
+        "number"
+      ],
+      "correctAnswer": "capital",
+      "explanation": "Every sentence starts with a capital (big) letter and ends with a full stop: I have a cat.",
+      "sourceTag": "curriculum"
+    }
+  ]
+}

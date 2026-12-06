@@ -1,0 +1,418 @@
+{
+  "dataset": "Grade 6 Math – Curriculum gaps (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/kita6.pdf",
+    "https://rama.gov.il/assessments/math-heb-6-2025",
+    "references/curriculum/mathematics/grade-6.md",
+    "references/assessments/mathematics.md"
+  ],
+  "questions": [
+    {
+      "id": "bx-6-math-0052",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שבר כמנת חילוק",
+      "curriculumTopic": "math-6-fraction-as-quotient",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "3 : 4 כשבר = ?",
+      "options": [
+        "¾",
+        "⁴⁄₃",
+        "1¼",
+        "⅓"
+      ],
+      "correctAnswer": "¾",
+      "explanation": "מנת חילוק אפשר לכתוב כשבר: המחולק במונה והמחלק במכנה. 3 : 4 = ¾.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0053",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שבר כמנת חילוק",
+      "curriculumTopic": "math-6-fraction-as-quotient",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "7 פיצות חולקו שווה בשווה בין 2 ילדים. כמה פיצות קיבל כל ילד?",
+      "options": [
+        "3½",
+        "²⁄₇",
+        "5",
+        "3"
+      ],
+      "correctAnswer": "3½",
+      "explanation": "7 : 2 = ⁷⁄₂ = 3½ פיצות לכל ילד.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0054",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "ישר המספרים",
+      "curriculumTopic": "math-6-number-line-density",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה מספר נמצא בין 0.3 ל־0.4?",
+      "options": [
+        "0.35",
+        "0.29",
+        "0.41",
+        "0.5"
+      ],
+      "correctAnswer": "0.35",
+      "explanation": "0.3 = 0.30 ו־0.4 = 0.40. בין 0.30 ל־0.40 נמצא 0.35.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0055",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "ישר המספרים",
+      "curriculumTopic": "math-6-number-line-density",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "איזה שבר נמצא בין ⅓ ל־½?",
+      "options": [
+        "⁵⁄₁₂",
+        "¼",
+        "⅔",
+        "⅙"
+      ],
+      "correctAnswer": "⁵⁄₁₂",
+      "explanation": "במכנה 12: ⅓ = ⁴⁄₁₂ ו־½ = ⁶⁄₁₂. ביניהם נמצא ⁵⁄₁₂.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0056",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל עשרוניים",
+      "curriculumTopic": "math-6-decimal-multiplication",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "0.4 × 0.2 = ?",
+      "options": [
+        "0.08",
+        "0.8",
+        "0.008",
+        "8"
+      ],
+      "correctAnswer": "0.08",
+      "explanation": "4 × 2 = 8. בגורמים יש יחד 2 ספרות אחרי הנקודה, לכן 0.08.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0057",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל עשרוניים",
+      "curriculumTopic": "math-6-decimal-multiplication",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "1.5 × 1.2 = ?",
+      "options": [
+        "1.8",
+        "18",
+        "0.18",
+        "1.7"
+      ],
+      "correctAnswer": "1.8",
+      "explanation": "15 × 12 = 180. שתי ספרות אחרי הנקודה: 1.80 = 1.8.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0058",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק עשרוניים",
+      "curriculumTopic": "math-6-decimal-division",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "6.3 : 0.7 = ?",
+      "options": [
+        "9",
+        "0.9",
+        "90",
+        "7"
+      ],
+      "correctAnswer": "9",
+      "explanation": "מכפילים את המחולק ואת המחלק ב־10: 63 : 7 = 9.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0059",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק עשרוניים",
+      "curriculumTopic": "math-6-decimal-division",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "2.4 : 0.08 = ?",
+      "options": [
+        "30",
+        "3",
+        "300",
+        "0.3"
+      ],
+      "correctAnswer": "30",
+      "explanation": "מכפילים את שניהם ב־100: 240 : 8 = 30.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0060",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חלק של כמות",
+      "curriculumTopic": "math-6-part-of-quantity",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "⅖ מ־35 = ?",
+      "options": [
+        "14",
+        "7",
+        "17.5",
+        "21"
+      ],
+      "correctAnswer": "14",
+      "explanation": "⅕ מ־35 הוא 35 : 5 = 7, ו־⅖ הם 7 × 2 = 14.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0061",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חלק של כמות",
+      "curriculumTopic": "math-6-part-of-quantity",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בכיתה 32 תלמידים, ו־⅝ מהם הגיעו לטיול. כמה תלמידים הגיעו?",
+      "options": [
+        "20",
+        "12",
+        "4",
+        "16"
+      ],
+      "correctAnswer": "20",
+      "explanation": "⅛ מ־32 הוא 4, ו־⅝ הם 4 × 5 = 20. (12 הם התלמידים שלא הגיעו.)",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0062",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מציאת השלם",
+      "curriculumTopic": "math-6-whole-from-part",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "⅓ מהמספר הוא 12. מהו המספר?",
+      "options": [
+        "36",
+        "4",
+        "12",
+        "15"
+      ],
+      "correctAnswer": "36",
+      "explanation": "אם שליש הוא 12, השלם הוא פי 3: 12 × 3 = 36.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0063",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מציאת השלם",
+      "curriculumTopic": "math-6-whole-from-part",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "⅖ מהכסף של נועה הם 40 ₪. כמה כסף יש לנועה?",
+      "options": [
+        "100 ₪",
+        "16 ₪",
+        "80 ₪",
+        "200 ₪"
+      ],
+      "correctAnswer": "100 ₪",
+      "explanation": "⅖ = 40, לכן ⅕ = 20, והשלם (⁵⁄₅) = 20 × 5 = 100 ₪.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0064",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מספרים מכוונים",
+      "curriculumTopic": "math-6-number-systems",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בבוקר הטמפרטורה הייתה 3 מעלות מתחת לאפס. עד הצהריים היא עלתה ב־5 מעלות. מה הטמפרטורה בצהריים?",
+      "options": [
+        "2°",
+        "8°",
+        "5°",
+        "3°"
+      ],
+      "correctAnswer": "2°",
+      "explanation": "מתחילים ב־(−3°). עולים 3 מעלות עד 0°, ועוד 2 מעלות: 2°. (−3 + 5 = 2)",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0065",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מספרים מכוונים",
+      "curriculumTopic": "math-6-number-systems",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה מספר שלילי הוא הגדול ביותר?",
+      "options": [
+        "−2",
+        "−5",
+        "−8",
+        "−10"
+      ],
+      "correctAnswer": "−2",
+      "explanation": "על ישר המספרים, ככל שמספר שלילי קרוב יותר לאפס – הוא גדול יותר. −2 הכי קרוב לאפס.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0066",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מספרים מכוונים",
+      "curriculumTopic": "math-6-number-systems",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "הטמפרטורה עלתה מ־(−4°) ל־6°. בכמה מעלות עלתה?",
+      "options": [
+        "10 מעלות",
+        "2 מעלות",
+        "6 מעלות",
+        "4 מעלות"
+      ],
+      "correctAnswer": "10 מעלות",
+      "explanation": "מ־(−4°) עד 0° יש 4 מעלות, ומ־0° עד 6° עוד 6 מעלות: 4 + 6 = 10.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0067",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק שברים",
+      "curriculumTopic": "math-6-fraction-division",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "3 : ¼ = ?",
+      "options": [
+        "12",
+        "¾",
+        "4",
+        "7"
+      ],
+      "correctAnswer": "12",
+      "explanation": "כמה רבעים יש ב־3? בכל שלם 4 רבעים: 3 × 4 = 12.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0068",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל שברים",
+      "curriculumTopic": "math-6-fraction-multiplication",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "2½ × 4 = ?",
+      "options": [
+        "10",
+        "8½",
+        "8",
+        "6½"
+      ],
+      "correctAnswer": "10",
+      "explanation": "2 × 4 = 8 ו־½ × 4 = 2. יחד: 8 + 2 = 10.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0069",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מידות עשרוניות",
+      "curriculumTopic": "math-6-decimal-measures",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "2.5 ק״מ = כמה מטרים?",
+      "options": [
+        "2,500 מ׳",
+        "250 מ׳",
+        "25 מ׳",
+        "25,000 מ׳"
+      ],
+      "correctAnswer": "2,500 מ׳",
+      "explanation": "בקילומטר 1,000 מטר: 2.5 × 1,000 = 2,500 מ׳.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0070",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "גופים",
+      "curriculumTopic": "math-6-solids",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "כמה בסיסים יש לגליל?",
+      "options": [
+        "2",
+        "1",
+        "0",
+        "3"
+      ],
+      "correctAnswer": "2",
+      "explanation": "לגליל שני בסיסים עגולים, אחד למעלה ואחד למטה. (לחרוט יש בסיס אחד.)",
+      "sourceTag": "curriculum",
+      "target": "math.geometryQuiz"
+    },
+    {
+      "id": "bx-6-math-0071",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "אחוזים",
+      "curriculumTopic": "math-6-percent-applications",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "מחיר מחשב היה 2,000 ₪. המחיר עלה ב־10%, ואחר כך ירד ב־10% מהמחיר החדש. מה המחיר הסופי?",
+      "options": [
+        "1,980 ₪",
+        "2,000 ₪",
+        "2,020 ₪",
+        "1,800 ₪"
+      ],
+      "correctAnswer": "1,980 ₪",
+      "explanation": "עלייה: 2,000 + 200 = 2,200 ₪. ירידה של 10% מ־2,200 היא 220: 2,200 − 220 = 1,980 ₪. הירידה גדולה יותר כי היא מחושבת ממחיר גבוה יותר.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0072",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "ממוצע",
+      "curriculumTopic": "math-6-data-mean",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "הממוצע של 5 מספרים הוא 8. מוסיפים להם את המספר 14. מה הממוצע החדש?",
+      "options": [
+        "9",
+        "11",
+        "8",
+        "22"
+      ],
+      "correctAnswer": "9",
+      "explanation": "סכום 5 המספרים: 5 × 8 = 40. סכום חדש: 40 + 14 = 54. ממוצע: 54 : 6 = 9.",
+      "sourceTag": "curriculum"
+    }
+  ]
+}

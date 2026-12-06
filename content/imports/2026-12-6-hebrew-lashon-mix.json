@@ -1,0 +1,300 @@
+{
+  "dataset": "Grade 6 Hebrew – Language mix (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "curriculum_enrichment: Hebrew language topics (antonyms, synonyms, binyanim, smichut, idioms, punctuation, passive) authored originally",
+    "curriculum_enrichment: original items"
+  ],
+  "questions": [
+    {
+      "id": "bx-6-hebrew-0041",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "חלקי דיבר",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איזו מילה היא שם עצם?",
+      "options": [
+        "שולחן",
+        "רץ",
+        "יפה",
+        "מהר"
+      ],
+      "correctAnswer": "שולחן",
+      "explanation": "שם עצם הוא שם של דבר, אדם או מקום: שולחן. ״רץ״ פועל, ״יפה״ שם תואר, ״מהר״ תואר פועל.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0042",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מילים נרדפות",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "מהי מילה נרדפת ל״אמיץ״?",
+      "options": [
+        "נועז",
+        "פחדן",
+        "עייף",
+        "שקט"
+      ],
+      "correctAnswer": "נועז",
+      "explanation": "נועז = אמיץ, מי שלא מפחד לפעול. ״פחדן״ הוא ההפך.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0043",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "הפכים",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "מהו ההפך של ״עשיר״?",
+      "options": [
+        "עני",
+        "חכם",
+        "ישן",
+        "רחוק"
+      ],
+      "correctAnswer": "עני",
+      "explanation": "עשיר – מי שיש לו הרבה. עני – מי שיש לו מעט.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0044",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "ניבים וביטויים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה פירוש הביטוי ״על קצה המזלג״?",
+      "options": [
+        "בקצרה ובתמצית",
+        "באוכל טעים",
+        "בזהירות רבה",
+        "באיחור"
+      ],
+      "correctAnswer": "בקצרה ובתמצית",
+      "explanation": "״לספר על קצה המזלג״ = לספר רק מעט, בקיצור, כמו כמות קטנה שנכנסת בקצה מזלג.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0045",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "ניבים וביטויים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה פירוש הביטוי ״ראש גדול״?",
+      "options": [
+        "מי שלוקח אחריות ועושה יותר מהנדרש",
+        "מי שכואב לו הראש",
+        "מי שגבוה מאוד",
+        "מי שמדבר הרבה"
+      ],
+      "correctAnswer": "מי שלוקח אחריות ועושה יותר מהנדרש",
+      "explanation": "״ראש גדול״ (ההפך מ״ראש קטן״) הוא אדם שיוזם ולוקח אחריות מעבר למה שביקשו ממנו.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0046",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "ניבים וביטויים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״שירה שמה לב שהדלת פתוחה.״ מה פירוש ״שמה לב״?",
+      "options": [
+        "הבחינה",
+        "התאהבה",
+        "נבהלה",
+        "שכחה"
+      ],
+      "correctAnswer": "הבחינה",
+      "explanation": "״לשים לב״ = להבחין, לראות ולהתייחס למשהו.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0047",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "סמיכות",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה צירוף הוא צירוף סמיכות?",
+      "options": [
+        "חדר אוכל",
+        "חדר גדול",
+        "החדר שלי",
+        "בחדר"
+      ],
+      "correctAnswer": "חדר אוכל",
+      "explanation": "בסמיכות שני שמות עצם יוצרים מושג אחד: חדר אוכל. ״חדר גדול״ הוא שם עצם + שם תואר.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0048",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "סמיכות",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מהו הרבים של ״כדור רגל״?",
+      "options": [
+        "כדורי רגל",
+        "כדורים רגל",
+        "כדור רגליים",
+        "כדורי רגליים"
+      ],
+      "correctAnswer": "כדורי רגל",
+      "explanation": "ברבים בסמיכות משתנה רק המילה הראשונה (הנסמך): כדור – כדורי. ״רגל״ נשארת.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0049",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "בניינים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״נכנס״ שייך לאיזה בניין?",
+      "options": [
+        "נפעל",
+        "פעל",
+        "התפעל",
+        "הפעיל"
+      ],
+      "correctAnswer": "נפעל",
+      "explanation": "נכנס, נשאר, נפגש – פעלים בבניין נפעל, שמתחילים ב־נ׳ בזמן עבר.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0050",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "בניינים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״התלבש״ שייך לאיזה בניין?",
+      "options": [
+        "התפעל",
+        "הפעיל",
+        "פיעל",
+        "נפעל"
+      ],
+      "correctAnswer": "התפעל",
+      "explanation": "פעלים בהתפעל מתחילים ב־הת: התלבש, התרחץ, התכונן.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0051",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "בניינים",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "מה משמעותו הנפוצה של בניין התפעל?",
+      "options": [
+        "פעולה שאדם עושה לעצמו",
+        "פעולה שגורמים לאחר לעשות",
+        "פעולה בזמן עבר בלבד",
+        "שם של מקום"
+      ],
+      "correctAnswer": "פעולה שאדם עושה לעצמו",
+      "explanation": "התפעל מבטא לרוב פעולה חוזרת: התלבש = הלביש את עצמו. גרימה לאחר היא משמעות של הפעיל.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0052",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "פיסוק",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מתי משתמשים במירכאות (״ ״)?",
+      "options": [
+        "כדי לצטט דברים שמישהו אמר",
+        "בסוף משפט שאלה",
+        "כדי להפריד בין פריטים ברשימה",
+        "בסוף משפט קריאה"
+      ],
+      "correctAnswer": "כדי לצטט דברים שמישהו אמר",
+      "explanation": "מירכאות מסמנות ציטוט: המורה אמרה: ״מחר יש מבחן״.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0053",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "התאם",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "השלימו: ״הילדות ה___ פתרו את החידה.״",
+      "options": [
+        "חכמות",
+        "חכם",
+        "חכמה",
+        "חכמים"
+      ],
+      "correctAnswer": "חכמות",
+      "explanation": "שם התואר מתאים לשם העצם במין ובמספר: ילדות (נקבה, רבות) → חכמות.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0054",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "גוף וזמן",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "השלימו: ״רונית, את ___ את שיעורי הבית?״",
+      "options": [
+        "סיימת",
+        "סיימתי",
+        "סיימה",
+        "סיימתם"
+      ],
+      "correctAnswer": "סיימת",
+      "explanation": "פונים לרונית (את, נוכחת), לכן ״סיימת״. סיימתי = אני, סיימה = היא, סיימתם = אתם.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0055",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מילות יחס",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "השלימו: ״הספר מונח ___ השולחן.״",
+      "options": [
+        "על",
+        "אבל",
+        "כי",
+        "לכן"
+      ],
+      "correctAnswer": "על",
+      "explanation": "״על״ היא מילת יחס שמציינת מקום. אבל, כי, לכן הן מילות קישור.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0056",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "פעיל וסביל",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "״המכתב נכתב על ידי דנה.״ איזה משפט הוא זה?",
+      "options": [
+        "משפט סביל",
+        "משפט שאלה",
+        "משפט ציווי",
+        "משפט קריאה"
+      ],
+      "correctAnswer": "משפט סביל",
+      "explanation": "במשפט סביל מה שעליו עשו את הפעולה (המכתב) בא בהתחלה, ומי שעשה אותה מופיע אחרי ״על ידי״.",
+      "sourceTag": "curriculum"
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "dataset": "Grade 6 English – Curriculum gaps (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/Curriculum2020.pdf",
+    "references/curriculum/english/grade-6.md",
+    "references/assessments/english.md"
+  ],
+  "questions": [
+    {
+      "id": "bx-6-english-0038",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Past \"to be\"",
+      "curriculumTopic": "english-6-past-to-be",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Yesterday I ___ at home.",
+      "options": [
+        "was",
+        "were",
+        "am",
+        "is"
+      ],
+      "correctAnswer": "was",
+      "explanation": "Yesterday = past. With I we use \"was\".",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0039",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Past \"to be\"",
+      "curriculumTopic": "english-6-past-to-be",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "They ___ at the beach last Saturday.",
+      "options": [
+        "were",
+        "was",
+        "are",
+        "be"
+      ],
+      "correctAnswer": "were",
+      "explanation": "Last Saturday = past. With they we use \"were\".",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0040",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Past \"to be\"",
+      "curriculumTopic": "english-6-past-to-be",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "\"___ you at school yesterday?\"",
+      "options": [
+        "Were",
+        "Was",
+        "Did",
+        "Are"
+      ],
+      "correctAnswer": "Were",
+      "explanation": "A past question with \"to be\" and you: Were you …?",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0041",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Articles",
+      "curriculumTopic": "english-6-articles-plurals",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "I saw ___ elephant at the zoo.",
+      "options": [
+        "an",
+        "a",
+        "two",
+        "much"
+      ],
+      "correctAnswer": "an",
+      "explanation": "elephant starts with a vowel sound, so \"an elephant\".",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0042",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Plurals",
+      "curriculumTopic": "english-6-articles-plurals",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "What is the plural of \"child\"?",
+      "options": [
+        "children",
+        "childs",
+        "childrens",
+        "childes"
+      ],
+      "correctAnswer": "children",
+      "explanation": "child is irregular: one child, two children.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0043",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Plurals",
+      "curriculumTopic": "english-6-articles-plurals",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "What is the plural of \"box\"?",
+      "options": [
+        "boxes",
+        "boxs",
+        "boxies",
+        "box"
+      ],
+      "correctAnswer": "boxes",
+      "explanation": "Nouns ending in -x, -s, -sh, -ch add -es: box → boxes.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0044",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Articles",
+      "curriculumTopic": "english-6-articles-plurals",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "___ sun is very hot today.",
+      "options": [
+        "The",
+        "A",
+        "An",
+        "Some"
+      ],
+      "correctAnswer": "The",
+      "explanation": "There is only one sun, so we use \"the\".",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0045",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Phrasal verbs",
+      "curriculumTopic": "english-6-lexical-chunks-phrasal-verbs",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "It's dark in here. Please ___ the light.",
+      "options": [
+        "turn on",
+        "turn off",
+        "look after",
+        "find out"
+      ],
+      "correctAnswer": "turn on",
+      "explanation": "turn on = להדליק. It's dark, so we need light.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0046",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Phrasal verbs",
+      "curriculumTopic": "english-6-lexical-chunks-phrasal-verbs",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "What does \"look after\" mean?",
+      "options": [
+        "לשמור על / לטפל ב",
+        "לחפש",
+        "להסתכל אחורה",
+        "לגלות"
+      ],
+      "correctAnswer": "לשמור על / לטפל ב",
+      "explanation": "look after = take care of: \"I look after my little sister.\"",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0047",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Phrasal verbs",
+      "curriculumTopic": "english-6-lexical-chunks-phrasal-verbs",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "I want to ___ more about dolphins, so I'm reading a book.",
+      "options": [
+        "find out",
+        "turn off",
+        "give up",
+        "get up"
+      ],
+      "correctAnswer": "find out",
+      "explanation": "find out = לגלות, to learn information.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0048",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Conjunctions",
+      "curriculumTopic": "english-6-conjunctions-because",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "I stayed at home ___ I was sick.",
+      "options": [
+        "because",
+        "but",
+        "or",
+        "so"
+      ],
+      "correctAnswer": "because",
+      "explanation": "\"because\" gives the reason: I was sick.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0049",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Conjunctions",
+      "curriculumTopic": "english-6-conjunctions-because",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Do you want tea ___ juice?",
+      "options": [
+        "or",
+        "but",
+        "because",
+        "so"
+      ],
+      "correctAnswer": "or",
+      "explanation": "\"or\" gives a choice between two things.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0050",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Text types",
+      "curriculumTopic": "english-6-text-types",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which text tells you when the bus leaves?",
+      "options": [
+        "a timetable",
+        "a recipe",
+        "a poem",
+        "a postcard"
+      ],
+      "correctAnswer": "a timetable",
+      "explanation": "A timetable (לוח זמנים) shows times of buses, trains or lessons.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0051",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Text types",
+      "curriculumTopic": "english-6-text-types",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "\"Mix the flour and the eggs. Bake for 20 minutes.\" What kind of text is this?",
+      "options": [
+        "a recipe",
+        "a poem",
+        "an email",
+        "an ad"
+      ],
+      "correctAnswer": "a recipe",
+      "explanation": "Instructions for cooking (mix, bake) are a recipe (מתכון).",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0052",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Inference",
+      "curriculumTopic": "english-6-inference-critical-thinking",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "\"Tom put on his coat, took his umbrella and looked at the grey sky.\" What is the weather probably like?",
+      "options": [
+        "It is going to rain.",
+        "It is very hot.",
+        "It is a sunny day.",
+        "The sky is blue."
+      ],
+      "correctAnswer": "It is going to rain.",
+      "explanation": "The text doesn't say \"rain\", but the coat, the umbrella and the grey sky are clues.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0053",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Fact or opinion",
+      "curriculumTopic": "english-6-inference-critical-thinking",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which sentence is an opinion?",
+      "options": [
+        "Cats are the best pets.",
+        "Cats have four legs.",
+        "Some cats are black.",
+        "Cats drink water."
+      ],
+      "correctAnswer": "Cats are the best pets.",
+      "explanation": "\"the best\" is what someone thinks – an opinion. The others are facts.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0054",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Quantifiers",
+      "curriculumTopic": "english-6-quantifiers-countable",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "There isn't ___ milk in the fridge.",
+      "options": [
+        "any",
+        "some",
+        "many",
+        "a"
+      ],
+      "correctAnswer": "any",
+      "explanation": "In negative sentences we use \"any\". milk is uncountable, so not \"many\" or \"a\".",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0055",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Reading",
+      "curriculumTopic": "english-6-reading-comprehension",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "\"Maya has a dog called Max. Every morning she takes Max to the park. On Fridays her brother Noam takes him, because Maya has a dance class.\" Who takes Max to the park on Fridays?",
+      "options": [
+        "Noam",
+        "Maya",
+        "Max",
+        "Maya's teacher"
+      ],
+      "correctAnswer": "Noam",
+      "explanation": "The text says \"On Fridays her brother Noam takes him\".",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0056",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Poems and stories",
+      "curriculumTopic": "english-6-creative-text-response",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "\"The wind sang a song in the trees.\" What does the writer mean?",
+      "options": [
+        "The wind made a sound in the trees.",
+        "The trees could sing.",
+        "A child sang in the trees.",
+        "The wind stopped."
+      ],
+      "correctAnswer": "The wind made a sound in the trees.",
+      "explanation": "The writer describes the wind as if it were a person (personification). It means the wind was making a sound.",
+      "sourceTag": "curriculum"
+    }
+  ]
+}

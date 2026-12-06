@@ -1,0 +1,301 @@
+{
+  "dataset": "Grade 3 English – Basics mix (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/Curriculum2020.pdf"
+  ],
+  "questions": [
+    {
+      "id": "bx-3-english-0075",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Colors",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Which word is a color?",
+      "options": [
+        "blue",
+        "chair",
+        "run",
+        "big"
+      ],
+      "correctAnswer": "blue",
+      "explanation": "blue = כחול, a color. chair = כיסא, run = לרוץ, big = גדול.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0076",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Food",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Choose the word for תפוח.",
+      "options": [
+        "apple",
+        "banana",
+        "orange",
+        "grape"
+      ],
+      "correctAnswer": "apple",
+      "explanation": "apple = תפוח. banana = בננה, orange = תפוז, grape = ענב.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0077",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Numbers",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Complete: seven, eight, ___",
+      "options": [
+        "nine",
+        "ten",
+        "six",
+        "five"
+      ],
+      "correctAnswer": "nine",
+      "explanation": "7, 8, 9 – after eight comes nine (תשע).",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0078",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Verbs",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Which word means לרוץ?",
+      "options": [
+        "run",
+        "jump",
+        "swim",
+        "sit"
+      ],
+      "correctAnswer": "run",
+      "explanation": "run = לרוץ. jump = לקפוץ, swim = לשחות, sit = לשבת.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0079",
+      "grade": 3,
+      "subject": "English",
+      "topic": "a / an",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "I have ___ apple.",
+      "options": [
+        "an",
+        "a",
+        "is",
+        "are"
+      ],
+      "correctAnswer": "an",
+      "explanation": "apple starts with a vowel sound (a), so we say \"an apple\".",
+      "sourceTag": "curriculum_enrichment",
+      "curriculumTopic": "english-3-a-an"
+    },
+    {
+      "id": "bx-3-english-0080",
+      "grade": 3,
+      "subject": "English",
+      "topic": "a / an",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "I have ___ ball.",
+      "options": [
+        "a",
+        "an",
+        "am",
+        "is"
+      ],
+      "correctAnswer": "a",
+      "explanation": "ball starts with a consonant sound (b), so we say \"a ball\".",
+      "sourceTag": "curriculum_enrichment",
+      "curriculumTopic": "english-3-a-an"
+    },
+    {
+      "id": "bx-3-english-0081",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Prepositions",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "The cat is ___ the box. (בתוך)",
+      "options": [
+        "in",
+        "on",
+        "under",
+        "at"
+      ],
+      "correctAnswer": "in",
+      "explanation": "in = בתוך. on = על, under = מתחת.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0082",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Prepositions",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "The book is ___ the table. (על)",
+      "options": [
+        "on",
+        "in",
+        "under",
+        "at"
+      ],
+      "correctAnswer": "on",
+      "explanation": "on = על. The book is on the table – הספר על השולחן.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0083",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Opposites",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Choose the opposite of \"big\".",
+      "options": [
+        "small",
+        "tall",
+        "long",
+        "old"
+      ],
+      "correctAnswer": "small",
+      "explanation": "big = גדול, small = קטן.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0084",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Opposites",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Choose the opposite of \"hot\".",
+      "options": [
+        "cold",
+        "wet",
+        "new",
+        "fast"
+      ],
+      "correctAnswer": "cold",
+      "explanation": "hot = חם, cold = קר.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0085",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Weather",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "It is raining. Take your ___.",
+      "options": [
+        "umbrella",
+        "ball",
+        "pencil",
+        "spoon"
+      ],
+      "correctAnswer": "umbrella",
+      "explanation": "umbrella = מטרייה – we take it when it rains.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0086",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Clothes",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "What do you wear on your feet?",
+      "options": [
+        "shoes",
+        "hat",
+        "shirt",
+        "gloves"
+      ],
+      "correctAnswer": "shoes",
+      "explanation": "shoes = נעליים, on your feet. hat goes on the head, gloves on the hands.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0087",
+      "grade": 3,
+      "subject": "English",
+      "topic": "have / has",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "I ___ two hands.",
+      "options": [
+        "have",
+        "has",
+        "am",
+        "is"
+      ],
+      "correctAnswer": "have",
+      "explanation": "With I, you, we, they we use \"have\".",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0088",
+      "grade": 3,
+      "subject": "English",
+      "topic": "have / has",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "He ___ a red bike.",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "are"
+      ],
+      "correctAnswer": "has",
+      "explanation": "With he, she, it we use \"has\": He has a red bike.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0089",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Spelling",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Which word is spelled correctly?",
+      "options": [
+        "school",
+        "scool",
+        "skool",
+        "schol"
+      ],
+      "correctAnswer": "school",
+      "explanation": "school (בית ספר) is spelled s-c-h-o-o-l.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-english-0090",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Conversation",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "\"What is your name?\" Choose the best answer.",
+      "options": [
+        "My name is Dana.",
+        "I am fine.",
+        "I am eight.",
+        "It is blue."
+      ],
+      "correctAnswer": "My name is Dana.",
+      "explanation": "The question asks for a name, so we answer \"My name is ...\". \"I am fine\" answers \"How are you?\".",
+      "sourceTag": "curriculum"
+    }
+  ]
+}

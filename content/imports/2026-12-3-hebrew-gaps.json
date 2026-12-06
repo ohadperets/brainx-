@@ -1,0 +1,411 @@
+{
+  "dataset": "Grade 3 Hebrew – Curriculum gaps (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/Curriculum/hebrew-1-6.pdf",
+    "references/curriculum/hebrew/grade-3.md"
+  ],
+  "questions": [
+    {
+      "id": "bx-3-hebrew-0079",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "כינויי גוף",
+      "curriculumTopic": "hebrew-3-pronouns",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "״יואב קורא ספר.״ איזה כינוי גוף אפשר לכתוב במקום ״יואב״?",
+      "options": [
+        "הוא",
+        "היא",
+        "הם",
+        "אתה"
+      ],
+      "correctAnswer": "הוא",
+      "explanation": "יואב הוא אחד, זכר, ומדברים עליו – לכן ״הוא״.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0080",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "כינויי גוף",
+      "curriculumTopic": "hebrew-3-pronouns",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״מיכל ודנה הלכו לים.״ איזה כינוי גוף מתאים במקום ״מיכל ודנה״?",
+      "options": [
+        "הן",
+        "הם",
+        "היא",
+        "אנחנו"
+      ],
+      "correctAnswer": "הן",
+      "explanation": "מיכל ודנה הן שתיים, נקבה – לכן ״הן״. ״הם״ הוא לזכר רבים.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0081",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "שמות המספר",
+      "curriculumTopic": "hebrew-3-numbers-gender",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "השלימו: ״יש לי ___ ספרים.״ (3)",
+      "options": [
+        "שלושה",
+        "שלוש",
+        "שלושת",
+        "שלישי"
+      ],
+      "correctAnswer": "שלושה",
+      "explanation": "״ספר״ הוא זכר. עם זכר אומרים ״שלושה״: שלושה ספרים. ״שלוש״ – לנקבה.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0082",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "שמות המספר",
+      "curriculumTopic": "hebrew-3-numbers-gender",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "השלימו: ״בתיק יש ___ מחברות.״ (2)",
+      "options": [
+        "שתי",
+        "שני",
+        "שתיים",
+        "שניים"
+      ],
+      "correctAnswer": "שתי",
+      "explanation": "״מחברת״ היא נקבה. לפני שם עצם בנקבה אומרים ״שתי״: שתי מחברות.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0083",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "מילות קישור",
+      "curriculumTopic": "hebrew-3-connectives",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "השלימו: ״רציתי לשחק בחוץ, ___ ירד גשם.״",
+      "options": [
+        "אבל",
+        "לכן",
+        "וגם",
+        "כדי"
+      ],
+      "correctAnswer": "אבל",
+      "explanation": "״אבל״ מציינת ניגוד: רציתי לשחק – אך הגשם הפריע.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0084",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "מילות קישור",
+      "curriculumTopic": "hebrew-3-connectives",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "השלימו: ״נועה התאמנה הרבה, ___ ניצחה בתחרות.״",
+      "options": [
+        "לכן",
+        "אבל",
+        "למרות",
+        "אולם"
+      ],
+      "correctAnswer": "לכן",
+      "explanation": "״לכן״ מציינת תוצאה: האימון הוביל לניצחון.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0085",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "מילות יחס",
+      "curriculumTopic": "hebrew-3-prepositions",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״הספר הזה שייך לי.״ איך אפשר לומר זאת אחרת?",
+      "options": [
+        "הספר הזה שלי.",
+        "הספר הזה אותי.",
+        "הספר הזה איתי.",
+        "הספר הזה בי."
+      ],
+      "correctAnswer": "הספר הזה שלי.",
+      "explanation": "״שלי״ = של + אני, ומציינת שייכות.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0086",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "מילות יחס",
+      "curriculumTopic": "hebrew-3-prepositions",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״באתי לגן עם דני.״ במקום ״עם דני״ אפשר לומר:",
+      "options": [
+        "איתו",
+        "אותו",
+        "לו",
+        "שלו"
+      ],
+      "correctAnswer": "איתו",
+      "explanation": "״איתו״ = עם + הוא.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0087",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "ניבים וביטויים",
+      "curriculumTopic": "hebrew-3-idioms",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה פירוש הביטוי ״כמו שתי טיפות מים״?",
+      "options": [
+        "דומים מאוד",
+        "רטובים מאוד",
+        "צמאים מאוד",
+        "שונים מאוד"
+      ],
+      "correctAnswer": "דומים מאוד",
+      "explanation": "אומרים על שני אנשים או דברים שנראים כמעט אותו דבר, כמו שתי טיפות מים.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0088",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "ניבים וביטויים",
+      "curriculumTopic": "hebrew-3-idioms",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "על מי אומרים שיש לו ״ידיים שמאליות״?",
+      "options": [
+        "על מי שלא מצליח בעבודות ידיים",
+        "על מי שכותב ביד שמאל",
+        "על מי שקר לו בידיים",
+        "על מי שעוזר לכולם"
+      ],
+      "correctAnswer": "על מי שלא מצליח בעבודות ידיים",
+      "explanation": "זה ביטוי, לא תיאור של היד: מי שיש לו ״ידיים שמאליות״ מתקשה לתקן, לבנות או ליצור בידיים.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0089",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "עובדה ודעה",
+      "curriculumTopic": "hebrew-3-fact-opinion",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה משפט הוא דעה?",
+      "options": [
+        "גלידת שוקולד היא הכי טעימה.",
+        "לחתול יש ארבע רגליים.",
+        "בשבוע יש שבעה ימים.",
+        "ירושלים היא עיר בישראל."
+      ],
+      "correctAnswer": "גלידת שוקולד היא הכי טעימה.",
+      "explanation": "דעה היא מה שמישהו חושב, ואחרים יכולים לחשוב אחרת. את שאר המשפטים אפשר לבדוק – הם עובדות.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0090",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "עובדה ודעה",
+      "curriculumTopic": "hebrew-3-fact-opinion",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה משפט הוא עובדה?",
+      "options": [
+        "כשמחממים מים מאוד, הם רותחים.",
+        "הקיץ היא העונה הכי כיפית.",
+        "ציור הוא התחביב הכי יפה.",
+        "כולם אוהבים כדורגל."
+      ],
+      "correctAnswer": "כשמחממים מים מאוד, הם רותחים.",
+      "explanation": "עובדה אפשר לבדוק ולהוכיח. ״הכי כיפית״ ו״הכי יפה״ הן דעות.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0091",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "הסקת מסקנות",
+      "curriculumTopic": "hebrew-3-reading-inference",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "״עומר נכנס הביתה רטוב לגמרי, וסגר את המטרייה.״ מה אפשר להסיק?",
+      "options": [
+        "בחוץ יורד גשם.",
+        "עומר שחה בבריכה.",
+        "בחוץ חם ויבש.",
+        "עומר שכח את המטרייה."
+      ],
+      "correctAnswer": "בחוץ יורד גשם.",
+      "explanation": "לא כתוב שיורד גשם, אבל המטרייה והבגדים הרטובים מרמזים על כך.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0092",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "הסקת מסקנות",
+      "curriculumTopic": "hebrew-3-reading-inference",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "״מאיה פיהקה, שפשפה את העיניים וכיבתה את האור.״ מה מאיה עומדת לעשות?",
+      "options": [
+        "ללכת לישון",
+        "לאכול ארוחת בוקר",
+        "לצאת לטיול",
+        "להכין שיעורי בית"
+      ],
+      "correctAnswer": "ללכת לישון",
+      "explanation": "פיהוק ושפשוף עיניים הם סימנים לעייפות, וכיבוי האור מרמז שהיא הולכת לישון.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0093",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "מטרת הטקסט",
+      "curriculumTopic": "hebrew-3-text-purpose-topic",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה המטרה של מתכון?",
+      "options": [
+        "להסביר איך מכינים מאכל",
+        "לספר סיפור מצחיק",
+        "לשכנע לקנות מוצר",
+        "לתאר מקום יפה"
+      ],
+      "correctAnswer": "להסביר איך מכינים מאכל",
+      "explanation": "מתכון הוא טקסט של הוראות: רשימת מצרכים ושלבי הכנה.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0094",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "טקסט מידעי",
+      "curriculumTopic": "hebrew-3-information-texts",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "בספר מידע, איפה נמצא את רשימת הפרקים ואת מספרי העמודים?",
+      "options": [
+        "בתוכן העניינים",
+        "בכותרת",
+        "באיור",
+        "בסוף כל פרק"
+      ],
+      "correctAnswer": "בתוכן העניינים",
+      "explanation": "תוכן העניינים מופיע בתחילת הספר ומראה איזה פרק מתחיל באיזה עמוד.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0095",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "שירה",
+      "curriculumTopic": "hebrew-3-poetry",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איזו מילה מתחרזת עם ״שמש״?",
+      "options": [
+        "חמש",
+        "ירח",
+        "כוכב",
+        "שמיים"
+      ],
+      "correctAnswer": "חמש",
+      "explanation": "שמש – חמש: שתי המילים מסתיימות באותו צליל ״־מֶשׁ״.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0096",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "שירה",
+      "curriculumTopic": "hebrew-3-poetry",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה נקרא ״בית״ בשיר?",
+      "options": [
+        "קבוצה של שורות בשיר",
+        "המילה האחרונה בשורה",
+        "שם השיר",
+        "המשורר שכתב את השיר"
+      ],
+      "correctAnswer": "קבוצה של שורות בשיר",
+      "explanation": "שיר מחולק לבתים, וכל בית הוא כמה שורות שבאות יחד.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0097",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "משל ואגדה",
+      "curriculumTopic": "hebrew-3-folk-genres",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מהו משל?",
+      "options": [
+        "סיפור קצר שמלמד מוסר השכל",
+        "שיר עם חריזה",
+        "טקסט שמסביר עובדות",
+        "מכתב לחבר"
+      ],
+      "correctAnswer": "סיפור קצר שמלמד מוסר השכל",
+      "explanation": "במשל (למשל ״הארנב והצב״) הדמויות הן לעיתים בעלי חיים, ובסוף יש לקח.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0098",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "סיפור",
+      "curriculumTopic": "hebrew-3-literature-story",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מי היא ״הדמות הראשית״ בסיפור?",
+      "options": [
+        "הדמות שהסיפור עוסק בה בעיקר",
+        "הדמות הראשונה שמופיעה",
+        "מי שכתב את הסיפור",
+        "הדמות המצחיקה ביותר"
+      ],
+      "correctAnswer": "הדמות שהסיפור עוסק בה בעיקר",
+      "explanation": "הדמות הראשית נמצאת במרכז העלילה. היא לא בהכרח מופיעה ראשונה.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-hebrew-0099",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "ניקוד",
+      "curriculumTopic": "hebrew-3-nikud-reading",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "מה פירוש המילה ״סַפָּר״ (עם הניקוד הזה)?",
+      "options": [
+        "מי שגוזר שיער",
+        "דבר שקוראים בו",
+        "סיפר סיפור (פועל)",
+        "אזור גבול"
+      ],
+      "correctAnswer": "מי שגוזר שיער",
+      "explanation": "בלי ניקוד כל המילים נכתבות ״ספר״. הניקוד מבחין: סַפָּר – גוזר שיער, סֵפֶר – קוראים בו, סִפֵּר – פועל, סְפָר – אזור גבול.",
+      "sourceTag": "curriculum"
+    }
+  ]
+}

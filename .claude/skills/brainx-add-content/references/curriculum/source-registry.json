@@ -1,0 +1,1439 @@
+{
+  "schoolYear": "2026-2027 (תשפ״ז)",
+  "checkedAt": "2026-12-06",
+  "note": "Every URL tried while building the curriculum library, with status. Refresh by re-fetching; keep dead URLs with status unavailable/replaced.",
+  "sources": [
+    {
+      "id": "math-new-grade1",
+      "subject": "mathematics",
+      "title": "תוכנית הלימודים החדשה לכיתה א' (מתמטיקה)",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2023/Newprogramgrade1.pdf",
+      "publisher": "משרד החינוך – המזכירות הפדגוגית",
+      "publicationDate": "unknown (folder math2023)",
+      "schoolYear": "תשפ\"ה onward (grade 1)",
+      "grades": [
+        1
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Reachable PDF (34 KB text). Only first ~10 KB (pp.1-4) read."
+    },
+    {
+      "id": "math-new-grade2",
+      "subject": "mathematics",
+      "title": "תוכנית הלימודים החדשה לכיתה ב' (מתמטיקה)",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2023/Newprogramgrade2.pdf",
+      "publisher": "משרד החינוך – המזכירות הפדגוגית",
+      "publicationDate": "unknown (folder math2023)",
+      "schoolYear": "תשפ\"ו onward (grade 2)",
+      "grades": [
+        2
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Reachable (41 KB text). Only pp.1-4 read."
+    },
+    {
+      "id": "math-new-grade3",
+      "subject": "mathematics",
+      "title": "תוכנית הלימודים החדשה לכיתה ג' (מתמטיקה)",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2023/Newprogramgrade3.pdf",
+      "publisher": "משרד החינוך – המזכירות הפדגוגית",
+      "publicationDate": "unknown (folder math2023)",
+      "schoolYear": "תשפ\"ז onward (grade 3)",
+      "grades": [
+        3
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Whole document read (19 PDF pages). Primary source for grade 3 in 2026-27. No fractions, no length/weight; adds area and boxes."
+    },
+    {
+      "id": "math-new-grade4",
+      "subject": "mathematics",
+      "title": "תוכנית הלימודים החדשה לכיתה ד' (מתמטיקה)",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2023/Newprogramgrade4.pdf",
+      "publisher": "משרד החינוך – המזכירות הפדגוגית",
+      "publicationDate": "unknown (folder math2023)",
+      "schoolYear": "expected תשפ\"ח onward (inferred from rollout)",
+      "grades": [
+        4
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Reachable (53 KB text). Only pp.1-4 read. Not in force for grade 4 in תשפ\"ז."
+    },
+    {
+      "id": "math-new-grade5",
+      "subject": "mathematics",
+      "title": "תוכנית הלימודים החדשה לכיתה ה' (מתמטיקה)",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2023/Newprogramgrade5.pdf",
+      "publisher": "משרד החינוך – המזכירות הפדגוגית",
+      "publicationDate": "unknown (folder math2023)",
+      "schoolYear": "expected תשפ\"ט onward (inferred)",
+      "grades": [
+        5
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Reachable (56 KB text). Only pp.1-5 read."
+    },
+    {
+      "id": "math-new-grade6",
+      "subject": "mathematics",
+      "title": "תוכנית הלימודים החדשה לכיתה ו' (מתמטיקה)",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2023/Newprogramgrade6.pdf",
+      "publisher": "משרד החינוך – המזכירות הפדגוגית",
+      "publicationDate": "unknown (folder math2023)",
+      "schoolYear": "expected תש\"ץ onward (inferred)",
+      "grades": [
+        6
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Reachable (43 KB text). Only pp.1-6 read. Not in force for grade 6 in תשפ\"ז."
+    },
+    {
+      "id": "math-2006-kita1",
+      "subject": "mathematics",
+      "title": "תוכנית לימודים במתמטיקה לכיתות א-ו (2006) – כיתה א'",
+      "url": "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/kita1.pdf",
+      "publisher": "משרד החינוך – האגף לתכנון ולפיתוח תכניות לימודים",
+      "publicationDate": "2006",
+      "schoolYear": "תשס\"ו–תשפ\"ד (grade 1); superseded",
+      "grades": [
+        1
+      ],
+      "type": "curriculum",
+      "status": "replaced",
+      "replacedBy": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2023/Newprogramgrade1.pdf",
+      "checkedAt": "2026-12-06",
+      "notes": "Still reachable; no longer linked from the pop curriculum page. Outline (printed p.17) read, rest truncated."
+    },
+    {
+      "id": "math-2006-kita2",
+      "subject": "mathematics",
+      "title": "תוכנית 2006 – כיתה ב'",
+      "url": "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/kita2.pdf",
+      "publisher": "משרד החינוך",
+      "publicationDate": "2006",
+      "schoolYear": "until תשפ\"ה (grade 2); superseded",
+      "grades": [
+        2
+      ],
+      "type": "curriculum",
+      "status": "replaced",
+      "replacedBy": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2023/Newprogramgrade2.pdf",
+      "checkedAt": "2026-12-06",
+      "notes": "Reachable; outline p.33 read, rest truncated."
+    },
+    {
+      "id": "math-2006-kita3",
+      "subject": "mathematics",
+      "title": "תוכנית 2006 – כיתה ג'",
+      "url": "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/kita3.pdf",
+      "publisher": "משרד החינוך",
+      "publicationDate": "2006",
+      "schoolYear": "until תשפ\"ו (grade 3); superseded in תשפ\"ז",
+      "grades": [
+        3
+      ],
+      "type": "curriculum",
+      "status": "replaced",
+      "replacedBy": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2023/Newprogramgrade3.pdf",
+      "checkedAt": "2026-12-06",
+      "notes": "Whole document read (printed pp.53-74). Used for legacy topics."
+    },
+    {
+      "id": "math-2006-kita4",
+      "subject": "mathematics",
+      "title": "תוכנית 2006 – כיתה ד'",
+      "url": "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/kita4.pdf",
+      "publisher": "משרד החינוך",
+      "publicationDate": "2006",
+      "schoolYear": "in force for grade 4 in תשפ\"ז",
+      "grades": [
+        4
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Linked from pop curriculum page. Outline p.75 and pp.76-80 read; rest truncated."
+    },
+    {
+      "id": "math-2006-kita5",
+      "subject": "mathematics",
+      "title": "תוכנית 2006 – כיתה ה'",
+      "url": "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/kita5.pdf",
+      "publisher": "משרד החינוך",
+      "publicationDate": "2006",
+      "schoolYear": "in force for grade 5 in תשפ\"ז",
+      "grades": [
+        5
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Outline p.97 (text ended at section ה) and pp.98-101 read; rest truncated."
+    },
+    {
+      "id": "math-2006-kita6",
+      "subject": "mathematics",
+      "title": "תוכנית 2006 – כיתה ו'",
+      "url": "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/kita6.pdf",
+      "publisher": "משרד החינוך",
+      "publicationDate": "2006",
+      "schoolYear": "in force for grade 6 in תשפ\"ז",
+      "grades": [
+        6
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Whole document read (printed pp.117-140)."
+    },
+    {
+      "id": "math-2006-mavo",
+      "subject": "mathematics",
+      "title": "תוכנית 2006 – מבוא (תוכן עניינים, תפיסה, חלוקת זמן, כישורים, הערכה)",
+      "url": "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/mavo1.pdf",
+      "publisher": "משרד החינוך",
+      "publicationDate": "2006",
+      "schoolYear": "applies with the 2006 grade files",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Printed pp.1-8 read (of 46 KB). 75% numbers / 25% geometry; calculator only in grade 6; data projects grades 2-6."
+    },
+    {
+      "id": "math-mafmar-tashpav",
+      "subject": "mathematics",
+      "title": "חוזר מפמ\"ר מתמטיקה בחינוך היסודי תשפ\"ו (1/תשפ\"ו)",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2025/mafmar_yesodi2025.pdf",
+      "publisher": "משרד החינוך – הפיקוח על הוראת המתמטיקה ביסודי (ד\"ר דורית נריה)",
+      "publicationDate": "2025-08-05",
+      "schoolYear": "תשפ\"ו",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Whole document read. Rollout (grades 1-2 new, 3-6 old in תשפ\"ו), ≥5 weekly hours, ~20% geometry, grade-6 emphases, assessment tools."
+    },
+    {
+      "id": "math-mafmar-tashpaz-guess",
+      "subject": "mathematics",
+      "title": "חוזר מפמ\"ר תשפ\"ז (guessed URL)",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2026/mafmar_yesodi2026.pdf",
+      "publisher": "משרד החינוך",
+      "publicationDate": "unknown",
+      "schoolYear": "תשפ\"ז",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "unavailable",
+      "checkedAt": "2026-12-06",
+      "notes": "HTTP 404. Guessed by analogy with the תשפ\"ו path. RAMA says the תשפ\"ז circular is expected before the school year; not found."
+    },
+    {
+      "id": "math-teaching-plan-2024",
+      "subject": "mathematics",
+      "title": "תכנית להוראת המתמטיקה – צומחים מחדש (פריסת נושאים, 'אפשר לא ללמד', כלי הערכה)",
+      "url": "https://meyda.education.gov.il/files/Mahoz_Telaviv/maths/lemida/program%20for%20teaching2023.pdf",
+      "publisher": "משרד החינוך – הפיקוח על הוראת המתמטיקה (hosted in the Tel Aviv district folder)",
+      "publicationDate": "2024-01-23",
+      "schoolYear": "תשפ\"ד",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Whole document read (23 pp.). Source of the deferrable-topic lists; RAMA specs refer to the yearly successor document (not found for תשפ\"ז)."
+    },
+    {
+      "id": "math-pop-yesodi",
+      "subject": "mathematics",
+      "title": "מתמטיקה ליסודי – מרחב פדגוגי",
+      "url": "https://pop.education.gov.il/tchumey_daat/matmatika/yesodi/",
+      "publisher": "משרד החינוך – פורטל עובדי הוראה",
+      "publicationDate": "live page",
+      "schoolYear": "current",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "teaching-material",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Hub page; links to the new-curriculum page and to the מפמ\"ר site."
+    },
+    {
+      "id": "math-pop-curriculum",
+      "subject": "mathematics",
+      "title": "תוכנית הלימודים (מתמטיקה יסודי) – מרחב פדגוגי",
+      "url": "https://pop.education.gov.il/tchumey_daat/matmatika/yesodi/oraat-math/tohnit-limudim/",
+      "publisher": "משרד החינוך",
+      "publicationDate": "live page",
+      "schoolYear": "תשפ\"ו/תשפ\"ז",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "States: תשפ\"ו grades 1-2 new, 3-6 old; תשפ\"ז grade 3 joins. Links old mavo1/kita4-6, Arabic versions, 'ציוני דרך' (Mevoeret) per-topic PDFs (not opened)."
+    },
+    {
+      "id": "math-pop-new-curriculum",
+      "subject": "mathematics",
+      "title": "תוכנית לימודים חדשה במתמטיקה ליסודי – מרחב פדגוגי",
+      "url": "https://pop.education.gov.il/tchumey_daat/matmatika/yesodi/oraat-math/new-curriculum/",
+      "publisher": "משרד החינוך",
+      "publicationDate": "live page",
+      "schoolYear": "תשפ\"ה onward",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Links Newprogramgrade1..6.pdf."
+    },
+    {
+      "id": "math-mevoeret-mavo",
+      "subject": "mathematics",
+      "title": "תוכנית לימודים מבוארת / ציוני דרך – מבוא",
+      "url": "http://meyda.education.gov.il/files/Tochniyot_Limudim/Math/Yesodi/Mevoeret/MevoeretMavo.pdf",
+      "publisher": "משרד החינוך",
+      "publicationDate": "unknown",
+      "schoolYear": "2006 program companion",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "teaching-material",
+      "status": "unavailable",
+      "checkedAt": "2026-12-06",
+      "notes": "Listed on the pop curriculum page; not fetched (status of the file unknown). Per-grade/topic files (A.*, B.*, C.*, D.*, E.*, F.*.pdf) also listed, not fetched."
+    },
+    {
+      "id": "math-mafmar-site",
+      "subject": "mathematics",
+      "title": "שולחן מפמ\"ר מתמטיקה יסודי",
+      "url": "https://mathematics-elementary.education.gov.il/",
+      "publisher": "משרד החינוך",
+      "publicationDate": "live site",
+      "schoolYear": "current",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "unavailable",
+      "checkedAt": "2026-12-06",
+      "notes": "Fetch timed out (upstream timeout) once; not retried. A search result claimed a תשפ\"ז circular is published there — unverified."
+    },
+    {
+      "id": "math-rama-6-2025-page",
+      "subject": "mathematics",
+      "title": "ראמ\"ה – בחינה במתמטיקה לכיתה ו' נוסח בעברית תשפ\"ה",
+      "url": "https://rama.gov.il/assessments/math-heb-6-2025",
+      "publisher": "ראמ\"ה",
+      "publicationDate": "2025",
+      "schoolYear": "תשפ\"ה",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Exam on 14.5.2025. Links booklet A/B, rubric, מבדקית zip and spec. Booklets intentionally not opened."
+    },
+    {
+      "id": "math-rama-6-2025-spec",
+      "subject": "mathematics",
+      "title": "מפרט למבחן תנופה במתמטיקה לכיתות ו', תשפ\"ה",
+      "url": "https://meyda.education.gov.il/files/Rama/Mifrat_Math_LangH_6_25.pdf",
+      "publisher": "ראמ\"ה",
+      "publicationDate": "2025",
+      "schoolYear": "תשפ\"ה",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Whole read. ~25 items; weights 45/20/25/10 with sub-topic table; excludes ratio and scale."
+    },
+    {
+      "id": "math-rama-6-2025-booklets",
+      "subject": "mathematics",
+      "title": "ראמ\"ה תשפ\"ה – חוברת מבחן ו' נוסח א/ב, מחוון, מבדקית",
+      "url": "https://meyda.education.gov.il/files/Rama/math-heb-6-2025-A.pdf",
+      "publisher": "ראמ\"ה",
+      "publicationDate": "2025",
+      "schoolYear": "תשפ\"ה",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "unavailable",
+      "checkedAt": "2026-12-06",
+      "notes": "Not fetched on purpose (copyright / avoid copying items). Related: math-heb-6-2025-B.pdf, mechvan-math-heb-6-2025.pdf, math-6-2025.zip."
+    },
+    {
+      "id": "math-rama-6-2026-page",
+      "subject": "mathematics",
+      "title": "ראמ\"ה – מבחן במתמטיקה לכיתה ו' תשפ\"ו",
+      "url": "https://rama.gov.il/assessments/tnufa-math-6-2026",
+      "publisher": "ראמ\"ה",
+      "publicationDate": "2025/2026",
+      "schoolYear": "תשפ\"ו",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Exam 6.5.2026; thinking levels; mandatory topics only."
+    },
+    {
+      "id": "math-rama-6-2026-spec",
+      "subject": "mathematics",
+      "title": "מפרט למבחן תנופה במתמטיקה לכיתה ו' – תשפ\"ו",
+      "url": "https://meyda.education.gov.il/files/Rama/Mifrat_Heb_Math_6.pdf",
+      "publisher": "ראמ\"ה",
+      "publicationDate": "2025",
+      "schoolYear": "תשפ\"ו",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Whole read. Same weights; excludes topics 'אפשר לא ללמד' per תשפ\"ה teaching recommendations."
+    },
+    {
+      "id": "math-rama-6-2027-page",
+      "subject": "mathematics",
+      "title": "ראמ\"ה – מבחן במתמטיקה לכיתה ו' תשפ\"ז",
+      "url": "https://rama.gov.il/assessments/tnufa-math-6-2027",
+      "publisher": "ראמ\"ה",
+      "publicationDate": "2026",
+      "schoolYear": "תשפ\"ז",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Exam 8.6.2027."
+    },
+    {
+      "id": "math-rama-6-2027-spec",
+      "subject": "mathematics",
+      "title": "מפרט למבחן תנופה במתמטיקה לכיתה ו' – תשפ\"ז",
+      "url": "https://meyda.education.gov.il/files/Rama/Mifrat_math_6_2027.pdf",
+      "publisher": "ראמ\"ה",
+      "publicationDate": "2026",
+      "schoolYear": "תשפ\"ז",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Whole read. Weights 45/20/10/25; 40% word problems; no calculator; 90 min."
+    },
+    {
+      "id": "math-rama-2027-calendar",
+      "subject": "mathematics",
+      "title": "ראמ\"ה – מערך הערכה תשפ\"ז (מועדים)",
+      "url": "https://rama.gov.il/go/27",
+      "publisher": "ראמ\"ה",
+      "publicationDate": "2026",
+      "schoolYear": "תשפ\"ז",
+      "grades": [
+        4,
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "First ~20 KB of 39 KB read. Grade 4: mother tongue only; grade 6 math 8/6/2027."
+    },
+    {
+      "id": "math-rama-mipuy-3",
+      "subject": "mathematics",
+      "title": "ראמ\"ה – מיפויים לתחילת השנה: מתמטיקה לכיתה ג'",
+      "url": "https://rama.gov.il/tools/mipuy-math-heb-3",
+      "publisher": "ראמ\"ה",
+      "publicationDate": "unknown",
+      "schoolYear": "current",
+      "grades": [
+        3
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Page read; linked docx (Math_LangH_3_Q/M/D) not opened."
+    },
+    {
+      "id": "math-tfisat-lemida",
+      "subject": "mathematics",
+      "title": "מסמך תפיסת הלמידה המעודכנת (מתמטיקה) – mathmikod",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2023/mathmikod.PDF",
+      "publisher": "משרד החינוך",
+      "publicationDate": "unknown",
+      "schoolYear": "referenced by RAMA תשפ\"ו",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "unavailable",
+      "checkedAt": "2026-12-06",
+      "notes": "Referenced by the תשפ\"ו RAMA page; not fetched."
+    },
+    {
+      "id": "math-rama-eval-report",
+      "subject": "mathematics",
+      "title": "דו\"ח צוות מערך ההערכה החדש (2023)",
+      "url": "https://meyda.education.gov.il/files/Rama/Evaluation-team-report-2326.pdf",
+      "publisher": "ראמ\"ה",
+      "publicationDate": "2023",
+      "schoolYear": "2023 onward",
+      "grades": [
+        4,
+        6
+      ],
+      "type": "assessment",
+      "status": "unavailable",
+      "checkedAt": "2026-12-06",
+      "notes": "Referenced by RAMA FAQ (replacement of מיצ\"ב cycles); not fetched."
+    },
+    {
+      "id": "heb-curriculum-1-6",
+      "subject": "hebrew",
+      "title": "תוכנית הלימודים בחינוך לשוני: עברית – שפה, ספרות ותרבות, לבית הספר היסודי הממלכתי והממלכתי-דתי",
+      "url": "https://meyda.education.gov.il/files/Curriculum/hebrew-1-6.pdf",
+      "publisher": "Ministry of Education, Pedagogical Secretariat",
+      "publicationDate": "התשס״ג (2002/2003), digitised re-issue",
+      "schoolYear": "in force 2026-2027 (linked as the current elementary curriculum)",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "105 pages read in full. Milestones at end of grades 2, 4, 6 (pp. 78-91); three-column tables merged in text extraction, column placement partly reconstructed. Underlined must-name terms not visible in extraction."
+    },
+    {
+      "id": "heb-pop-yesodi",
+      "subject": "hebrew",
+      "title": "עברית: חינוך לשוני | יסודי (Ministry pedagogical portal)",
+      "url": "https://pop.education.gov.il/tchumey_daat/ivrit_chinhch_leshony/yesodi/",
+      "publisher": "Ministry of Education",
+      "publicationDate": "web page",
+      "schoolYear": "2026-2027",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Hub page: Kol Kore fluency programme (grades 2-6), Kria Mehana, curriculum, assessment links."
+    },
+    {
+      "id": "heb-pop-curriculum-page",
+      "subject": "hebrew",
+      "title": "תוכנית הלימודים (elementary Hebrew curriculum page)",
+      "url": "https://pop.education.gov.il/tchumey_daat/ivrit_chinhch_leshony/yesodi/pedagogy-hebrew-linguistic-education/curriculum/",
+      "publisher": "Ministry of Education",
+      "publicationDate": "web page",
+      "schoolYear": "2026-2027",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Lists the 2003 curriculum, the new K-2 continuum curriculum, literature-list annex (mandatory since תשע״ד) and approved-textbook list (תשפ״ב)."
+    },
+    {
+      "id": "heb-k2-curriculum-2026",
+      "subject": "hebrew",
+      "title": "תוכנית לימודים להוראת השפה והאוריינות בעברית ברצף שבין הגן לכיתות א–ב",
+      "url": "https://meyda.education.gov.il/files/Pop/0files/ivrit_hinuch_leshoni/Yesodi/tohnit-limudim-safa.pdf",
+      "publisher": "Ministry of Education, Pedagogical Secretariat, Languages Division",
+      "publicationDate": "2026 (תשפ״ו)",
+      "schoolYear": "2026-2027",
+      "grades": [
+        1,
+        2
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "New curriculum. Fetch truncated at ~400 KB of 563 KB; read pages on reading/writing acquisition (pp. 77-82, 87, 91), oral language (pp. 25-37), assessment tools (p. 118). Literature chapter marked 'to be published'."
+    },
+    {
+      "id": "heb-evaluation-tools-5787",
+      "subject": "hebrew",
+      "title": "פריסת כלים להערכה פנימית בעברית, שנת הלימודים תשפ״ז",
+      "url": "https://meyda.education.gov.il/files/Pop/0files/ivrit_hinuch_leshoni/Yesodi/evaluation-tools.pdf",
+      "publisher": "Ministry of Education, Hebrew supervision (elementary)",
+      "publicationDate": "2026",
+      "schoolYear": "2026-2027",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "6 pages, per-grade internal assessment calendar; grade 3 end-of-year fluency in vocalised and unvocalised script; grade 4 Tnufa 30/12/2026; AI-based tools in grades 3-6."
+    },
+    {
+      "id": "heb-rama-meitzav5-5776",
+      "subject": "hebrew",
+      "title": "מפרט מבחן מיצ״ב בעברית לכיתה ה, תשע״ו (2016)",
+      "url": "https://meyda.education.gov.il/files/Rama/00-EVR-016-5Cth-mifrat.pdf",
+      "publisher": "RAMA",
+      "publicationDate": "2016",
+      "schoolYear": "2015-2016",
+      "grades": [
+        5
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "5 pages read; weighting table garbled in extraction."
+    },
+    {
+      "id": "heb-rama-meitzav5-5780",
+      "subject": "hebrew",
+      "title": "מפרט מבחן מיצ״ב בעברית לכיתה ה, תש״ף (2020)",
+      "url": "https://meyda.education.gov.il/files/Rama/meitzav20/Heb_LangH_5_2020_Mifrat.pdf",
+      "publisher": "RAMA",
+      "publicationDate": "2020",
+      "schoolYear": "2019-2020",
+      "grades": [
+        5
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Last published grade-5 Hebrew spec: reading ~60% (~1,500 words), writing ~25%, language ~15%."
+    },
+    {
+      "id": "heb-rama-meitzav5-page",
+      "subject": "hebrew",
+      "title": "שפת-אם עברית לכיתה ה׳ תש״ף (RAMA test page)",
+      "url": "https://rama.edu.gov.il/assessments/meitzav-heb-5-2020",
+      "publisher": "RAMA",
+      "publicationDate": "web page",
+      "schoolYear": "2019-2020",
+      "grades": [
+        5
+      ],
+      "type": "assessment",
+      "status": "redirected",
+      "replacedBy": "https://rama.gov.il/assessments/meitzav-heb-5-2020",
+      "checkedAt": "2026-12-06",
+      "notes": "Redirects from rama.edu.gov.il to rama.gov.il. States Meitzav tests ran until 2018/9."
+    },
+    {
+      "id": "heb-rama-5787",
+      "subject": "hebrew",
+      "title": "מערך הערכה תשפ״ז (RAMA)",
+      "url": "https://rama.edu.gov.il/go/27",
+      "publisher": "RAMA",
+      "publicationDate": "web page",
+      "schoolYear": "2026-2027",
+      "grades": [
+        4,
+        6
+      ],
+      "type": "assessment",
+      "status": "redirected",
+      "replacedBy": "https://rama.gov.il/go/27",
+      "checkedAt": "2026-12-06",
+      "notes": "Grade 4 Hebrew Tnufa 30/12/2026 (Haredi 22/12/2026); grade 6 tests: English, Tanakh, science, maths, Tnufa la-Machar; no grade-6 Hebrew."
+    },
+    {
+      "id": "heb-rama-tnufa4-page",
+      "subject": "hebrew",
+      "title": "מבחן בשפת אם עברית לכיתה ד׳ (פיקוח ממלכתי וממ״ד) תשפ״ז",
+      "url": "https://rama.gov.il/assessments/tnufa-lang-heb-4-2027",
+      "publisher": "RAMA",
+      "publicationDate": "web page",
+      "schoolYear": "2026-2027",
+      "grades": [
+        4
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Describes three comprehension dimensions; links spec."
+    },
+    {
+      "id": "heb-rama-tnufa4-spec",
+      "subject": "hebrew",
+      "title": "מפרט למבחן תנופה בשפת אם עברית לתלמידי כיתות ד׳, תשפ״ז",
+      "url": "https://meyda.education.gov.il/files/Rama/Mifrat_heb_4_2027.pdf",
+      "publisher": "RAMA",
+      "publicationDate": "2026",
+      "schoolYear": "2026-2027",
+      "grades": [
+        4
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Two texts ~1,000 words, partial nikud, MC + open, 90 min."
+    },
+    {
+      "id": "heb-pop-mivhanim",
+      "subject": "hebrew",
+      "title": "מבחנים ומשימות הערכה (elementary Hebrew)",
+      "url": "https://pop.education.gov.il/tchumey_daat/ivrit_chinhch_leshony/yesodi/mivhanim-umesimot/",
+      "publisher": "Ministry of Education",
+      "publicationDate": "web page",
+      "schoolYear": "2026-2027",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Links evaluation-tools תשפ״ז, writing tests, ASIF grade 4 (תשפ״ב, תשפ״ג), grade-2 tests, Meitzav grade 5 units. 'משימות הערכה' section requires teacher login (not accessed)."
+    },
+    {
+      "id": "heb-asif4-5782-booklet",
+      "subject": "hebrew",
+      "title": "מבחן אסי״ף לכיתה ד, תשפ״ב — חוברת משימות",
+      "url": "https://meyda.education.gov.il/files/Pop/0files/ivrit_hinuch_leshoni/Yesodi/Lang_H_4_21_Test.pdf",
+      "publisher": "RAMA / Ministry of Education",
+      "publicationDate": "2021/2022",
+      "schoolYear": "2021-2022",
+      "grades": [
+        4
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Used only to describe item style; copyright-restricted, nothing copied."
+    },
+    {
+      "id": "heb-asif4-5783-igeret",
+      "subject": "hebrew",
+      "title": "איגרת אסי״ף תשפ״ג",
+      "url": "https://meyda.education.gov.il/files/Pop/0files/ivrit_hinuch_leshoni/Yesodi/igeret-mivdak-asif-tashpag.pdf",
+      "publisher": "Ministry of Education",
+      "publicationDate": "2022/2023",
+      "schoolYear": "2022-2023",
+      "grades": [
+        4
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "One-page index: reading comprehension + written expression; texts booklet, questions booklet, rubric, spec."
+    },
+    {
+      "id": "heb-profile-oryani-2-6",
+      "subject": "hebrew",
+      "title": "פרופיל אורייני בכיתות ב–ו",
+      "url": "https://meyda.education.gov.il/files/Pop/0files/ivrit_hinuch_leshoni/Yesodi/profile-oryani-2-6.pdf",
+      "publisher": "Ministry of Education, Hebrew supervision",
+      "publicationDate": "undated",
+      "schoolYear": "2026-2027 (linked)",
+      "grades": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Five literacy-profile categories."
+    },
+    {
+      "id": "heb-policy-documents",
+      "subject": "hebrew",
+      "title": "מסמכי מדיניות (elementary Hebrew)",
+      "url": "https://pop.education.gov.il/tchumey_daat/ivrit_chinhch_leshony/yesodi/pedagogy-hebrew-linguistic-education/policy-documents/",
+      "publisher": "Ministry of Education",
+      "publicationDate": "web page",
+      "schoolYear": "2026-2027",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Shany committee report on the K-2 continuum; home-language/classroom-language policy for bilingual pupils. Linked PDFs not read."
+    },
+    {
+      "id": "heb-literature-gd-list",
+      "subject": "hebrew",
+      "title": "רשימות של יצירות ספרות להוראה לכיתות ג׳–ד׳ (four circles)",
+      "url": "http://meyda.education.gov.il/files/Mazkirut_Pedagogit/HebrewPrimary/program/Tliterature/gd_list.pdf",
+      "publisher": "Ministry of Education",
+      "publicationDate": "undated (mandatory from תשע״ד)",
+      "schoolYear": "in force",
+      "grades": [
+        3,
+        4
+      ],
+      "type": "curriculum",
+      "status": "redirected",
+      "replacedBy": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/HebrewPrimary/program/Tliterature/gd_list.pdf",
+      "checkedAt": "2026-12-06",
+      "notes": "http→https. Page 1 explains circles (core ~20%, choice ~50%, author focus ~10%, teacher ~20%); the linked per-circle lists were not read. ה–ו list (hv_list.pdf) and א–ב list not fetched."
+    },
+    {
+      "id": "heb-main-annual-planning",
+      "subject": "hebrew",
+      "title": "תכנון לימודים – הישגים מצופים",
+      "url": "https://pop.education.gov.il/main-annual-planning/",
+      "publisher": "Ministry of Education",
+      "publicationDate": "web page",
+      "schoolYear": "unknown",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "unavailable",
+      "checkedAt": "2026-12-06",
+      "notes": "Blocked by the fetch gateway's URL filter (page links to a host rated phishing). Not read; may contain per-grade expected achievements."
+    },
+    {
+      "id": "heb-mafmar-site",
+      "subject": "hebrew",
+      "title": "משולחן המפמ״ר – חינוך לשוני יסודי",
+      "url": "https://linguistic-education-elementary.education.gov.il/",
+      "publisher": "Ministry of Education, Hebrew supervisor (elementary)",
+      "publicationDate": "web site",
+      "schoolYear": "unknown",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "unavailable",
+      "checkedAt": "2026-12-06",
+      "notes": "Timed out twice. Any תשפ״ז emphases circular published there was not read."
+    },
+    {
+      "id": "en-curriculum2020-elementary",
+      "subject": "english",
+      "title": "English Curriculum 2020 for Elementary School",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/curriculum2020Elementary.pdf",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education",
+      "publicationDate": "2019-09",
+      "schoolYear": "in force 2020–2027",
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Read in full (50 PDF pages). Printed page = PDF page - 1. Pre-A1 and A1 can-dos, Table 6 grammar by grade 4-6, vocabulary bands/targets."
+    },
+    {
+      "id": "en-curriculum2020-core",
+      "subject": "english",
+      "title": "English Curriculum 2020 (core document, all levels)",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/Curriculum2020.pdf",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education",
+      "publicationDate": "2020-11",
+      "schoolYear": "in force 2020–2027",
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Read pp.1-26 and file index (44 PDF pages). Tables 1-4: levels, vocabulary bands, targets, grammar bands. Posted on portal Sept 2021."
+    },
+    {
+      "id": "en-lexical-band1",
+      "subject": "english",
+      "title": "Lexical Pre-Band I & Band I — Elementary School",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/CurriculumFilesAugust21/LexicalBand1.pdf",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education",
+      "publicationDate": "2020-11 (updated 2023-01-26)",
+      "schoolYear": "in force",
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "wordlist",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Read in full (52 pp.). Pre-Band I pp.3-9, Core I pp.9-27, Core II pp.27-52; each entry tagged Prod/Rec. First fetch attempt hit a proxy error; second succeeded."
+    },
+    {
+      "id": "en-lexical-band1-guess",
+      "subject": "english",
+      "title": "(guessed URL) LexicalBandI.pdf",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/LexicalBandI.pdf",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education",
+      "publicationDate": "",
+      "schoolYear": "",
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "wordlist",
+      "status": "replaced",
+      "replacedBy": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/CurriculumFilesAugust21/LexicalBand1.pdf",
+      "checkedAt": "2026-12-06",
+      "notes": "HTTP 404; correct file found under CurriculumFilesAugust21/."
+    },
+    {
+      "id": "en-grammar-band1",
+      "subject": "english",
+      "title": "Grammar Band I — Elementary School",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/CurriculumFilesAugust21/GrammarBandI.pdf",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education",
+      "publicationDate": "2020-11",
+      "schoolYear": "in force",
+      "grades": [
+        4,
+        5,
+        6
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Read in full (28 pp.). Colour coding of progression levels lost in text extraction; grade starts inferred from 'NO DESCRIPTOR' cells."
+    },
+    {
+      "id": "en-grammar-band1-guess",
+      "subject": "english",
+      "title": "(guessed URL) GrammarBand1.pdf",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/CurriculumFilesAugust21/GrammarBand1.pdf",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education",
+      "publicationDate": "",
+      "schoolYear": "",
+      "grades": [
+        4,
+        5,
+        6
+      ],
+      "type": "curriculum",
+      "status": "replaced",
+      "replacedBy": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/CurriculumFilesAugust21/GrammarBandI.pdf",
+      "checkedAt": "2026-12-06",
+      "notes": "HTTP 404; actual file name is GrammarBandI.pdf."
+    },
+    {
+      "id": "en-curriculum-table-2020",
+      "subject": "english",
+      "title": "Accompanying curriculum files index (can-dos, lexical bands, grammar bands)",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/CurriculumTable2020.pdf",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education",
+      "publicationDate": "",
+      "schoolYear": "",
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "One-page index; link targets (can-do PDFs per level) are not present in extracted text. The A1 can-do PDF referenced by the RAMA spec was not located."
+    },
+    {
+      "id": "en-prefoundation-guidelines",
+      "subject": "english",
+      "title": "Guidelines for the Teaching of English at the Pre-Foundation Level (CEFR can-dos & ABLE kit)",
+      "url": "http://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/prefoundationcando.pdf",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education",
+      "publicationDate": "2009-01 (updated 2019-08)",
+      "schoolYear": "in force",
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "type": "guidance",
+      "status": "redirected",
+      "replacedBy": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/prefoundationcando.pdf",
+      "checkedAt": "2026-12-06",
+      "notes": "Read in full (28 pp.). Targets mostly grade 3 and start of grade 4; MUSTS; phonological awareness, GPC, CVC/CV decoding; draft lexical list. Original link was http://, redirected to https."
+    },
+    {
+      "id": "en-sela",
+      "subject": "english",
+      "title": "Stepping-stones to English Literacy Acquisition (SELA), S. Russak",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/SELA.pdf",
+      "publisher": "Beit Berl College (hosted and linked by the Ministry English portal)",
+      "publicationDate": "2019",
+      "schoolYear": "",
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Read in full (7 pp.). Literacy stages mapped to curriculum levels; text-length guidance per stage."
+    },
+    {
+      "id": "en-pop-curriculum-page",
+      "subject": "english",
+      "title": "Ministry pedagogical portal — English Curriculum page (lists curriculum documents)",
+      "url": "https://pop.education.gov.il/tchumey_daat/english/chativa-elyona/english-pedagogy/curriculum/",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education",
+      "publicationDate": "",
+      "schoolYear": "current",
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Index page linking Curriculum2020.pdf, CurriculumTable2020.pdf, prefoundationcando.pdf, SELA.pdf, CurriculumLD.pdf, packagescreative.pdf."
+    },
+    {
+      "id": "en-pop-components-page",
+      "subject": "english",
+      "title": "Ministry pedagogical portal — Components of the English Curriculum 2020",
+      "url": "https://pop.education.gov.il/tchumey_daat/english/chativa-elyona/curriculum/components/",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education",
+      "publicationDate": "",
+      "schoolYear": "current",
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Summary of six constituents and four grammar progression points."
+    },
+    {
+      "id": "en-curriculum-junior-high",
+      "subject": "english",
+      "title": "English Curriculum 2020 for Junior High School",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/CurriculumIntermediate2.pdf",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education",
+      "publicationDate": "2020-02",
+      "schoolYear": "in force",
+      "grades": [
+        7,
+        8,
+        9
+      ],
+      "type": "curriculum",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Reachable; only first ~60KB read (truncated at 59,964 of 98,362 bytes). Out of scope (grades 7-9); recorded for completeness."
+    },
+    {
+      "id": "en-revised-curriculum-2018",
+      "subject": "english",
+      "title": "Revised English Curriculum 2018 (cited as reference in Curriculum 2020)",
+      "url": "http://meyda.education.gov.il/files/HaarachatOvdeyHoraa/Englishcurriculum.pdf",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education",
+      "publicationDate": "2018",
+      "schoolYear": "superseded",
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "curriculum",
+      "status": "replaced",
+      "replacedBy": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/Curriculum2020.pdf",
+      "checkedAt": "2026-12-06",
+      "notes": "Not fetched; superseded by English Curriculum 2020 (domains still referenced on p.15 of the elementary curriculum)."
+    },
+    {
+      "id": "en-bulletin-2026-27",
+      "subject": "english",
+      "title": "The Elementary English Bulletin 2026–2027 (תשפ״ז)",
+      "url": "https://meyda.education.gov.il/files/pop/0files/english/yesodi/Elembulletin26.pdf",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education (Elementary)",
+      "publicationDate": "2026 (summer)",
+      "schoolYear": "2026-2027",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Read in full (9 pp.). Chief Inspector Dr. Nicole Broder; Tnufa 5 May 2027; ABLE in grade 5; Joy of Reading grades 4-6; first National Elementary Literacy Week May 2027; new Teaching Writing guidebook; Enjoy English pre-school-grade 2 (5th year)."
+    },
+    {
+      "id": "en-bulletin-2026-guess",
+      "subject": "english",
+      "title": "(guessed URL) ElembulletinJuly2026.pdf",
+      "url": "https://meyda.education.gov.il/files/pop/0files/english/yesodi/ElembulletinJuly2026.pdf",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education",
+      "publicationDate": "",
+      "schoolYear": "2026-2027",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "replaced",
+      "replacedBy": "https://meyda.education.gov.il/files/pop/0files/english/yesodi/Elembulletin26.pdf",
+      "checkedAt": "2026-12-06",
+      "notes": "HTTP 404; the 2026-27 bulletin is Elembulletin26.pdf."
+    },
+    {
+      "id": "en-bulletin-2025-26",
+      "subject": "english",
+      "title": "English Inspectorate Elementary School Bulletin 2025–2026",
+      "url": "https://meyda.education.gov.il/files/pop/0files/english/yesodi/ElembulletinJuly2025.pdf",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education (Elementary)",
+      "publicationDate": "2025-07",
+      "schoolYear": "2025-2026",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Read in full (6 pp.). Chief Inspector Devorah Amar; Tnufa 12/5/2026; ABLE in grade 5; RAMA internal AI tools grades 4-6; Enjoy English K-2 (4th year)."
+    },
+    {
+      "id": "en-bulletin-2024-25",
+      "subject": "english",
+      "title": "English Inspectorate Bulletin 2024–2025 (linked from RAMA 2025 page)",
+      "url": "https://meyda.education.gov.il/files/Pop/0files/english/Chativa-Elyona/bulletin2024.pdf",
+      "publisher": "Israel Ministry of Education — Inspectorate for English Language Education",
+      "publicationDate": "2024",
+      "schoolYear": "2024-2025",
+      "grades": [
+        6
+      ],
+      "type": "guidance",
+      "status": "unavailable",
+      "checkedAt": "2026-12-06",
+      "notes": "Not fetched (superseded by 2025-26 and 2026-27 bulletins); URL recorded from RAMA page only."
+    },
+    {
+      "id": "en-rama-tnufa-6-2027",
+      "subject": "english",
+      "title": "RAMA — English exam grade 6, תשפ״ז (page)",
+      "url": "https://rama.gov.il/assessments/tnufa-eng-5-2027",
+      "publisher": "RAMA — National Authority for Measurement and Evaluation in Education",
+      "publicationDate": "2026",
+      "schoolYear": "2026-2027",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Exam date 5.5.2027; slug says 'eng-5' but content is grade 6."
+    },
+    {
+      "id": "en-rama-spec-6-2027",
+      "subject": "english",
+      "title": "Table of Specifications for the 6th Grade Exam, 2027",
+      "url": "https://meyda.education.gov.il/files/Rama/Mifrat_Eng_LangH_6_2027.pdf",
+      "publisher": "RAMA — National Authority for Measurement and Evaluation in Education",
+      "publicationDate": "2026",
+      "schoolYear": "2026-2027",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Read in full. ~30 items; Vocabulary ~15%, Reading ~65%, Writing ~20%; text lengths and types. p.6 mentions '9th grade' — apparent copy error."
+    },
+    {
+      "id": "en-rama-tnufa-6-2026",
+      "subject": "english",
+      "title": "RAMA — English exam grade 6, תשפ״ו (page; starting URL)",
+      "url": "https://rama.gov.il/assessments/tnufa-eng-6-2026",
+      "publisher": "RAMA — National Authority for Measurement and Evaluation in Education",
+      "publicationDate": "2025",
+      "schoolYear": "2025-2026",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Reachable; Hebrew description: vocabulary, reading, writing words/sentences/short paragraph; ~30 items half MC."
+    },
+    {
+      "id": "en-rama-spec-6-2026",
+      "subject": "english",
+      "title": "Table of Specifications for the 6th Grade Exam, 2026",
+      "url": "https://meyda.education.gov.il/files/Rama/Mifrat_Eng_LangH_6_2026.pdf",
+      "publisher": "RAMA — National Authority for Measurement and Evaluation in Education",
+      "publicationDate": "2025",
+      "schoolYear": "2025-2026",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Read in full; same structure as 2027; exam 12 May 2026."
+    },
+    {
+      "id": "en-rama-calendar-2027",
+      "subject": "english",
+      "title": "RAMA — assessment calendar and FAQ תשפ״ז",
+      "url": "https://rama.gov.il/go/27",
+      "publisher": "RAMA — National Authority for Measurement and Evaluation in Education",
+      "publicationDate": "2026",
+      "schoolYear": "2026-2027",
+      "grades": [
+        4,
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Grade-6 schools sampled for one subject; English grade 6 on 5/5/2027; grade 4 all-schools exam is mother tongue only."
+    },
+    {
+      "id": "en-rama-tnufa-6-2025",
+      "subject": "english",
+      "title": "RAMA — English exam grade 6, תשפ״ה (page)",
+      "url": "https://rama.gov.il/assessments/sample-testing-eng-6-2025",
+      "publisher": "RAMA — National Authority for Measurement and Evaluation in Education",
+      "publicationDate": "2024",
+      "schoolYear": "2024-2025",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Emphasis on critical and creative thinking from 2025."
+    },
+    {
+      "id": "en-rama-exam-6-2025-heb",
+      "subject": "english",
+      "title": "RAMA — English grade 6 2025, Hebrew-version files page",
+      "url": "https://rama.edu.gov.il/assessments/eng-heb-6-2025",
+      "publisher": "RAMA — National Authority for Measurement and Evaluation in Education",
+      "publicationDate": "2025",
+      "schoolYear": "2024-2025",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "redirected",
+      "replacedBy": "https://rama.gov.il/assessments/eng-heb-6-2025",
+      "checkedAt": "2026-12-06",
+      "notes": "Redirected from rama.edu.gov.il to rama.gov.il. Links booklet A/B, scoring guide, spec, mivdakit."
+    },
+    {
+      "id": "en-rama-exam-6-2025-booklet-a",
+      "subject": "english",
+      "title": "English grade 6 exam 2025, form A (published booklet)",
+      "url": "https://meyda.education.gov.il/files/Rama/eng-heb-6-2025-A.pdf",
+      "publisher": "RAMA — National Authority for Measurement and Evaluation in Education",
+      "publicationDate": "2025",
+      "schoolYear": "2024-2025",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Read for item STYLE only; copyrighted — do not copy items or texts."
+    },
+    {
+      "id": "en-rama-mechvan-6-2025",
+      "subject": "english",
+      "title": "English grade 6 exam 2025 — scoring guide",
+      "url": "https://meyda.education.gov.il/files/Rama/mechvan-eng-6-2025.pdf",
+      "publisher": "RAMA — National Authority for Measurement and Evaluation in Education",
+      "publicationDate": "2025",
+      "schoolYear": "2024-2025",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "unavailable",
+      "checkedAt": "2026-12-06",
+      "notes": "Not fetched (link recorded only)."
+    },
+    {
+      "id": "en-rama-mifrat-6-2025",
+      "subject": "english",
+      "title": "English grade 6 exam 2025 — specification",
+      "url": "https://meyda.education.gov.il/files/Rama/mifrat-eng-6-2025.pdf",
+      "publisher": "RAMA — National Authority for Measurement and Evaluation in Education",
+      "publicationDate": "2025",
+      "schoolYear": "2024-2025",
+      "grades": [
+        6
+      ],
+      "type": "assessment",
+      "status": "unavailable",
+      "checkedAt": "2026-12-06",
+      "notes": "Not fetched (link recorded only); superseded by 2026/2027 specs."
+    },
+    {
+      "id": "en-mevaker-2024",
+      "subject": "english",
+      "title": "State Comptroller — לימוד אנגלית במערכת החינוך (Report 75A)",
+      "url": "https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2024/2024.07-75A/2024.07-75A-101-English.pdf",
+      "publisher": "State Comptroller of Israel",
+      "publicationDate": "2024-07",
+      "schoolYear": "2023-2024",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "type": "guidance",
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "notes": "Secondary official source. PDF p.2: English compulsory grade 3-12. PDF p.52 Table 4: grades 1-2 optional 2 h/week (spoken language, reading readiness); grade 3 2 h; grades 4-6 4 h."
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "dataset": "Grade 6 Math – Curriculum mix (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://pop.education.gov.il/tchumey_daat/matmatika/yesodi/noseem_nilmadim/students-activities/",
+    "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/mavo1.pdf",
+    "https://pop.education.gov.il/tchumey_daat/matmatika/yesodi/noseem_nilmadim/peolot-shvarim-pshotim/"
+  ],
+  "questions": [
+    {
+      "id": "bx-6-math-0033",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שברים עשרוניים",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "2.5 + 1.75 = ?",
+      "options": [
+        "4.25",
+        "3.30",
+        "4.3",
+        "3.75"
+      ],
+      "correctAnswer": "4.25",
+      "explanation": "מסדרים לפי הנקודה: 2.50 + 1.75 = 4.25.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0034",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שברים עשרוניים",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "0.3 × 10 = ?",
+      "options": [
+        "3",
+        "0.03",
+        "30",
+        "0.31"
+      ],
+      "correctAnswer": "3",
+      "explanation": "כפל ב־10 מזיז את הנקודה מקום אחד ימינה: 0.3 → 3.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0035",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שברים עשרוניים",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איזה מספר הוא הגדול ביותר?",
+      "options": [
+        "0.8",
+        "0.75",
+        "0.09",
+        "0.799"
+      ],
+      "correctAnswer": "0.8",
+      "explanation": "משווים באותו מספר ספרות: 0.800 > 0.799 > 0.750 > 0.090.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0036",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שברים עשרוניים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "3.2 × 4 = ?",
+      "options": [
+        "12.8",
+        "1.28",
+        "12.08",
+        "128"
+      ],
+      "correctAnswer": "12.8",
+      "explanation": "32 × 4 = 128, ויש ספרה אחת אחרי הנקודה: 12.8.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0037",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שברים עשרוניים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "4.5 ÷ 0.5 = ?",
+      "options": [
+        "9",
+        "0.9",
+        "2.25",
+        "90"
+      ],
+      "correctAnswer": "9",
+      "explanation": "כמה חצאים יש ב־4.5? מכפילים את שניהם ב־10: 45 ÷ 5 = 9.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0038",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שברים עשרוניים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "0.75 כשבר פשוט = ?",
+      "options": [
+        "¾",
+        "⁷⁄₅",
+        "⅓",
+        "⁷⁵⁄₁₀"
+      ],
+      "correctAnswer": "¾",
+      "explanation": "0.75 = ⁷⁵⁄₁₀₀, ובצמצום ב־25: ¾.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0039",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "ממוצע",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מהו הממוצע של 6, 8, 10, 12?",
+      "options": [
+        "9",
+        "36",
+        "10",
+        "8"
+      ],
+      "correctAnswer": "9",
+      "explanation": "סכום: 6+8+10+12 = 36. ממוצע: 36 ÷ 4 = 9.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0040",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "ממוצע",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "ממוצע 4 ציונים של נועה הוא 85. שלושה מהם הם 80, 90 ו־85. מהו הציון הרביעי?",
+      "options": [
+        "85",
+        "80",
+        "90",
+        "95"
+      ],
+      "correctAnswer": "85",
+      "explanation": "סכום ארבעת הציונים: 85 × 4 = 340. סכום השלושה: 255. הרביעי: 340 − 255 = 85.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0041",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "סדר פעולות",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "36 ÷ (4 + 2) × 3 = ?",
+      "options": [
+        "18",
+        "2",
+        "30",
+        "6"
+      ],
+      "correctAnswer": "18",
+      "explanation": "קודם סוגריים: 4 + 2 = 6. אחר כך משמאל לימין: 36 ÷ 6 = 6, ו־6 × 3 = 18.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0042",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "יחס",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "במתכון יש 2 כוסות קמח לכל 3 ביצים. כמה כוסות קמח צריך ל־9 ביצים?",
+      "options": [
+        "6",
+        "4",
+        "8",
+        "13.5"
+      ],
+      "correctAnswer": "6",
+      "explanation": "9 ביצים הן פי 3 מ־3 ביצים, לכן גם הקמח פי 3: 2 × 3 = 6 כוסות.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0043",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "קנה מידה",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "במפה בקנה מידה 1:100,000, המרחק בין שני יישובים הוא 3 ס״מ. מה המרחק במציאות?",
+      "options": [
+        "3 ק״מ",
+        "30 ק״מ",
+        "300 מ׳",
+        "3,000 ק״מ"
+      ],
+      "correctAnswer": "3 ק״מ",
+      "explanation": "3 ס״מ × 100,000 = 300,000 ס״מ = 3,000 מ׳ = 3 ק״מ.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0044",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "אחוזים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מחיר חולצה הוא 120 ₪, ויש עליה הנחה של 25%. מה המחיר אחרי ההנחה?",
+      "options": [
+        "90 ₪",
+        "95 ₪",
+        "30 ₪",
+        "100 ₪"
+      ],
+      "correctAnswer": "90 ₪",
+      "explanation": "25% מ־120 = 30 ₪. אחרי ההנחה: 120 − 30 = 90 ₪.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0045",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "התחלקות",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה מספר מתחלק ב־3 ללא שארית?",
+      "options": [
+        "471",
+        "472",
+        "473",
+        "475"
+      ],
+      "correctAnswer": "471",
+      "explanation": "מספר מתחלק ב־3 אם סכום ספרותיו מתחלק ב־3: 4+7+1 = 12. בשאר הסכומים הם 13, 14, 16.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0046",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מספרים ראשוניים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה מספר הוא מספר ראשוני?",
+      "options": [
+        "29",
+        "27",
+        "21",
+        "33"
+      ],
+      "correctAnswer": "29",
+      "explanation": "29 מתחלק רק ב־1 ובעצמו. 27 = 3×9, 21 = 3×7, 33 = 3×11.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0047",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שברים",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "מהו המכנה המשותף הקטן ביותר של ⅙ ושל ¼?",
+      "options": [
+        "12",
+        "24",
+        "10",
+        "6"
+      ],
+      "correctAnswer": "12",
+      "explanation": "הכפולות של 6: 6, 12, 18... הכפולות של 4: 4, 8, 12... הכפולה המשותפת הקטנה ביותר היא 12.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0048",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "הסתברות",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בשקית 3 כדורים אדומים ו־5 כחולים. מה הסיכוי להוציא כדור אדום?",
+      "options": [
+        "⅜",
+        "⅗",
+        "⅝",
+        "⅓"
+      ],
+      "correctAnswer": "⅜",
+      "explanation": "יש 8 כדורים, 3 מהם אדומים. הסיכוי: 3 מתוך 8 = ⅜.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0049",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "גופים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "כמה פאות יש למנסרה משולשת?",
+      "options": [
+        "5",
+        "6",
+        "3",
+        "9"
+      ],
+      "correctAnswer": "5",
+      "explanation": "2 בסיסים משולשים + 3 פאות צדדיות מלבניות = 5 פאות.",
+      "sourceTag": "curriculum",
+      "target": "math.geometryQuiz"
+    },
+    {
+      "id": "bx-6-math-0050",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "גופים",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "כמה קודקודים יש לפירמידה שבסיסה ריבוע?",
+      "options": [
+        "5",
+        "4",
+        "8",
+        "6"
+      ],
+      "correctAnswer": "5",
+      "explanation": "4 קודקודים בבסיס הריבועי + קודקוד אחד בראש הפירמידה = 5.",
+      "sourceTag": "curriculum",
+      "target": "math.geometryQuiz"
+    },
+    {
+      "id": "bx-6-math-0051",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שטחים",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "שטח מקבילית הוא 48 סמ״ר, ואורך הבסיס שלה 8 ס״מ. מה הגובה לבסיס?",
+      "options": [
+        "6 ס״מ",
+        "40 ס״מ",
+        "12 ס״מ",
+        "384 ס״מ"
+      ],
+      "correctAnswer": "6 ס״מ",
+      "explanation": "שטח מקבילית = בסיס × גובה, לכן גובה = 48 ÷ 8 = 6 ס״מ.",
+      "sourceTag": "curriculum",
+      "target": "math.geometryQuiz"
+    }
+  ]
+}

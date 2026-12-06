@@ -117,6 +117,8 @@ function validate(item) {
     const t = item.target || defaultTarget(item);
     if (!TARGETS[item.grade].includes(t)) errors.push(`target "${t}" not allowed for grade ${item.grade}`);
   }
+  if (item.difficulty && !['easy', 'medium', 'hard', 'challenge'].includes(item.difficulty))
+    errors.push(`difficulty "${item.difficulty}" must be easy, medium, hard or challenge`);
   if (!item.explanation) warnings.push('no explanation');
   const s = String(item.subject).toLowerCase();
   if (s === 'hebrew' && !hasHebrew(item.question)) warnings.push('Hebrew item without Hebrew text');
@@ -190,6 +192,7 @@ function importPack(packPath) {
       subject,
       target: target.startsWith(subject + '.') || target === 'mathWordProblems' ? target : `${subject}.quiz`,
       topic: item.topic || '',
+      ...(item.curriculumTopic ? { curriculumTopic: item.curriculumTopic } : {}),
       difficulty: item.difficulty || 'medium',
       question: item.question,
       options: item.options,

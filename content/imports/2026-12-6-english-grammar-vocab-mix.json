@@ -1,0 +1,317 @@
+{
+  "dataset": "Grade 6 English – Grammar & vocabulary mix (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/Curriculum2020.pdf"
+  ],
+  "questions": [
+    {
+      "id": "bx-6-english-0021",
+      "grade": 6,
+      "subject": "English",
+      "topic": "There is / There are",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "There ___ three apples on the table.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "correctAnswer": "are",
+      "explanation": "three apples is plural, so we use \"there are\".",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0022",
+      "grade": 6,
+      "subject": "English",
+      "topic": "There is / There are",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "There ___ a cat in the garden.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "correctAnswer": "is",
+      "explanation": "a cat is singular, so we use \"there is\".",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0023",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Present Progressive",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Look! The baby ___.",
+      "options": [
+        "is sleeping",
+        "sleeping",
+        "is sleep",
+        "are sleeping"
+      ],
+      "correctAnswer": "is sleeping",
+      "explanation": "\"Look!\" shows it is happening now: am/is/are + verb-ing. The baby is sleeping.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0024",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Present Progressive",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "They ___ playing football now.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "correctAnswer": "are",
+      "explanation": "They + are + verb-ing: They are playing.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0025",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Prepositions of time",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "I was born ___ 2014.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "to"
+      ],
+      "correctAnswer": "in",
+      "explanation": "We use \"in\" with years and months: in 2014, in May.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0026",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Prepositions of time",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "My birthday is ___ Monday.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "by"
+      ],
+      "correctAnswer": "on",
+      "explanation": "We use \"on\" with days and dates: on Monday, on 5 May.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0027",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Prepositions of time",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "School starts ___ eight o'clock.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "for"
+      ],
+      "correctAnswer": "at",
+      "explanation": "We use \"at\" with clock times: at eight o'clock.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0028",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Modals",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "You ___ wear a helmet when you ride a bike. It's the rule.",
+      "options": [
+        "must",
+        "mustn't",
+        "can't",
+        "don't"
+      ],
+      "correctAnswer": "must",
+      "explanation": "\"It's the rule\" means it is necessary – must (חייב).",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0029",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Modals",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Fish ___ swim, but they can't walk.",
+      "options": [
+        "can",
+        "can't",
+        "doesn't",
+        "isn't"
+      ],
+      "correctAnswer": "can",
+      "explanation": "can = יכול. Fish are able to swim, but they are not able to walk.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0030",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Question words",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "\"___ is your birthday?\" \"In May.\"",
+      "options": [
+        "When",
+        "Where",
+        "Who",
+        "Why"
+      ],
+      "correctAnswer": "When",
+      "explanation": "The answer is a time (In May), so the question word is When (מתי).",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0031",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Question words",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "\"___ do you go to school?\" \"By bus.\"",
+      "options": [
+        "How",
+        "What",
+        "Who",
+        "Where"
+      ],
+      "correctAnswer": "How",
+      "explanation": "\"By bus\" tells the way you travel, so the question is How (איך).",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0032",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Possessives",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "This is Dan's bag. It is ___ bag.",
+      "options": [
+        "his",
+        "her",
+        "him",
+        "he"
+      ],
+      "correctAnswer": "his",
+      "explanation": "Dan is a boy, so his (שלו). her = שלה.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0033",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Vocabulary",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Choose the meaning of \"library\".",
+      "options": [
+        "ספרייה",
+        "חנות ספרים",
+        "מעבדה",
+        "כיתה"
+      ],
+      "correctAnswer": "ספרייה",
+      "explanation": "library = ספרייה, where you borrow books. A bookshop (חנות ספרים) sells books.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0034",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Vocabulary",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Choose the meaning of \"borrow\".",
+      "options": [
+        "לשאול (חפץ לזמן מה)",
+        "להחזיר",
+        "לקנות",
+        "למכור"
+      ],
+      "correctAnswer": "לשאול (חפץ לזמן מה)",
+      "explanation": "borrow = לקחת משהו לזמן מה ולהחזיר, like a book from the library. return = להחזיר.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0035",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Countable / Uncountable",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "How ___ apples do you need?",
+      "options": [
+        "many",
+        "much",
+        "more",
+        "any"
+      ],
+      "correctAnswer": "many",
+      "explanation": "apples can be counted, so we ask \"How many\". \"How much\" is for things we can't count, like water.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0036",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Questions",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Choose the correct question.",
+      "options": [
+        "Does she like pizza?",
+        "Do she like pizza?",
+        "Does she likes pizza?",
+        "Is she like pizza?"
+      ],
+      "correctAnswer": "Does she like pizza?",
+      "explanation": "With she we use Does, and the verb stays in its base form: Does she like ...?",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-english-0037",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Past Progressive",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "While I ___ TV, the phone rang.",
+      "options": [
+        "was watching",
+        "am watching",
+        "watch",
+        "were watching"
+      ],
+      "correctAnswer": "was watching",
+      "explanation": "A longer action in the past (was/were + -ing) was interrupted by a short one (rang). With I we use was.",
+      "sourceTag": "curriculum"
+    }
+  ]
+}

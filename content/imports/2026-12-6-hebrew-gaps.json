@@ -1,0 +1,354 @@
+{
+  "dataset": "Grade 6 Hebrew – Curriculum gaps (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/Curriculum/hebrew-1-6.pdf",
+    "references/curriculum/hebrew/grade-6.md"
+  ],
+  "questions": [
+    {
+      "id": "bx-6-hebrew-0057",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "שם הפועל",
+      "curriculumTopic": "hebrew-6-infinitive-action-noun",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "מהו שם הפועל של ״כתב״?",
+      "options": [
+        "לכתוב",
+        "כתיבה",
+        "כותב",
+        "מכתב"
+      ],
+      "correctAnswer": "לכתוב",
+      "explanation": "שם הפועל מתחיל ב־ל׳: לכתוב. ״כתיבה״ היא שם הפעולה.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0058",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "שם הפעולה",
+      "curriculumTopic": "hebrew-6-infinitive-action-noun",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מהו שם הפעולה של ״לרוץ״?",
+      "options": [
+        "ריצה",
+        "רץ",
+        "רצתי",
+        "ירוץ"
+      ],
+      "correctAnswer": "ריצה",
+      "explanation": "שם הפעולה הוא שם עצם שמציין את הפעולה: לרוץ – ריצה.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0059",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "שם הפעולה",
+      "curriculumTopic": "hebrew-6-infinitive-action-noun",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "מהו שם הפעולה של הפועל ״הדליק״ (בניין הפעיל)?",
+      "options": [
+        "הדלקה",
+        "דליקה",
+        "דלוק",
+        "מדליק"
+      ],
+      "correctAnswer": "הדלקה",
+      "explanation": "שם הפעולה של בניין הפעיל בא במשקל הַקְטָלָה: הדליק – הדלקה. ״דליקה״ היא שריפה.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0060",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "כינויי קניין",
+      "curriculumTopic": "hebrew-6-possessive",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איך כותבים ״הבית שלנו״ בכינוי קניין חבור?",
+      "options": [
+        "ביתנו",
+        "ביתם",
+        "ביתי",
+        "בתינו"
+      ],
+      "correctAnswer": "ביתנו",
+      "explanation": "הסיומת ־נו מציינת ״שלנו״: ביתנו. ״בתינו״ = הבתים שלנו.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0061",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "כינויי קניין",
+      "curriculumTopic": "hebrew-6-possessive",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה פירוש המילה ״ספריהם״?",
+      "options": [
+        "הספרים שלהם",
+        "הספר שלו",
+        "הספרים שלנו",
+        "הספר שלהם"
+      ],
+      "correctAnswer": "הספרים שלהם",
+      "explanation": "ספרי־ = ספרים (רבים), ־הם = שלהם.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0062",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "שמות המספר",
+      "curriculumTopic": "hebrew-6-numbers",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "השלימו: ״קניתי ___ עפרונות.״ (5)",
+      "options": [
+        "חמישה",
+        "חמש",
+        "חמשת",
+        "חמישית"
+      ],
+      "correctAnswer": "חמישה",
+      "explanation": "״עיפרון״ הוא זכר, ועם זכר אומרים ״חמישה״.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0063",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "שמות המספר",
+      "curriculumTopic": "hebrew-6-numbers",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "השלימו: ״___ התלמידות הגיעו לטקס.״ (3)",
+      "options": [
+        "שלוש",
+        "שלושת",
+        "שלושה",
+        "שלישית"
+      ],
+      "correctAnswer": "שלוש",
+      "explanation": "עם שם עצם בנקבה ביידוע אומרים ״שלוש התלמידות״. ״שלושת״ היא צורת הסמיכות של הזכר (שלושת התלמידים).",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0064",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "דיבור עקיף",
+      "curriculumTopic": "hebrew-6-reported-speech",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״דנה אמרה: ׳אני עייפה.׳״ איך כותבים זאת בדיבור עקיף?",
+      "options": [
+        "דנה אמרה שהיא עייפה.",
+        "דנה אמרה שאני עייפה.",
+        "דנה אמרה: אני עייפה.",
+        "דנה אמרה שהיא עייף."
+      ],
+      "correctAnswer": "דנה אמרה שהיא עייפה.",
+      "explanation": "בדיבור עקיף מוסיפים ״ש־״, מורידים את המירכאות ומחליפים את הגוף: ״אני״ ← ״היא״.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0065",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "דיבור עקיף",
+      "curriculumTopic": "hebrew-6-reported-speech",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "״המורה שאלה: ׳מי סיים את המשימה?׳״ איך כותבים זאת בדיבור עקיף?",
+      "options": [
+        "המורה שאלה מי סיים את המשימה.",
+        "המורה שאלה שמי סיים את המשימה?",
+        "המורה שאלה שאני סיימתי את המשימה.",
+        "המורה אמרה שמי סיים את המשימה."
+      ],
+      "correctAnswer": "המורה שאלה מי סיים את המשימה.",
+      "explanation": "שאלה בדיבור עקיף נפתחת במילת השאלה (מי), בלי ״ש־״, בלי מירכאות ובלי סימן שאלה.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0066",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "טקסט טיעוני",
+      "curriculumTopic": "hebrew-6-argument",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בטקסט טיעוני, מהו ״נימוק״?",
+      "options": [
+        "הסבר שתומך בטענה",
+        "סיפור על דמות",
+        "שאלה שאין לה תשובה",
+        "הכותרת של הטקסט"
+      ],
+      "correctAnswer": "הסבר שתומך בטענה",
+      "explanation": "הכותב מציג טענה (מה הוא חושב) ונימוקים (למה). למשל: ״כדאי לקרוא (טענה), כי זה מעשיר את השפה (נימוק).״",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0067",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "טקסט טיעוני",
+      "curriculumTopic": "hebrew-6-argument",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "״יש להאריך את ההפסקה, כי תלמידים שזזים יותר מתרכזים טוב יותר בשיעור.״ מהי הטענה במשפט?",
+      "options": [
+        "יש להאריך את ההפסקה.",
+        "תלמידים זזים יותר.",
+        "תלמידים מתרכזים בשיעור.",
+        "ההפסקה ארוכה מדי."
+      ],
+      "correctAnswer": "יש להאריך את ההפסקה.",
+      "explanation": "הטענה היא העמדה שהכותב רוצה לשכנע בה. מה שבא אחרי ״כי״ הוא הנימוק.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0068",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "עובדה ודעה",
+      "curriculumTopic": "hebrew-6-fact-opinion",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה משפט מבטא דעה?",
+      "options": [
+        "לדעתי, כדאי לקרוא ספר בכל יום.",
+        "ים המלח הוא המקום הנמוך ביותר על פני היבשה.",
+        "בשנה יש שנים־עשר חודשים.",
+        "הנגב נמצא בדרום הארץ."
+      ],
+      "correctAnswer": "לדעתי, כדאי לקרוא ספר בכל יום.",
+      "explanation": "״לדעתי״ ו״כדאי״ מסמנים דעה. את שאר המשפטים אפשר לבדוק.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0069",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "טקסט מידעי",
+      "curriculumTopic": "hebrew-6-information-texts",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה התפקיד של כותרת משנה בטקסט מידעי?",
+      "options": [
+        "לציין את נושא הפסקה שאחריה",
+        "לסכם את כל הטקסט",
+        "להביע את דעת הכותב",
+        "לתת דוגמה"
+      ],
+      "correctAnswer": "לציין את נושא הפסקה שאחריה",
+      "explanation": "כותרות משנה הן ״מקדמי ארגון״: הן עוזרות לקורא למצוא מידע ולהבין את מבנה הטקסט.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0070",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מטרת הטקסט",
+      "curriculumTopic": "hebrew-6-reading-evaluation",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה המטרה העיקרית של מודעה שכתוב בה ״מבצע: שניים במחיר אחד!״?",
+      "options": [
+        "לשכנע לקנות",
+        "למסור מידע מדעי",
+        "לספר סיפור",
+        "להסביר איך מרכיבים מוצר"
+      ],
+      "correctAnswer": "לשכנע לקנות",
+      "explanation": "מודעת פרסומת נועדה לשכנע. ״מבצע״ ו״שניים במחיר אחד״ הם אמצעי שכנוע.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0071",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "הסקת מסקנות",
+      "curriculumTopic": "hebrew-6-reading-inference",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״רוני השתעל, החזיק את הגרון, והמורה שלחה אותו לאחות.״ מה אפשר להסיק?",
+      "options": [
+        "רוני לא מרגיש טוב.",
+        "רוני איחר לשיעור.",
+        "רוני קיבל פרס.",
+        "רוני שכח את הספר."
+      ],
+      "correctAnswer": "רוני לא מרגיש טוב.",
+      "explanation": "שיעול, כאב גרון ושליחה לאחות הם רמזים לכך שרוני חולה, גם אם לא נכתב זאת במפורש.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0072",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "תיאורים",
+      "curriculumTopic": "hebrew-6-adverbs",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״הוא רץ מהר.״ מה מציינת המילה ״מהר״?",
+      "options": [
+        "אופן",
+        "זמן",
+        "מקום",
+        "סיבה"
+      ],
+      "correctAnswer": "אופן",
+      "explanation": "״מהר״ עונה על השאלה ״איך?״ – לכן היא תיאור אופן.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0073",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "פיסוק",
+      "curriculumTopic": "hebrew-6-punctuation",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מתי משתמשים בנקודתיים ( : )?",
+      "options": [
+        "לפני רשימה או לפני ציטוט",
+        "בסוף שאלה",
+        "בין שם פרטי לשם משפחה",
+        "בסוף כל משפט"
+      ],
+      "correctAnswer": "לפני רשימה או לפני ציטוט",
+      "explanation": "למשל: ״קניתי: לחם, חלב וגבינה.״ או ״אמא אמרה: ׳בואו לאכול.׳״",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-hebrew-0074",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "פעיל וסביל",
+      "curriculumTopic": "hebrew-6-active-passive",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "״הוועדה בחרה את הנציג.״ איך כותבים את המשפט בסביל?",
+      "options": [
+        "הנציג נבחר על ידי הוועדה.",
+        "הנציג בחר את הוועדה.",
+        "הוועדה נבחרה על ידי הנציג.",
+        "הנציג בוחר בוועדה."
+      ],
+      "correctAnswer": "הנציג נבחר על ידי הוועדה.",
+      "explanation": "בסביל מי שעליו נעשתה הפעולה (הנציג) עובר לתחילת המשפט, הפועל עובר לבניין סביל (בחר ← נבחר), ומי שעשה מופיע אחרי ״על ידי״.",
+      "sourceTag": "curriculum"
+    }
+  ]
+}

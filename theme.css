@@ -635,3 +635,16 @@ button.daily-challenge-card { width: 100%; font: inherit; text-align: start; }
 .app-header .header-right { order: 1; }
 .app-header .header-logo { order: 2; }
 .app-header .btn-back { order: 3; }
+
+/* header: three columns (prefs | title | back) with equal sides, so the title is truly centered */
+.app-header { display: grid !important; grid-template-columns: 1fr auto 1fr; align-items: center; column-gap: 8px; }
+.app-header .header-right { grid-column: 1; justify-self: start; }
+.app-header .header-logo { grid-column: 2; justify-self: center; min-width: 0; max-width: calc(100vw - 2 * 140px); }
+.app-header .header-logo h1, .app-header #header-title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.app-header .btn-back { grid-column: 3; justify-self: end; }
+@media (max-width: 400px) {
+  .app-header { padding-inline: 10px; column-gap: 6px; }
+  .app-header .header-right { gap: 4px; }
+  .app-header .btn-header-icon, .app-header .btn-back { width: 36px !important; height: 36px !important; font-size: 1rem; }
+  .app-header .header-logo { max-width: calc(100vw - 2 * 128px); }
+}

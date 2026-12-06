@@ -30,12 +30,24 @@ const ClassRoom = (() => {
 
   // ---------- cloud ----------
   function cloudOn() { return !!(window.firebaseReady && window.firebaseDB && window.firebaseUid); }
-  function waitCloud(ms = 6000) {
-    if (cloudOn() || window.brainxCloudDisabled) return Promise.resolve(cloudOn());
+  function waitCloud(ms = 15000) {
+    if (cloudOn() || window.brainxCloudDisabled || window.brainxCloudError) return Promise.resolve(cloudOn());
     return new Promise((res) => {
       const t = setTimeout(() => res(cloudOn()), ms);
       window.addEventListener('firebaseReady', () => { clearTimeout(t); res(true); }, { once: true });
+      window.addEventListener('firebaseError', () => { clearTimeout(t); res(false); }, { once: true });
     });
+  }
+  // human-readable reason when the cloud isn't available (shown instead of a generic "no internet")
+  function cloudProblem() {
+    if (window.brainxCloudDisabled) return `התחרויות פועלות רק ב-brainxiq.com ובאפליקציה (כתובת נוכחית: ${location.hostname})`;
+    const e = String(window.brainxCloudError || '');
+    if (/admin-restricted|ADMIN_ONLY/i.test(e)) return 'ההתחברות לשרת חסומה בהגדרות Firebase (Anonymous) · ' + e;
+    if (/api-key|referer|requests-from-referer|blocked/i.test(e)) return 'מפתח ה-API חוסם את הכתובת הזו · ' + e;
+    if (/network|failed to fetch|import|dynamically imported/i.test(e)) return 'הרשת חוסמת את Firebase (נסו רשת אחרת) · ' + e;
+    if (e) return 'שגיאת התחברות לשרת · ' + e;
+    if (!navigator.onLine) return 'אין חיבור לאינטרנט';
+    return 'השרת לא הגיב בזמן (רשת איטית או חסומה) · נסו שוב';
   }
   const classRef = (code) => window.firebaseDoc(window.firebaseDB, 'classes', code);
   const memberRef = (code, uid) => window.firebaseDoc(window.firebaseDB, 'classes', code, 'members', uid);
@@ -52,7 +64,7 @@ const ClassRoom = (() => {
   function el(id) { return document.getElementById(id); }
   function offlineHtml() {
     return `<div class="class-card class-empty">🌐<p>תחרות כיתתית צריכה חיבור לאינטרנט.</p>
-      <p class="muted">${window.brainxCloudDisabled ? 'בגרסה הזו התחרויות כבויות.' : 'בודקים חיבור…'}</p></div>`;
+      <p class="muted">${esc(cloudProblem())}</p></div>`;
   }
   function gradeName(g) { return g === 6 ? 'כיתה ו׳' : 'כיתה ג׳'; }
 
@@ -93,7 +105,7 @@ const ClassRoom = (() => {
     const code = normCode(codeArg || (el('class-code-input') || {}).value);
     if (code.length !== 6) { if (msg) msg.textContent = 'הקוד צריך להיות באורך 6 תווים'; return; }
     if (msg) msg.textContent = 'מחפשים…';
-    if (!(await waitCloud())) { if (msg) msg.textContent = 'אין חיבור לאינטרנט'; return; }
+    if (!(await waitCloud())) { if (msg) msg.textContent = cloudProblem(); return; }
     try {
       const snap = await window.firebaseGetDoc(classRef(code));
       if (!snap.exists()) { if (msg) msg.textContent = 'לא מצאנו כיתה עם הקוד הזה'; return; }
@@ -195,7 +207,7 @@ const ClassRoom = (() => {
     const grade = sel ? Number(sel.dataset.grade) : 3;
     if (name.length < 2) { if (msg) msg.textContent = 'תנו לכיתה שם'; return; }
     if (msg) msg.textContent = 'יוצרים…';
-    if (!(await waitCloud())) { if (msg) msg.textContent = 'אין חיבור לאינטרנט'; return; }
+    if (!(await waitCloud())) { if (msg) msg.textContent = cloudProblem(); return; }
     for (let attempt = 0; attempt < 5; attempt++) {
       const code = newCode();
       try {

@@ -82,7 +82,14 @@
           window.dispatchEvent(new Event('firebaseReady'));
         }
       });
-      if (!auth.currentUser) await au.signInAnonymously(auth);
+      if (!auth.currentUser) {
+        try { await au.signInAnonymously(auth); }
+        catch (e) {  // e.g. auth/admin-restricted-operation (Anonymous provider off), network block, API-key restriction
+          window.brainxCloudError = (e && (e.code || e.message)) || 'sign-in failed';
+          window.dispatchEvent(new Event('firebaseError'));
+          throw e;
+        }
+      }
 
       // --- admin: not available inside the Android app (Google's sign-in popup does not run
       //     in a WebView); the admin signs in on the website instead ---
@@ -110,7 +117,13 @@
       };
     }
 
-    initFirebase().catch((error) => console.error('Firebase init error:', error));
+    initFirebase().catch((error) => {
+      console.error('Firebase init error:', error);
+      if (!window.brainxCloudError) {  // module download blocked (gstatic) or SDK init error
+        window.brainxCloudError = (error && (error.code || error.message)) || 'init failed';
+        window.dispatchEvent(new Event('firebaseError'));
+      }
+    });
   </script>
 </head>
 <body>

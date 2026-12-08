@@ -1683,8 +1683,13 @@ function startQuiz() {
   let questions;
   
   if (currentSubject === 'math') {
-    // Generate dynamic math questions
-    questions = generateMathQuestions(normalizeGrade(profile?.grade), 10);
+    // Mix the curriculum question bank (built-in + published imports: word problems, geometry,
+    // fractions…) with a few freshly generated arithmetic drills, so every quiz is different.
+    const bank = [...(getData().math.quiz || [])].filter(q => q && Array.isArray(q.options) && q.options.length >= 2);
+    shuffle(bank);
+    const fromBank = bank.slice(0, 7);
+    questions = [...fromBank, ...generateMathQuestions(normalizeGrade(profile?.grade), 10 - fromBank.length)];
+    shuffle(questions);
   } else {
     // Use predefined questions for Hebrew/English
     questions = [...getData()[currentSubject].quiz];

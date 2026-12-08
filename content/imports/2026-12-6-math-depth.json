@@ -1,0 +1,631 @@
+{
+  "dataset": "Grade 6 Math – Topic depth (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/kita6.pdf",
+    "https://rama.gov.il/assessments/math-heb-6-2025",
+    "references/curriculum/mathematics/grade-6.md",
+    "references/assessments/mathematics.md"
+  ],
+  "questions": [
+    {
+      "id": "bx-6-math-0073",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שבר כמנת חילוק",
+      "curriculumTopic": "math-6-fraction-as-quotient",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "⅝ כשבר עשרוני = ?",
+      "options": [
+        "0.625",
+        "0.58",
+        "0.85",
+        "6.25"
+      ],
+      "correctAnswer": "0.625",
+      "explanation": "⅝ = 5 : 8 = 0.625.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0074",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שבר כמנת חילוק",
+      "curriculumTopic": "math-6-fraction-as-quotient",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "9 ק״ג אורז חולקו שווה בשווה ל־4 שקיות. כמה ק״ג בכל שקית?",
+      "options": [
+        "2¼ ק״ג",
+        "⁴⁄₉ ק״ג",
+        "2 ק״ג",
+        "5 ק״ג"
+      ],
+      "correctAnswer": "2¼ ק״ג",
+      "explanation": "9 : 4 = ⁹⁄₄ = 2¼ ק״ג.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0075",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "ישר המספרים",
+      "curriculumTopic": "math-6-number-line-density",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה מספר נמצא בין 1.5 ל־1.6?",
+      "options": [
+        "1.55",
+        "1.65",
+        "1.05",
+        "1.49"
+      ],
+      "correctAnswer": "1.55",
+      "explanation": "1.5 = 1.50 ו־1.6 = 1.60. ביניהם 1.55.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0076",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "צפיפות",
+      "curriculumTopic": "math-6-number-line-density",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "כמה מספרים עשרוניים יש בין 0.1 ל־0.2?",
+      "options": [
+        "אינסוף",
+        "9",
+        "10",
+        "אף אחד"
+      ],
+      "correctAnswer": "אינסוף",
+      "explanation": "בין כל שני מספרים יש תמיד עוד מספר: 0.15, 0.155, 0.1555… – לכן יש אינסוף.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0077",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל ב־100",
+      "curriculumTopic": "math-6-decimal-powers-of-10",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "3.47 × 100 = ?",
+      "options": [
+        "347",
+        "34.7",
+        "0.0347",
+        "3,470"
+      ],
+      "correctAnswer": "347",
+      "explanation": "כפל ב־100 מזיז את הנקודה שני מקומות ימינה: 3.47 → 347.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0078",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק ב־1,000",
+      "curriculumTopic": "math-6-decimal-powers-of-10",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "52 : 1,000 = ?",
+      "options": [
+        "0.052",
+        "0.52",
+        "5.2",
+        "0.0052"
+      ],
+      "correctAnswer": "0.052",
+      "explanation": "חילוק ב־1,000 מזיז את הנקודה שלושה מקומות שמאלה: 52 → 0.052.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0079",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל עשרוניים",
+      "curriculumTopic": "math-6-decimal-multiplication",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "0.6 × 0.3 = ?",
+      "options": [
+        "0.18",
+        "1.8",
+        "0.9",
+        "0.018"
+      ],
+      "correctAnswer": "0.18",
+      "explanation": "6 × 3 = 18. בגורמים 2 ספרות אחרי הנקודה: 0.18.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0080",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל עשרוניים",
+      "curriculumTopic": "math-6-decimal-multiplication",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "2.5 × 0.4 = ?",
+      "options": [
+        "1",
+        "10",
+        "0.1",
+        "2.9"
+      ],
+      "correctAnswer": "1",
+      "explanation": "25 × 4 = 100. שתי ספרות אחרי הנקודה: 1.00 = 1.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0081",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק עשרוניים",
+      "curriculumTopic": "math-6-decimal-division",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "1.2 : 0.3 = ?",
+      "options": [
+        "4",
+        "0.4",
+        "40",
+        "0.36"
+      ],
+      "correctAnswer": "4",
+      "explanation": "מכפילים את שניהם ב־10: 12 : 3 = 4.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0082",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק עשרוניים",
+      "curriculumTopic": "math-6-decimal-division",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "חבל באורך 7.5 מ׳ נחתך לחתיכות של 2.5 מ׳. כמה חתיכות התקבלו?",
+      "options": [
+        "3",
+        "30",
+        "5",
+        "18.75"
+      ],
+      "correctAnswer": "3",
+      "explanation": "7.5 : 2.5 = 75 : 25 = 3.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0083",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל שברים",
+      "curriculumTopic": "math-6-fraction-multiplication",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "⅔ × ¾ = ?",
+      "options": [
+        "½",
+        "⁵⁄₇",
+        "⁶⁄₇",
+        "⁸⁄₉"
+      ],
+      "correctAnswer": "½",
+      "explanation": "מונה × מונה ומכנה × מכנה: ⁶⁄₁₂ = ½.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0084",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל שברים",
+      "curriculumTopic": "math-6-fraction-multiplication",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "1½ × ⅔ = ?",
+      "options": [
+        "1",
+        "1⅓",
+        "⅔",
+        "2"
+      ],
+      "correctAnswer": "1",
+      "explanation": "1½ = ³⁄₂. ³⁄₂ × ⅔ = ⁶⁄₆ = 1.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0085",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק שברים",
+      "curriculumTopic": "math-6-fraction-division",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "¾ : ⅜ = ?",
+      "options": [
+        "2",
+        "⁹⁄₃₂",
+        "½",
+        "1⅛"
+      ],
+      "correctAnswer": "2",
+      "explanation": "כמה פעמים ⅜ נכנס ב־¾? ¾ = ⁶⁄₈, ו־⁶⁄₈ : ⅜ = 6 : 3 = 2.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0086",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק שברים",
+      "curriculumTopic": "math-6-fraction-division",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "5 ליטר מיץ מוזגים לבקבוקים של ⅚ ליטר. כמה בקבוקים ממלאים?",
+      "options": [
+        "6",
+        "4⅙",
+        "5⅚",
+        "30"
+      ],
+      "correctAnswer": "6",
+      "explanation": "5 : ⅚ = 5 × ⁶⁄₅ = 6 בקבוקים.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0087",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חלק של כמות",
+      "curriculumTopic": "math-6-part-of-quantity",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "⅔ מ־45 = ?",
+      "options": [
+        "30",
+        "15",
+        "67.5",
+        "43"
+      ],
+      "correctAnswer": "30",
+      "explanation": "⅓ מ־45 = 15, ו־⅔ = 15 × 2 = 30.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0088",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חלק של כמות",
+      "curriculumTopic": "math-6-part-of-quantity",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בכיתה 24 תלמידים, ו־¾ מהם משתתפים בחוג. כמה תלמידים משתתפים?",
+      "options": [
+        "18",
+        "6",
+        "32",
+        "21"
+      ],
+      "correctAnswer": "18",
+      "explanation": "¼ מ־24 = 6, ו־¾ = 6 × 3 = 18.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0089",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מציאת השלם",
+      "curriculumTopic": "math-6-whole-from-part",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "¾ מהמספר הם 18. מהו המספר?",
+      "options": [
+        "24",
+        "13.5",
+        "72",
+        "6"
+      ],
+      "correctAnswer": "24",
+      "explanation": "¾ = 18, לכן ¼ = 6, והשלם = 6 × 4 = 24.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0090",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מציאת השלם",
+      "curriculumTopic": "math-6-whole-from-part",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "דנה קראה 15 עמודים, שהם ¾ מהפרק. כמה עמודים בפרק כולו?",
+      "options": [
+        "20",
+        "11¼",
+        "60",
+        "45"
+      ],
+      "correctAnswer": "20",
+      "explanation": "¾ = 15 עמודים, לכן ¼ = 5, והפרק כולו = 5 × 4 = 20 עמודים.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0091",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "אחוזים",
+      "curriculumTopic": "math-6-percent-applications",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "20% מ־250 ₪ = ?",
+      "options": [
+        "50 ₪",
+        "20 ₪",
+        "125 ₪",
+        "25 ₪"
+      ],
+      "correctAnswer": "50 ₪",
+      "explanation": "10% מ־250 הם 25, ו־20% הם 50 ₪.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0092",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "אחוזים",
+      "curriculumTopic": "math-6-percent-applications",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "מחיר כרטיס עלה מ־80 ₪ ב־25%. מה המחיר החדש?",
+      "options": [
+        "100 ₪",
+        "105 ₪",
+        "20 ₪",
+        "85 ₪"
+      ],
+      "correctAnswer": "100 ₪",
+      "explanation": "25% מ־80 = 20 ₪. המחיר החדש: 80 + 20 = 100 ₪.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0093",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "אחוזים",
+      "curriculumTopic": "math-6-percent-meaning",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "6 מתוך 24 תלמידים הגיעו באופניים. כמה אחוזים זה?",
+      "options": [
+        "25%",
+        "6%",
+        "24%",
+        "4%"
+      ],
+      "correctAnswer": "25%",
+      "explanation": "6 מתוך 24 = ¼ = 25%.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0094",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מידות",
+      "curriculumTopic": "math-6-decimal-measures",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "1.2 ק״ג = כמה גרם?",
+      "options": [
+        "1,200 גרם",
+        "120 גרם",
+        "12 גרם",
+        "1,020 גרם"
+      ],
+      "correctAnswer": "1,200 גרם",
+      "explanation": "בקילוגרם 1,000 גרם: 1.2 × 1,000 = 1,200 גרם.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0095",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מידות",
+      "curriculumTopic": "math-6-decimal-measures",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "350 אגורות = כמה שקלים?",
+      "options": [
+        "3.5 ₪",
+        "35 ₪",
+        "0.35 ₪",
+        "350 ₪"
+      ],
+      "correctAnswer": "3.5 ₪",
+      "explanation": "בשקל 100 אגורות: 350 : 100 = 3.5 ₪.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0096",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מספרים מכוונים",
+      "curriculumTopic": "math-6-number-systems",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה סימן מתאים? −7 ☐ −3",
+      "options": [
+        "<",
+        ">",
+        "="
+      ],
+      "correctAnswer": "<",
+      "explanation": "על ישר המספרים −7 נמצא משמאל ל־(−3), לכן הוא קטן יותר.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0097",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מספרים מכוונים",
+      "curriculumTopic": "math-6-number-systems",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "בלילה הטמפרטורה הייתה −2°, ובצהריים 5°. מה ההפרש בין הטמפרטורות?",
+      "options": [
+        "7 מעלות",
+        "3 מעלות",
+        "5 מעלות",
+        "2 מעלות"
+      ],
+      "correctAnswer": "7 מעלות",
+      "explanation": "מ־(−2°) עד 0° יש 2 מעלות, ומ־0° עד 5° עוד 5: 2 + 5 = 7.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0098",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "ממוצע",
+      "curriculumTopic": "math-6-data-mean",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "ציוני נועה במבחנים: 70, 80, 90, 60. מה הממוצע?",
+      "options": [
+        "75",
+        "80",
+        "300",
+        "70"
+      ],
+      "correctAnswer": "75",
+      "explanation": "סכום: 70 + 80 + 90 + 60 = 300. ממוצע: 300 : 4 = 75.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0099",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שכיחות",
+      "curriculumTopic": "math-6-data-mean",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה השכיח בנתונים: 3, 5, 5, 7, 5, 3, 8?",
+      "options": [
+        "5",
+        "3",
+        "8",
+        "6"
+      ],
+      "correctAnswer": "5",
+      "explanation": "השכיח הוא הערך שמופיע הכי הרבה פעמים: 5 מופיע 3 פעמים.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0100",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חיבור שברים",
+      "curriculumTopic": "math-6-fraction-add-sub-review",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "²⁄₇ + ³⁄₇ = ?",
+      "options": [
+        "⁵⁄₇",
+        "⁵⁄₁₄",
+        "⁶⁄₇",
+        "1"
+      ],
+      "correctAnswer": "⁵⁄₇",
+      "explanation": "באותו מכנה מחברים רק את המונים: 2 + 3 = 5 ← ⁵⁄₇.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-6-math-0101",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מעגל",
+      "curriculumTopic": "math-6-circle",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה שטח עיגול שרדיוסו 2 ס״מ? (π ≈ 3.14)",
+      "options": [
+        "12.56 סמ״ר",
+        "6.28 סמ״ר",
+        "12.56 ס״מ",
+        "4 סמ״ר"
+      ],
+      "correctAnswer": "12.56 סמ״ר",
+      "explanation": "שטח עיגול = π × r × r = 3.14 × 2 × 2 = 12.56 סמ״ר.",
+      "sourceTag": "curriculum",
+      "target": "math.geometryQuiz"
+    },
+    {
+      "id": "bx-6-math-0102",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "נפח",
+      "curriculumTopic": "math-6-volume",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה נפח תיבה שמידותיה 2 ס״מ, 3 ס״מ ו־5 ס״מ?",
+      "options": [
+        "30 סמ״ק",
+        "10 סמ״ק",
+        "30 סמ״ר",
+        "31 סמ״ק"
+      ],
+      "correctAnswer": "30 סמ״ק",
+      "explanation": "נפח תיבה = אורך × רוחב × גובה: 2 × 3 × 5 = 30 סמ״ק.",
+      "sourceTag": "curriculum",
+      "target": "math.geometryQuiz"
+    },
+    {
+      "id": "bx-6-math-0103",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "גופים",
+      "curriculumTopic": "math-6-solids",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "כמה בסיסים יש לחרוט?",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "correctAnswer": "1",
+      "explanation": "לחרוט בסיס עגול אחד וקודקוד אחד. (לגליל שני בסיסים.)",
+      "sourceTag": "curriculum",
+      "target": "math.geometryQuiz"
+    },
+    {
+      "id": "bx-6-math-0104",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שטחים",
+      "curriculumTopic": "math-6-polygon-area-perimeter",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "שטח טרפז שבסיסיו 4 ס״מ ו־5 ס״מ, וגובהו 8 ס״מ = ?",
+      "options": [
+        "36 סמ״ר",
+        "72 סמ״ר",
+        "160 סמ״ר",
+        "17 סמ״ר"
+      ],
+      "correctAnswer": "36 סמ״ר",
+      "explanation": "שטח טרפז = (בסיס + בסיס) × גובה : 2 = (4 + 5) × 8 : 2 = 36 סמ״ר.",
+      "sourceTag": "curriculum",
+      "target": "math.geometryQuiz"
+    }
+  ]
+}

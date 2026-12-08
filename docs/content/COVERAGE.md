@@ -1,6 +1,6 @@
 # BrainX curriculum coverage
 
-Generated 2026-12-06 by `node tools/curriculum-coverage.mjs` — do not edit by hand.
+Generated 2026-12-08 by `node tools/curriculum-coverage.mjs` — do not edit by hand.
 Counts are keyword matches (question + options + topic) against the topics in
 `.claude/skills/brainx-add-content/references/curriculum/`. They estimate coverage; read the questions before acting.
 
@@ -12,10 +12,10 @@ Legend: ✅ 8+ items · ⚠️ 1–7 · ❌ none. "Live" = built-in data.js + pu
 |---|---|---|---|---|---|---|---|
 | mathematics | 1 | no | 0 | 13 | 0 | 0 | 11 |
 | mathematics | 2 | no | 0 | 15 | 0 | 0 | 14 |
-| mathematics | 3 | yes | 210 | 25 | 4 | 19 | 0 |
+| mathematics | 3 | yes | 247 | 25 | 5 | 18 | 0 |
 | mathematics | 4 | no | 0 | 15 | 0 | 0 | 13 |
 | mathematics | 5 | no | 0 | 14 | 0 | 0 | 12 |
-| mathematics | 6 | yes | 282 | 27 | 8 | 14 | 0 |
+| mathematics | 6 | yes | 314 | 27 | 8 | 14 | 0 |
 | hebrew | 1 | no | 0 | 10 | 0 | 0 | 10 |
 | hebrew | 2 | no | 0 | 13 | 0 | 0 | 13 |
 | hebrew | 3 | yes | 128 | 22 | 3 | 18 | 0 |
@@ -39,38 +39,38 @@ Grade 2 is not in the app yet. 15 curriculum topics are ready for when it is (14
 
 ## mathematics — grade 3
 
-Items: 210 (166 questions, 44 practice/vocabulary). Matched to a topic: 196. Unmatched: 14.
-Difficulty (questions): easy 10 · medium 35 · hard 7 · challenge 1 · untagged (built-in) 113
+Items: 247 (203 questions, 44 practice/vocabulary). Matched to a topic: 233. Unmatched: 14.
+Difficulty (questions): easy 17 · medium 56 · hard 15 · challenge 2 · untagged (built-in) 113
 
 | | Topic | Mandatory | Live | Draft | Source |
 |---|---|---|---|---|---|
-| ⚠️ | המבנה העשרוני עד 10,000 וערך הספרה `math-3-place-value-10000` | yes | 1 | 0 | Newprogramgrade3.pdf p.1 |
-| ⚠️ | סדר והשוואת מספרים בתחום הרבבה (<, >, =) `math-3-compare-order` | yes | 2 | 0 | Newprogramgrade3.pdf pp.1-2 |
-| ⚠️ | ישר המספרים בתחום הרבבה `math-3-number-line` | yes | 2 | 0 | Newprogramgrade3.pdf p.3 |
-| ⚠️ | סדרות וספירה בדילוגים `math-3-sequences-skip-counting` | yes | 1 | 0 | Newprogramgrade3.pdf pp.1,4 |
-| ⚠️ | ערכי האותיות א-ת וגימטרייה `math-3-gematria` | yes | 2 | 0 | Newprogramgrade3.pdf p.3 |
+| ⚠️ | המבנה העשרוני עד 10,000 וערך הספרה `math-3-place-value-10000` | yes | 4 | 0 | Newprogramgrade3.pdf p.1 |
+| ⚠️ | סדר והשוואת מספרים בתחום הרבבה (<, >, =) `math-3-compare-order` | yes | 4 | 0 | Newprogramgrade3.pdf pp.1-2 |
+| ⚠️ | ישר המספרים בתחום הרבבה `math-3-number-line` | yes | 4 | 0 | Newprogramgrade3.pdf p.3 |
+| ⚠️ | סדרות וספירה בדילוגים `math-3-sequences-skip-counting` | yes | 3 | 0 | Newprogramgrade3.pdf pp.1,4 |
+| ⚠️ | ערכי האותיות א-ת וגימטרייה `math-3-gematria` | yes | 3 | 0 | Newprogramgrade3.pdf p.3 |
 | ✅ | חיבור וחיסור בתחום הרבבה (במאוזן ובמאונך) `math-3-add-sub-10000` | yes | 15 | 0 | Newprogramgrade3.pdf p.5 |
-| ⚠️ | משוואות ואי-שוויונות, פעולות הפוכות `math-3-equations` | yes | 3 | 0 | Newprogramgrade3.pdf pp.5-7 |
+| ⚠️ | משוואות ואי-שוויונות, פעולות הפוכות `math-3-equations` | yes | 5 | 0 | Newprogramgrade3.pdf pp.5-7 |
 | ✅ | לוח הכפל עד 10×10, כפל וחילוק כפעולות הפוכות `math-3-multiplication-table` | yes | 130 | 0 | Newprogramgrade3.pdf p.7 |
-| ⚠️ | חוקי החילוף, הקיבוץ והפילוג; תכונות 0 ו-1 `math-3-operation-laws` | yes | 3 | 0 | Newprogramgrade3.pdf pp.7,10-11 |
-| ⚠️ | חילוק עם שארית (מחלק חד-ספרתי) `math-3-division-remainder` | yes | 5 | 0 | Newprogramgrade3.pdf p.9 |
-| ⚠️ | סימני התחלקות ב-2, 5, 10; זוגי ואי-זוגי `math-3-divisibility-even-odd` | yes | 3 | 0 | Newprogramgrade3.pdf pp.5,9 |
-| ⚠️ | סדר פעולות החשבון ושימוש בסוגריים `math-3-order-of-operations` | yes | 2 | 0 | Newprogramgrade3.pdf p.10 |
-| ⚠️ | כפל וחילוק ב-10, 100, 1,000 ובעשרות ומאות שלמות `math-3-times-10-100-1000` | yes | 5 | 0 | Newprogramgrade3.pdf pp.11-12 |
-| ⚠️ | השוואה כפלית: פי vs ב- `math-3-multiplicative-comparison` | yes | 2 | 0 | Newprogramgrade3.pdf pp.8,13 |
-| ⚠️ | עיגול מספרים ואומדן, הסימן ≈ `math-3-rounding-estimation` | yes | 3 | 0 | Newprogramgrade3.pdf p.13 |
-| ⚠️ | שאלות מילוליות חד- ודו-שלביות `math-3-word-problems` | yes | 2 | 0 | Newprogramgrade3.pdf pp.5,8,10 |
-| ⚠️ | זוויות: חדה, ישרה, קהה, שטוחה `math-3-angles` | yes | 1 | 0 | Newprogramgrade3.pdf pp.13-14 |
+| ⚠️ | חוקי החילוף, הקיבוץ והפילוג; תכונות 0 ו-1 `math-3-operation-laws` | yes | 5 | 0 | Newprogramgrade3.pdf pp.7,10-11 |
+| ⚠️ | חילוק עם שארית (מחלק חד-ספרתי) `math-3-division-remainder` | yes | 7 | 0 | Newprogramgrade3.pdf p.9 |
+| ⚠️ | סימני התחלקות ב-2, 5, 10; זוגי ואי-זוגי `math-3-divisibility-even-odd` | yes | 5 | 0 | Newprogramgrade3.pdf pp.5,9 |
+| ⚠️ | סדר פעולות החשבון ושימוש בסוגריים `math-3-order-of-operations` | yes | 4 | 0 | Newprogramgrade3.pdf p.10 |
+| ✅ | כפל וחילוק ב-10, 100, 1,000 ובעשרות ומאות שלמות `math-3-times-10-100-1000` | yes | 8 | 0 | Newprogramgrade3.pdf pp.11-12 |
+| ⚠️ | השוואה כפלית: פי vs ב- `math-3-multiplicative-comparison` | yes | 3 | 0 | Newprogramgrade3.pdf pp.8,13 |
+| ⚠️ | עיגול מספרים ואומדן, הסימן ≈ `math-3-rounding-estimation` | yes | 5 | 0 | Newprogramgrade3.pdf p.13 |
+| ⚠️ | שאלות מילוליות חד- ודו-שלביות `math-3-word-problems` | yes | 5 | 0 | Newprogramgrade3.pdf pp.5,8,10 |
+| ⚠️ | זוויות: חדה, ישרה, קהה, שטוחה `math-3-angles` | yes | 3 | 0 | Newprogramgrade3.pdf pp.13-14 |
 | ⚠️ | משולשים: מיון לפי זוויות ולפי צלעות `math-3-triangles` | yes | 7 | 0 | Newprogramgrade3.pdf p.14 |
-| ✅ | היקף מצולעים `math-3-perimeter` | yes | 9 | 0 | Newprogramgrade3.pdf pp.8,15 |
-| ✅ | מדידת שטח, סמ"ר ומ"ר, שטח מלבן `math-3-area` | yes | 8 | 0 | Newprogramgrade3.pdf pp.15-18 |
-| ⚠️ | תיבות וקוביות, פריסת תיבה `math-3-boxes-cubes` | yes | 3 | 0 | Newprogramgrade3.pdf p.18 |
-| ⚠️ | מדידת זמן: שעון מחוגים ודיגיטלי, משך זמן `math-3-time` | yes | 2 | 0 | Newprogramgrade3.pdf pp.18-19 |
-| ⚠️ | חקר נתונים: טבלה, דיאגרמת עמודות (כפולה), פיקטוגרם `math-3-data` | yes | 2 | 0 | Newprogramgrade3.pdf p.19 |
+| ✅ | היקף מצולעים `math-3-perimeter` | yes | 10 | 0 | Newprogramgrade3.pdf pp.8,15 |
+| ✅ | מדידת שטח, סמ"ר ומ"ר, שטח מלבן `math-3-area` | yes | 9 | 0 | Newprogramgrade3.pdf pp.15-18 |
+| ⚠️ | תיבות וקוביות, פריסת תיבה `math-3-boxes-cubes` | yes | 4 | 0 | Newprogramgrade3.pdf p.18 |
+| ⚠️ | מדידת זמן: שעון מחוגים ודיגיטלי, משך זמן `math-3-time` | yes | 4 | 0 | Newprogramgrade3.pdf pp.18-19 |
+| ⚠️ | חקר נתונים: טבלה, דיאגרמת עמודות (כפולה), פיקטוגרם `math-3-data` | yes | 3 | 0 | Newprogramgrade3.pdf p.19 |
 | ⚠️ | שברי יחידה וחלק מכמות (תוכנית 2006 בלבד) `math-3-unit-fractions-legacy` | enrichment | 4 | 0 | kita3.pdf printed pp.67-68 |
 | ⚠️ | מדידות אורך ומשקל (תוכנית 2006 בלבד) `math-3-length-weight-legacy` | enrichment | 2 | 0 | kita3.pdf printed pp.70-71 |
 
-**Recommended additions:** המבנה העשרוני עד 10,000 וערך הספרה (1), סדר והשוואת מספרים בתחום הרבבה (<, >, =) (2), ישר המספרים בתחום הרבבה (2), סדרות וספירה בדילוגים (1), ערכי האותיות א-ת וגימטרייה (2), משוואות ואי-שוויונות, פעולות הפוכות (3), חוקי החילוף, הקיבוץ והפילוג; תכונות 0 ו-1 (3), חילוק עם שארית (מחלק חד-ספרתי) (5), סימני התחלקות ב-2, 5, 10; זוגי ואי-זוגי (3), סדר פעולות החשבון ושימוש בסוגריים (2), כפל וחילוק ב-10, 100, 1,000 ובעשרות ומאות שלמות (5), השוואה כפלית: פי vs ב- (2), עיגול מספרים ואומדן, הסימן ≈ (3), שאלות מילוליות חד- ודו-שלביות (2), זוויות: חדה, ישרה, קהה, שטוחה (1), משולשים: מיון לפי זוויות ולפי צלעות (7), תיבות וקוביות, פריסת תיבה (3), מדידת זמן: שעון מחוגים ודיגיטלי, משך זמן (2), חקר נתונים: טבלה, דיאגרמת עמודות (כפולה), פיקטוגרם (2)
+**Recommended additions:** המבנה העשרוני עד 10,000 וערך הספרה (4), סדר והשוואת מספרים בתחום הרבבה (<, >, =) (4), ישר המספרים בתחום הרבבה (4), סדרות וספירה בדילוגים (3), ערכי האותיות א-ת וגימטרייה (3), משוואות ואי-שוויונות, פעולות הפוכות (5), חוקי החילוף, הקיבוץ והפילוג; תכונות 0 ו-1 (5), חילוק עם שארית (מחלק חד-ספרתי) (7), סימני התחלקות ב-2, 5, 10; זוגי ואי-זוגי (5), סדר פעולות החשבון ושימוש בסוגריים (4), השוואה כפלית: פי vs ב- (3), עיגול מספרים ואומדן, הסימן ≈ (5), שאלות מילוליות חד- ודו-שלביות (5), זוויות: חדה, ישרה, קהה, שטוחה (3), משולשים: מיון לפי זוויות ולפי צלעות (7), תיבות וקוביות, פריסת תיבה (4), מדידת זמן: שעון מחוגים ודיגיטלי, משך זמן (4), חקר נתונים: טבלה, דיאגרמת עמודות (כפולה), פיקטוגרם (3)
 
 ## mathematics — grade 4
 
@@ -82,32 +82,32 @@ Grade 5 is not in the app yet. 14 curriculum topics are ready for when it is (12
 
 ## mathematics — grade 6
 
-Items: 282 (223 questions, 59 practice/vocabulary). Matched to a topic: 200. Unmatched: 82.
-Difficulty (questions): easy 5 · medium 38 · hard 7 · challenge 2 · untagged (built-in) 171
+Items: 314 (255 questions, 59 practice/vocabulary). Matched to a topic: 232. Unmatched: 82.
+Difficulty (questions): easy 10 · medium 56 · hard 15 · challenge 3 · untagged (built-in) 171
 
 | | Topic | Mandatory | Live | Draft | Source |
 |---|---|---|---|---|---|
-| ⚠️ | שבר כמנת חילוק `math-6-fraction-as-quotient` | yes | 2 | 0 | kita6.pdf printed p.118 |
-| ⚠️ | שברים ועשרוניים על ישר המספרים, צפיפות `math-6-number-line-density` | yes | 2 | 0 | kita6.pdf printed p.118 |
-| ⚠️ | כפל שלם בשבר ושבר בשבר, כולל מספרים מעורבים `math-6-fraction-multiplication` | yes | 3 | 0 | kita6.pdf printed pp.118-119 |
-| ✅ | חיבור וחיסור שברים ומספרים מעורבים (חזרה מכיתה ה, נבחן בתנופה) `math-6-fraction-add-sub-review` | yes | 36 | 0 | kita5.pdf printed pp.99-100; Mifrat_Math_LangH_6_25.pdf p.4 |
-| ⚠️ | חילוק שברים פשוטים `math-6-fraction-division` | yes | 2 | 0 | kita6.pdf printed pp.124-125 |
-| ⚠️ | כפל וחילוק עשרוניים ב-10, 100, 1,000 `math-6-decimal-powers-of-10` | yes | 2 | 0 | kita6.pdf printed pp.119-120 |
-| ⚠️ | כפל שברים עשרוניים `math-6-decimal-multiplication` | yes | 2 | 0 | kita6.pdf printed pp.120-121 |
-| ⚠️ | חילוק שברים עשרוניים `math-6-decimal-division` | yes | 2 | 0 | kita6.pdf printed p.121 |
-| ⚠️ | חלק של כמות: ערך החלק וחישוב החלק `math-6-part-of-quantity` | yes | 2 | 0 | kita6.pdf printed pp.121-123 |
-| ⚠️ | מציאת השלם לפי החלק `math-6-whole-from-part` | yes | 2 | 0 | kita6.pdf printed p.123 |
-| ✅ | אחוז כמאית; אחוזים נפוצים (10%, 25%, 50%, 75%) `math-6-percent-meaning` | yes | 30 | 0 | kita6.pdf printed pp.125-126 |
-| ⚠️ | ערך האחוז וחישוב האחוז: הנחה, התייקרות, נתונים `math-6-percent-applications` | yes | 3 | 0 | kita6.pdf printed pp.126-127 |
-| ⚠️ | מידות עשרוניות: מעבר בין יחידות אורך, משקל, כסף ושטח `math-6-decimal-measures` | yes | 5 | 0 | kita6.pdf printed pp.128-129 |
+| ⚠️ | שבר כמנת חילוק `math-6-fraction-as-quotient` | yes | 4 | 0 | kita6.pdf printed p.118 |
+| ⚠️ | שברים ועשרוניים על ישר המספרים, צפיפות `math-6-number-line-density` | yes | 4 | 0 | kita6.pdf printed p.118 |
+| ⚠️ | כפל שלם בשבר ושבר בשבר, כולל מספרים מעורבים `math-6-fraction-multiplication` | yes | 5 | 0 | kita6.pdf printed pp.118-119 |
+| ✅ | חיבור וחיסור שברים ומספרים מעורבים (חזרה מכיתה ה, נבחן בתנופה) `math-6-fraction-add-sub-review` | yes | 37 | 0 | kita5.pdf printed pp.99-100; Mifrat_Math_LangH_6_25.pdf p.4 |
+| ⚠️ | חילוק שברים פשוטים `math-6-fraction-division` | yes | 4 | 0 | kita6.pdf printed pp.124-125 |
+| ⚠️ | כפל וחילוק עשרוניים ב-10, 100, 1,000 `math-6-decimal-powers-of-10` | yes | 4 | 0 | kita6.pdf printed pp.119-120 |
+| ⚠️ | כפל שברים עשרוניים `math-6-decimal-multiplication` | yes | 4 | 0 | kita6.pdf printed pp.120-121 |
+| ⚠️ | חילוק שברים עשרוניים `math-6-decimal-division` | yes | 4 | 0 | kita6.pdf printed p.121 |
+| ⚠️ | חלק של כמות: ערך החלק וחישוב החלק `math-6-part-of-quantity` | yes | 4 | 0 | kita6.pdf printed pp.121-123 |
+| ⚠️ | מציאת השלם לפי החלק `math-6-whole-from-part` | yes | 4 | 0 | kita6.pdf printed p.123 |
+| ✅ | אחוז כמאית; אחוזים נפוצים (10%, 25%, 50%, 75%) `math-6-percent-meaning` | yes | 31 | 0 | kita6.pdf printed pp.125-126 |
+| ⚠️ | ערך האחוז וחישוב האחוז: הנחה, התייקרות, נתונים `math-6-percent-applications` | yes | 5 | 0 | kita6.pdf printed pp.126-127 |
+| ⚠️ | מידות עשרוניות: מעבר בין יחידות אורך, משקל, כסף ושטח `math-6-decimal-measures` | yes | 7 | 0 | kita6.pdf printed pp.128-129 |
 | ✅ | מספרים טבעיים: ארבע פעולות, אומדן, שאלות רב-שלביות `math-6-natural-numbers-ops` | yes | 14 | 0 | kita6.pdf printed pp.132-133; Mifrat_Math_LangH_6_25.pdf p.4 |
-| ⚠️ | מערכות המספרים, מספרים מכוונים על הישר `math-6-number-systems` | yes | 3 | 0 | kita6.pdf printed pp.130-132 |
-| ✅ | שטח והיקף של מצולעים בסיסיים ומורכבים `math-6-polygon-area-perimeter` | yes | 47 | 0 | Mifrat_Math_LangH_6_25.pdf p.4; mafmar_yesodi2025.pdf p.4 |
+| ⚠️ | מערכות המספרים, מספרים מכוונים על הישר `math-6-number-systems` | yes | 5 | 0 | kita6.pdf printed pp.130-132 |
+| ✅ | שטח והיקף של מצולעים בסיסיים ומורכבים `math-6-polygon-area-perimeter` | yes | 48 | 0 | Mifrat_Math_LangH_6_25.pdf p.4; mafmar_yesodi2025.pdf p.4 |
 | ✅ | תכונות מצולעים: זוויות, אלכסונים, סימטרייה (חזרה מכיתות ד-ה) `math-6-polygon-properties` | yes | 21 | 0 | kita4.pdf printed p.75; kita5.pdf printed p.97; Mifrat_Math_LangH_6_25.pdf p.4 |
-| ⚠️ | גופים: מנסרה, פירמידה, גליל, חרוט ופריסות `math-6-solids` | yes | 3 | 0 | kita6.pdf printed p.136 |
-| ✅ | מעגל ועיגול: רדיוס, קוטר, היקף ושטח (π) `math-6-circle` | yes | 29 | 0 | kita6.pdf printed pp.136-138 |
-| ✅ | נפח: תיבה, גליל, מנסרה; סמ"ק, ליטר, מ"ק `math-6-volume` | yes | 18 | 0 | kita6.pdf printed pp.138-139 |
-| ⚠️ | חקר נתונים: דיאגרמות (כולל כפולה), שכיחות, ממוצע `math-6-data-mean` | yes | 4 | 0 | kita6.pdf printed p.135; Mifrat_Math_LangH_6_25.pdf p.4 |
+| ⚠️ | גופים: מנסרה, פירמידה, גליל, חרוט ופריסות `math-6-solids` | yes | 4 | 0 | kita6.pdf printed p.136 |
+| ✅ | מעגל ועיגול: רדיוס, קוטר, היקף ושטח (π) `math-6-circle` | yes | 30 | 0 | kita6.pdf printed pp.136-138 |
+| ✅ | נפח: תיבה, גליל, מנסרה; סמ"ק, ליטר, מ"ק `math-6-volume` | yes | 19 | 0 | kita6.pdf printed pp.138-139 |
+| ⚠️ | חקר נתונים: דיאגרמות (כולל כפולה), שכיחות, ממוצע `math-6-data-mean` | yes | 6 | 0 | kita6.pdf printed p.135; Mifrat_Math_LangH_6_25.pdf p.4 |
 | ✅ | יחס וחלוקה לפי יחס `math-6-ratio` | enrichment | 9 | 0 | kita6.pdf printed pp.127-128 (deferrable: program for teaching2023.pdf p.18) |
 | ⚠️ | קנה מידה `math-6-scale` | enrichment | 1 | 0 | kita6.pdf printed p.130 (deferrable: program for teaching2023.pdf p.19) |
 | ⚠️ | שאלות תנועה והספק `math-6-motion-work` | enrichment | 3 | 0 | kita6.pdf printed p.134 (deferrable: program for teaching2023.pdf p.17) |
@@ -115,7 +115,7 @@ Difficulty (questions): easy 5 · medium 38 · hard 7 · challenge 2 · untagged
 | ⚠️ | ניתוח סיכויים `math-6-probability` | enrichment | 1 | 0 | kita6.pdf printed p.135 (deferrable: program for teaching2023.pdf p.20) |
 | ❌ | גופים משוכללים `math-6-regular-polyhedra` | enrichment | 0 | 0 | kita6.pdf printed p.136 (deferrable: program for teaching2023.pdf p.19) |
 
-**Recommended additions:** שבר כמנת חילוק (2), שברים ועשרוניים על ישר המספרים, צפיפות (2), כפל שלם בשבר ושבר בשבר, כולל מספרים מעורבים (3), חילוק שברים פשוטים (2), כפל וחילוק עשרוניים ב-10, 100, 1,000 (2), כפל שברים עשרוניים (2), חילוק שברים עשרוניים (2), חלק של כמות: ערך החלק וחישוב החלק (2), מציאת השלם לפי החלק (2), ערך האחוז וחישוב האחוז: הנחה, התייקרות, נתונים (3), מידות עשרוניות: מעבר בין יחידות אורך, משקל, כסף ושטח (5), מערכות המספרים, מספרים מכוונים על הישר (3), גופים: מנסרה, פירמידה, גליל, חרוט ופריסות (3), חקר נתונים: דיאגרמות (כולל כפולה), שכיחות, ממוצע (4)
+**Recommended additions:** שבר כמנת חילוק (4), שברים ועשרוניים על ישר המספרים, צפיפות (4), כפל שלם בשבר ושבר בשבר, כולל מספרים מעורבים (5), חילוק שברים פשוטים (4), כפל וחילוק עשרוניים ב-10, 100, 1,000 (4), כפל שברים עשרוניים (4), חילוק שברים עשרוניים (4), חלק של כמות: ערך החלק וחישוב החלק (4), מציאת השלם לפי החלק (4), ערך האחוז וחישוב האחוז: הנחה, התייקרות, נתונים (5), מידות עשרוניות: מעבר בין יחידות אורך, משקל, כסף ושטח (7), מערכות המספרים, מספרים מכוונים על הישר (5), גופים: מנסרה, פירמידה, גליל, חרוט ופריסות (4), חקר נתונים: דיאגרמות (כולל כפולה), שכיחות, ממוצע (6)
 
 ## hebrew — grade 1
 

@@ -1,0 +1,715 @@
+{
+  "dataset": "Grade 3 Math – Topic depth (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2023/Newprogramgrade3.pdf",
+    "references/curriculum/mathematics/grade-3.md"
+  ],
+  "questions": [
+    {
+      "id": "bx-3-math-0095",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "ערך המקום",
+      "curriculumTopic": "math-3-place-value-10000",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "5 אלפים, 6 מאות ו־8 יחידות = ?",
+      "options": [
+        "5,608",
+        "5,680",
+        "5,068",
+        "568"
+      ],
+      "correctAnswer": "5,608",
+      "explanation": "אין עשרות, לכן בספרת העשרות כותבים 0: 5,608.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0096",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "ערך המקום",
+      "curriculumTopic": "math-3-place-value-10000",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מהו ערך הספרה 7 במספר 3,729?",
+      "options": [
+        "700",
+        "7",
+        "70",
+        "7,000"
+      ],
+      "correctAnswer": "700",
+      "explanation": "7 נמצאת בספרת המאות, לכן ערכה 7 מאות = 700.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0097",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "ערך המקום",
+      "curriculumTopic": "math-3-place-value-10000",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "כמה מאות שלמות יש במספר 5,300?",
+      "options": [
+        "53",
+        "5",
+        "3",
+        "530"
+      ],
+      "correctAnswer": "53",
+      "explanation": "5 אלפים = 50 מאות, ועוד 3 מאות: 53 מאות.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0098",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "השוואת מספרים",
+      "curriculumTopic": "math-3-compare-order",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה מספר הוא הגדול ביותר?",
+      "options": [
+        "6,108",
+        "6,081",
+        "6,018",
+        "6,099"
+      ],
+      "correctAnswer": "6,108",
+      "explanation": "משווים מימין לשמאל לפי ערך המקום: באלפים כולם 6. במאות: ל־6,108 יש 1 מאה ולאחרים 0 – לכן הוא הגדול.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0099",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "השוואת מספרים",
+      "curriculumTopic": "math-3-compare-order",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "איזו ספרה אפשר לשים בריבוע כדי שיתקיים 4,☐52 > 4,852?",
+      "options": [
+        "9",
+        "8",
+        "7",
+        "0"
+      ],
+      "correctAnswer": "9",
+      "explanation": "האלפים שווים (4). כדי שהמספר יהיה גדול יותר, ספרת המאות צריכה להיות גדולה מ־8 – רק 9. (עם 8 המספרים שווים.)",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0100",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "ישר המספרים",
+      "curriculumTopic": "math-3-number-line",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "על ישר מספרים מסומנים 0 ו־1,000, והקטע מחולק ל־4 חלקים שווים. איזה מספר נמצא בסימון הראשון אחרי 0?",
+      "options": [
+        "250",
+        "100",
+        "400",
+        "500"
+      ],
+      "correctAnswer": "250",
+      "explanation": "1,000 : 4 = 250. הסימונים הם 250, 500, 750, 1,000.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0101",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "ישר המספרים",
+      "curriculumTopic": "math-3-number-line",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "איזה מספר קרוב יותר ל־5,000: 4,890 או 5,120?",
+      "options": [
+        "4,890",
+        "5,120",
+        "שניהם באותו מרחק",
+        "אי אפשר לדעת"
+      ],
+      "correctAnswer": "4,890",
+      "explanation": "5,000 − 4,890 = 110, ו־5,120 − 5,000 = 120. 110 < 120, לכן 4,890 קרוב יותר.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0102",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "סדרות",
+      "curriculumTopic": "math-3-sequences-skip-counting",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "המשיכו את הסדרה: 250, 500, 750, ___",
+      "options": [
+        "1,000",
+        "800",
+        "1,250",
+        "900"
+      ],
+      "correctAnswer": "1,000",
+      "explanation": "בכל צעד מוסיפים 250: 750 + 250 = 1,000.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0103",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "סדרות",
+      "curriculumTopic": "math-3-sequences-skip-counting",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "המשיכו את הסדרה: 1,000, 900, 800, ___",
+      "options": [
+        "700",
+        "600",
+        "790",
+        "750"
+      ],
+      "correctAnswer": "700",
+      "explanation": "בכל צעד מחסירים 100: 800 − 100 = 700.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0104",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "גימטרייה",
+      "curriculumTopic": "math-3-gematria",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איך כותבים 430 באותיות (גימטרייה)?",
+      "options": [
+        "ת״ל",
+        "ל״ת",
+        "תמ״ג",
+        "שי״ל"
+      ],
+      "correctAnswer": "ת״ל",
+      "explanation": "ת = 400 ו־ל = 30. בגימטרייה כותבים מהערך הגדול לקטן: ת״ל.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0105",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "משוואות",
+      "curriculumTopic": "math-3-equations",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "9 × ☐ = 72",
+      "options": [
+        "8",
+        "7",
+        "9",
+        "63"
+      ],
+      "correctAnswer": "8",
+      "explanation": "הפעולה ההפוכה: 72 : 9 = 8. בדיקה: 9 × 8 = 72.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0106",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "אי־שוויון",
+      "curriculumTopic": "math-3-equations",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "איזה מספר מתאים? ☐ + 30 < 70",
+      "options": [
+        "35",
+        "40",
+        "45",
+        "50"
+      ],
+      "correctAnswer": "35",
+      "explanation": "35 + 30 = 65, וזה קטן מ־70. 40 + 30 = 70 – שווה, לא קטן. 45 ו־50 נותנים יותר מ־70.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0107",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "חוק הפילוג",
+      "curriculumTopic": "math-3-operation-laws",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "7 × (4 + 6) = ?",
+      "options": [
+        "70",
+        "34",
+        "46",
+        "28"
+      ],
+      "correctAnswer": "70",
+      "explanation": "אפשר לחשב קודם בסוגריים: 4 + 6 = 10, ו־7 × 10 = 70. או לפי חוק הפילוג: 7 × 4 + 7 × 6 = 28 + 42 = 70.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0108",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "תכונות 0 ו־1",
+      "curriculumTopic": "math-3-operation-laws",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "4,385 × 1 = ?",
+      "options": [
+        "4,385",
+        "1",
+        "0",
+        "4,386"
+      ],
+      "correctAnswer": "4,385",
+      "explanation": "כפל ב־1 לא משנה את המספר.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0109",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "סדר פעולות",
+      "curriculumTopic": "math-3-order-of-operations",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "50 − 10 × 3 = ?",
+      "options": [
+        "20",
+        "120",
+        "37",
+        "17"
+      ],
+      "correctAnswer": "20",
+      "explanation": "קודם כפל: 10 × 3 = 30. אחר כך חיסור: 50 − 30 = 20.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0110",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "סדר פעולות",
+      "curriculumTopic": "math-3-order-of-operations",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "(50 − 10) × 3 = ?",
+      "options": [
+        "120",
+        "20",
+        "47",
+        "140"
+      ],
+      "correctAnswer": "120",
+      "explanation": "קודם סוגריים: 50 − 10 = 40. אחר כך 40 × 3 = 120.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0111",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "כפל ב־1,000",
+      "curriculumTopic": "math-3-times-10-100-1000",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "36 × 1,000 = ?",
+      "options": [
+        "36,000",
+        "3,600",
+        "360",
+        "360,000"
+      ],
+      "correctAnswer": "36,000",
+      "explanation": "כפל ב־1,000 מוסיף שלושה אפסים: 36 → 36,000.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0112",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "חילוק ב־100",
+      "curriculumTopic": "math-3-times-10-100-1000",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "4,800 : 100 = ?",
+      "options": [
+        "48",
+        "480",
+        "4,800",
+        "408"
+      ],
+      "correctAnswer": "48",
+      "explanation": "חילוק ב־100 מוריד שני אפסים: 4,800 → 48.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0113",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "כפל מאות",
+      "curriculumTopic": "math-3-times-10-100-1000",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "300 × 4 = ?",
+      "options": [
+        "1,200",
+        "120",
+        "12,000",
+        "304"
+      ],
+      "correctAnswer": "1,200",
+      "explanation": "3 מאות × 4 = 12 מאות = 1,200.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0114",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "חילוק עם שארית",
+      "curriculumTopic": "math-3-division-remainder",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "38 : 7 = ?",
+      "options": [
+        "5 ושארית 3",
+        "5 ושארית 2",
+        "6 ושארית 3",
+        "4 ושארית 10"
+      ],
+      "correctAnswer": "5 ושארית 3",
+      "explanation": "7 × 5 = 35, ו־38 − 35 = 3. השארית קטנה מ־7, לכן 5 ושארית 3.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0115",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "חילוק עם שארית",
+      "curriculumTopic": "math-3-division-remainder",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "50 ילדים נוסעים במכוניות, ובכל מכונית 8 ילדים לכל היותר. כמה מכוניות צריך כדי שכולם ייסעו?",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "5"
+      ],
+      "correctAnswer": "7",
+      "explanation": "50 : 8 = 6 ושארית 2. 6 מכוניות מלאות, ו־2 ילדים צריכים עוד מכונית: 7.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0116",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "התחלקות",
+      "curriculumTopic": "math-3-divisibility-even-odd",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איזה מספר מתחלק ב־5 ללא שארית?",
+      "options": [
+        "2,345",
+        "2,342",
+        "2,348",
+        "2,341"
+      ],
+      "correctAnswer": "2,345",
+      "explanation": "מספר מתחלק ב־5 אם ספרת היחידות שלו 0 או 5.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0117",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "התחלקות",
+      "curriculumTopic": "math-3-divisibility-even-odd",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה מספר מתחלק גם ב־2 וגם ב־5?",
+      "options": [
+        "1,370",
+        "1,375",
+        "1,372",
+        "1,357"
+      ],
+      "correctAnswer": "1,370",
+      "explanation": "מספר שמתחלק ב־2 וב־5 מסתיים ב־0 (ולכן מתחלק גם ב־10).",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0118",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "פי / ב־",
+      "curriculumTopic": "math-3-multiplicative-comparison",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "לנועה 6 מדבקות, ולמאיה פי 4 מדבקות. כמה מדבקות יש למאיה?",
+      "options": [
+        "24",
+        "10",
+        "2",
+        "18"
+      ],
+      "correctAnswer": "24",
+      "explanation": "״פי 4״ = כפול 4: 6 × 4 = 24. (״ב־4 יותר״ היה 10.)",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0119",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "עיגול",
+      "curriculumTopic": "math-3-rounding-estimation",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "עגלו את 6,449 לאלפים השלמים.",
+      "options": [
+        "6,000",
+        "7,000",
+        "6,400",
+        "6,500"
+      ],
+      "correctAnswer": "6,000",
+      "explanation": "ספרת המאות היא 4 (פחות מ־5), לכן מעגלים למטה: 6,000.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0120",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "עיגול",
+      "curriculumTopic": "math-3-rounding-estimation",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "עגלו את 2,750 למאות השלמות.",
+      "options": [
+        "2,800",
+        "2,700",
+        "3,000",
+        "2,750"
+      ],
+      "correctAnswer": "2,800",
+      "explanation": "ספרת העשרות היא 5, ולכן מעגלים למעלה: 2,800.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0121",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "שאלות מילוליות",
+      "curriculumTopic": "math-3-word-problems",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בספרייה היו 1,250 ספרים. השאילו 475 ספרים. כמה ספרים נשארו בספרייה?",
+      "options": [
+        "775",
+        "825",
+        "1,725",
+        "785"
+      ],
+      "correctAnswer": "775",
+      "explanation": "1,250 − 475 = 775. בדיקה: 775 + 475 = 1,250.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0122",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "שאלות מילוליות",
+      "curriculumTopic": "math-3-word-problems",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "יואב קנה 4 חולצות ב־35 ₪ כל אחת, ומכנסיים ב־60 ₪. כמה שילם בסך הכול?",
+      "options": [
+        "200 ₪",
+        "95 ₪",
+        "140 ₪",
+        "380 ₪"
+      ],
+      "correctAnswer": "200 ₪",
+      "explanation": "חולצות: 4 × 35 = 140 ₪. ועוד מכנסיים: 140 + 60 = 200 ₪.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0123",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "שאלות מילוליות",
+      "curriculumTopic": "math-3-word-problems",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "בכל קופסה 12 עפרונות. מחלקים 3 קופסאות שווה בשווה בין 4 ילדים. כמה עפרונות מקבל כל ילד?",
+      "options": [
+        "9",
+        "36",
+        "12",
+        "7"
+      ],
+      "correctAnswer": "9",
+      "explanation": "בשלוש הקופסאות: 3 × 12 = 36 עפרונות. מחלקים ל־4: 36 : 4 = 9.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0124",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "זוויות",
+      "curriculumTopic": "math-3-angles",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איך נקראת זווית שקטנה מזווית ישרה?",
+      "options": [
+        "זווית חדה",
+        "זווית קהה",
+        "זווית שטוחה",
+        "זווית ישרה"
+      ],
+      "correctAnswer": "זווית חדה",
+      "explanation": "זווית חדה קטנה מזווית ישרה, וזווית קהה גדולה ממנה (וקטנה מזווית שטוחה).",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0125",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "זוויות",
+      "curriculumTopic": "math-3-angles",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזו זווית יוצרים המחוגים בשעון בשעה 3:00 בדיוק?",
+      "options": [
+        "זווית ישרה",
+        "זווית חדה",
+        "זווית קהה",
+        "זווית שטוחה"
+      ],
+      "correctAnswer": "זווית ישרה",
+      "explanation": "בשעה 3:00 המחוג הגדול על 12 והקטן על 3 – רבע סיבוב, זווית ישרה. (ב־6:00 זו זווית שטוחה.)",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0126",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "זמן",
+      "curriculumTopic": "math-3-time",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "כמה דקות יש ב־8 שעות?",
+      "options": [
+        "480",
+        "800",
+        "48",
+        "860"
+      ],
+      "correctAnswer": "480",
+      "explanation": "בכל שעה 60 דקות: 8 × 60 = 480.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0127",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "משך זמן",
+      "curriculumTopic": "math-3-time",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "הסרט התחיל ב־16:40 ונמשך שעה ו־30 דקות. מתי הסתיים?",
+      "options": [
+        "18:10",
+        "17:10",
+        "18:00",
+        "17:70"
+      ],
+      "correctAnswer": "18:10",
+      "explanation": "16:40 + שעה = 17:40. ועוד 30 דקות: 17:40 + 20 דקות = 18:00, ועוד 10 דקות = 18:10.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0128",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "דיאגרמת עמודות",
+      "curriculumTopic": "math-3-data",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בדיאגרמה: 30 ילדים בחרו כדורגל ו־40 בחרו כדורסל. בסקר השתתפו 100 ילדים, והשאר בחרו שחייה. כמה בחרו שחייה?",
+      "options": [
+        "30",
+        "70",
+        "40",
+        "100"
+      ],
+      "correctAnswer": "30",
+      "explanation": "כדורגל וכדורסל יחד: 30 + 40 = 70. שחייה: 100 − 70 = 30.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0129",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "שטח",
+      "curriculumTopic": "math-3-area",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "ריבוע שצלעו 5 ס״מ. מה שטחו?",
+      "options": [
+        "25 סמ״ר",
+        "20 סמ״ר",
+        "10 סמ״ר",
+        "25 ס״מ"
+      ],
+      "correctAnswer": "25 סמ״ר",
+      "explanation": "שטח ריבוע = צלע × צלע: 5 × 5 = 25 סמ״ר.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0130",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "היקף",
+      "curriculumTopic": "math-3-perimeter",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מלבן באורך 5 ס״מ וברוחב 3 ס״מ. מה ההיקף שלו?",
+      "options": [
+        "16 ס״מ",
+        "15 ס״מ",
+        "8 ס״מ",
+        "16 סמ״ר"
+      ],
+      "correctAnswer": "16 ס״מ",
+      "explanation": "היקף = סכום כל הצלעות: 5 + 3 + 5 + 3 = 16 ס״מ.",
+      "sourceTag": "curriculum"
+    },
+    {
+      "id": "bx-3-math-0131",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "תיבות",
+      "curriculumTopic": "math-3-boxes-cubes",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "כמה קודקודים יש לתיבה?",
+      "options": [
+        "8",
+        "6",
+        "12",
+        "4"
+      ],
+      "correctAnswer": "8",
+      "explanation": "4 קודקודים בבסיס התחתון ו־4 בעליון: 8.",
+      "sourceTag": "curriculum"
+    }
+  ]
+}

@@ -571,14 +571,16 @@ document.addEventListener('DOMContentLoaded', () => {
 // A tab or installed home-screen app can stay open for days and keep running the old code in memory.
 // When the app is opened/resumed (and at most every 10 minutes), compare the running APP_VERSION with
 // version.js on the server. If it is newer, reload — right away on the home screen, otherwise the next
-// time the child goes home or leaves and returns, so a game in progress is never interrupted.
+// time the child goes back home, so a game in progress is never interrupted.
 var AutoUpdate = (() => {  // var: safe to test with typeof before this line runs
   const CHECK_EVERY_MS = 10 * 60 * 1000;
   let lastCheck = 0;
   let pending = false;
 
+  // only on the home screen: never during a game, and never while a Google sign-in pop-up is open
+  // (opening the pop-up hides this page on phones)
   function safeToReload() {
-    return currentScreen === 'home' || document.visibilityState === 'hidden';
+    return currentScreen === 'home';
   }
 
   function reloadIfSafe() {
@@ -695,8 +697,21 @@ function selectAvatar(el, avatar) {
 }
 
 function saveProfile() {
-  const name = document.getElementById('profile-name-input').value.trim() || 'תלמיד';
-  
+  const input = document.getElementById('profile-name-input');
+  const nameError = document.getElementById('profile-name-error');
+  const name = input.value.trim();
+  if (!name) {
+    // a name (or nickname) is required — it stays on this device only
+    if (nameError) nameError.classList.remove('hidden');
+    playSound('wrong');
+    input.style.animation = 'none';
+    void input.offsetWidth;                       // restart the shake
+    input.style.animation = 'shake 0.4s';
+    input.focus();
+    return;
+  }
+  if (nameError) nameError.classList.add('hidden');
+
   if (isCreatingNewUser) {
     // Create new user with grade
     const newUser = createUser(name, selectedAvatar, selectedGrade);
@@ -5544,9 +5559,15 @@ async function syncProfileToCloud(userId) {
   try {
     const p = userId === currentUserId ? progress : loadProgressForUser(userId);
     const ref = window.firebaseDoc(window.firebaseDB, 'devices', window.firebaseUid, 'profiles', userId);
-    await window.firebaseSetDoc(ref, BrainXCloud.buildProfileDoc({
-      user, progress: p, serverTimestamp: window.firebaseServerTimestamp,
-    }));
+    const docData = BrainXCloud.buildProfileDoc({ user, progress: p, serverTimestamp: window.firebaseServerTimestamp });
+    try {
+      await window.firebaseSetDoc(ref, docData);
+    } catch (e) {
+      // rules published before createdAt was allowed → sync without it rather than not at all
+      if (!('createdAt' in docData) || e?.code !== 'permission-denied') throw e;
+      const { createdAt, ...withoutCreated } = docData;
+      await window.firebaseSetDoc(ref, withoutCreated);
+    }
   } catch (error) {
     console.error('Cloud sync error:', error);
   }
@@ -5612,9 +5633,15 @@ async function loadAnalytics() {
     let totalGames = 0;
     let totalQuizzes = 0;
     
+    // a Firestore Timestamp, a Date or ms → ms (0 when unknown)
+    const toMs = v => (v && typeof v.toMillis === 'function') ? v.toMillis()
+      : (v instanceof Date) ? v.getTime() : (Number(v) || 0);
+
     progressSnapshot.forEach(doc => {
       const data = doc.data();
-      progressList.push({ ...data, userName: `${data.userName || ''} (גרסה ישנה)` });
+      const u = users[data.userId] || {};
+      progressList.push({ ...data, userName: `${data.userName || ''} (גרסה ישנה)`,
+                          joinedMs: toMs(u.createdAt), activeMs: toMs(data.lastUpdated || u.lastSeen) });
       totalStars += data.stars || 0;
       totalGames += data.gamesPlayed || 0;
       totalQuizzes += (data.quizAttempts?.hebrew || 0) + 
@@ -5625,72 +5652,66 @@ async function loadAnalytics() {
     profilesSnapshot.forEach(doc => {
       const d = doc.data();
       progressList.push({ userId: doc.id, userName: d.tag, avatar: d.avatar, stars: d.stars, streak: d.streak,
-                          gamesPlayed: d.gamesPlayed, quizAttempts: d.quizAttempts, achievements: d.achievements });
+                          gamesPlayed: d.gamesPlayed, quizAttempts: d.quizAttempts, achievements: d.achievements,
+                          joinedMs: toMs(d.createdAt), activeMs: toMs(d.updatedAt) });
       totalStars += d.stars || 0;
       totalGames += d.gamesPlayed || 0;
       totalQuizzes += (d.quizAttempts?.hebrew || 0) + (d.quizAttempts?.english || 0) + (d.quizAttempts?.math || 0);
     });
 
-    // Update stats - use progressList.length as primary (reflects actual activity)
+    const weekAgo = Date.now() - 7 * 86400000;
     document.getElementById('stat-users').textContent = progressList.length || Object.keys(users).length;
     document.getElementById('stat-stars').textContent = totalStars;
     document.getElementById('stat-games').textContent = totalGames;
     document.getElementById('stat-quizzes').textContent = totalQuizzes;
+    document.getElementById('stat-new-7').textContent = progressList.filter(p => p.joinedMs >= weekAgo).length;
+    document.getElementById('stat-active-7').textContent = progressList.filter(p => p.activeMs >= weekAgo).length;
     updateEl.textContent = 'עודכן: ' + new Date().toLocaleString('he-IL');
-    
-    // Build table
-    let html = `
-      <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
-        <thead>
-          <tr style="background: #f8f9fa;">
-            <th style="padding: 10px; text-align: right; border-bottom: 2px solid #dee2e6;">משתמש</th>
-            <th style="padding: 10px; text-align: center; border-bottom: 2px solid #dee2e6;">⭐</th>
-            <th style="padding: 10px; text-align: center; border-bottom: 2px solid #dee2e6;">🔥</th>
-            <th style="padding: 10px; text-align: center; border-bottom: 2px solid #dee2e6;">🎮</th>
-            <th style="padding: 10px; text-align: center; border-bottom: 2px solid #dee2e6;">חידונים</th>
-            <th style="padding: 10px; text-align: center; border-bottom: 2px solid #dee2e6;">🏆</th>
-          </tr>
-        </thead>
-        <tbody>
-    `;
-    
-    // Sort by stars descending
-    progressList.sort((a, b) => (b.stars || 0) - (a.stars || 0));
-    
-    progressList.forEach((p, index) => {
-      const user = users[p.userId] || {};
-      const quizHeb = p.quizAttempts?.hebrew || 0;
-      const quizEng = p.quizAttempts?.english || 0;
-      const quizMath = p.quizAttempts?.math || 0;
-      const medal = index === 0 ? '🥇' : index === 1 ? '🥈' : index === 2 ? '🥉' : '';
-      
-      html += `
-        <tr style="border-bottom: 1px solid #eee;">
-          <td style="padding: 10px; text-align: right;">
-            ${medal} <span style="font-size: 1.2rem;">${escapeText(p.avatar || user.avatar || '👤')}</span>
-            ${escapeText(p.userName || user.name || 'לא ידוע')}
-          </td>
-          <td style="padding: 10px; text-align: center;"><span style="background: #ffd700; padding: 2px 8px; border-radius: 10px;">${Number(p.stars) || 0}</span></td>
-          <td style="padding: 10px; text-align: center;"><span style="background: #ff6b6b; color: white; padding: 2px 8px; border-radius: 10px;">${Number(p.streak) || 0}</span></td>
-          <td style="padding: 10px; text-align: center;">${Number(p.gamesPlayed) || 0}</td>
-          <td style="padding: 10px; text-align: center; font-size: 0.75rem;">עב:${Number(quizHeb) || 0} אנ:${Number(quizEng) || 0} מת:${Number(quizMath) || 0}</td>
-          <td style="padding: 10px; text-align: center;">${Array.isArray(p.achievements) ? p.achievements.length : 0}</td>
-        </tr>
-      `;
-    });
-    
-    html += '</tbody></table>';
-    
-    if (progressList.length === 0) {
-      html = '<div style="text-align: center; padding: 30px; color: #666;">אין נתונים עדיין</div>';
-    }
-    
-    tableEl.innerHTML = html;
+
+    analyticsRows = progressList.map(p => ({ ...p, legacyUser: users[p.userId] || {} }));
+    renderAnalyticsTable();
     
   } catch (error) {
     console.error('Analytics error:', error);
     tableEl.innerHTML = `<div style="text-align: center; padding: 30px; color: #e74c3c;">שגיאה: ${error.message}</div>`;
   }
+}
+
+let analyticsRows = [];
+
+function renderAnalyticsTable() {
+  const tableEl = document.getElementById('analytics-table');
+  if (!tableEl) return;
+  if (!analyticsRows.length) {
+    tableEl.innerHTML = '<div style="text-align: center; padding: 30px; color: #666;">אין נתונים עדיין</div>';
+    return;
+  }
+  const sortBy = document.getElementById('analytics-sort')?.value || 'joined';
+  const key = { joined: 'joinedMs', active: 'activeMs', stars: 'stars' }[sortBy] || 'joinedMs';
+  const rows = [...analyticsRows].sort((a, b) => (Number(b[key]) || 0) - (Number(a[key]) || 0));
+  const fmt = ms => ms ? new Date(ms).toLocaleDateString('he-IL', { day: 'numeric', month: 'numeric', year: '2-digit' }) : '—';
+  const th = (t, align = 'center') => `<th style="padding: 10px; text-align: ${align}; border-bottom: 2px solid #dee2e6;">${t}</th>`;
+  const td = (v, extra = '') => `<td style="padding: 10px; text-align: center;${extra}">${v}</td>`;
+
+  let html = `<table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;"><thead><tr style="background: #f8f9fa;">
+    ${th('משתמש', 'right')}${th('🆕 הצטרף')}${th('🟢 פעיל')}${th('⭐')}${th('🔥')}${th('🎮')}${th('חידונים')}${th('🏆')}
+  </tr></thead><tbody>`;
+  rows.forEach((p, index) => {
+    const user = p.legacyUser || {};
+    const medal = sortBy === 'stars' ? (index === 0 ? '🥇' : index === 1 ? '🥈' : index === 2 ? '🥉' : '') : '';
+    html += `<tr style="border-bottom: 1px solid #eee;">
+      <td style="padding: 10px; text-align: right;">${medal} <span style="font-size: 1.2rem;">${escapeText(p.avatar || user.avatar || '👤')}</span>
+        ${escapeText(p.userName || user.name || 'לא ידוע')}</td>
+      ${td(fmt(p.joinedMs), ' font-size: 0.8rem; white-space: nowrap;')}
+      ${td(fmt(p.activeMs), ' font-size: 0.8rem; white-space: nowrap;')}
+      ${td(`<span style="background: #ffd700; padding: 2px 8px; border-radius: 10px;">${Number(p.stars) || 0}</span>`)}
+      ${td(`<span style="background: #ff6b6b; color: white; padding: 2px 8px; border-radius: 10px;">${Number(p.streak) || 0}</span>`)}
+      ${td(Number(p.gamesPlayed) || 0)}
+      ${td(`עב:${Number(p.quizAttempts?.hebrew) || 0} אנ:${Number(p.quizAttempts?.english) || 0} מת:${Number(p.quizAttempts?.math) || 0}`, ' font-size: 0.75rem;')}
+      ${td(Array.isArray(p.achievements) ? p.achievements.length : 0)}
+    </tr>`;
+  });
+  tableEl.innerHTML = html + '</tbody></table>';
 }
 
 // ===== ENGLISH TEST – JUNE 2026 =====

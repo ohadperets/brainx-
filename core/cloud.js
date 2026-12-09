@@ -48,7 +48,11 @@ const BrainXCloud = (() => {
   // Private per-profile document. NOTE: no name field on purpose.
   function buildProfileDoc({ user, progress, serverTimestamp }) {
     const p = progress || {};
+    // creation time on the device (ms), sent only when it is a sane value (rules: 2024-01-01 … now)
+    const created = Math.floor(Number(user.createdAt) || 0);
+    const createdAt = created >= 1704067200000 && created <= Date.now() + 3600000 ? { createdAt: created } : {};
     return {
+      ...createdAt,
       tag: String(user.publicTag || makeTag(user.avatar)).slice(0, 24),
       avatar: String(user.avatar || '😎').slice(0, 16),
       grade: grade36(user.grade),

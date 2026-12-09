@@ -10,6 +10,7 @@
 // so these tests prove the rules accept exactly what the app sends, and nothing else.
 
 import { test, before, after, beforeEach, describe } from 'node:test';
+import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -144,6 +145,20 @@ describe('private profiles: devices/{uid}/profiles/{id}', () => {
     await assertFails(setDoc(ref, { ...profileDoc(), quizAttempts: { hebrew: 1, english: 1, math: 1, history: 1 } }));
     await assertFails(setDoc(ref, { ...profileDoc(), updatedAt: Timestamp.fromDate(new Date('2020-01-01')) }));
     await assertFails(setDoc(doc(db, 'devices/kid-a/profiles/bad id with spaces'), profileDoc()));
+  });
+
+  test('createdAt (device creation time, ms) is optional and must be a sane past timestamp', async () => {
+    const db = kid('kid-a');
+    const ref = doc(db, 'devices/kid-a/profiles/user_1');
+    await assertSucceeds(setDoc(ref, profileDoc()));                                   // no createdAt
+    const created = Date.now() - 3 * 86400000;
+    const withCreated = profileDoc({ user: { id: 'user_1', avatar: '🦊', grade: 3, publicTag: 'שועל 37', createdAt: created } });
+    assert.equal(withCreated.createdAt, created);
+    await assertSucceeds(setDoc(ref, withCreated));
+    await assertFails(setDoc(ref, { ...profileDoc(), createdAt: Date.now() + 10 * 86400000 })); // future
+    await assertFails(setDoc(ref, { ...profileDoc(), createdAt: 1600000000000 }));             // before 2024
+    await assertFails(setDoc(ref, { ...profileDoc(), createdAt: 'yesterday' }));
+    await assertFails(setDoc(ref, { ...profileDoc(), createdAt: 1.5e12 + 0.5 }));
   });
 
   test('a device cannot write into another device\'s subtree even with a valid document', async () => {

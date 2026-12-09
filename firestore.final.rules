@@ -40,7 +40,7 @@ service cloud.firestore {
     match /devices/{uid}/profiles/{profileId} {
       function validProfile(d) {
         return d.keys().hasOnly(['tag', 'avatar', 'grade', 'stars', 'streak', 'xp', 'gamesPlayed',
-                                 'achievements', 'quizAttempts', 'schema', 'updatedAt'])
+                                 'achievements', 'quizAttempts', 'schema', 'updatedAt', 'createdAt'])
           && isStr(d.tag, 24)
           && isStr(d.avatar, 16)
           && d.grade in [3, 6]
@@ -50,7 +50,10 @@ service cloud.firestore {
           && d.quizAttempts.keys().hasOnly(['hebrew', 'english', 'math'])
           && isCount(d.quizAttempts.hebrew) && isCount(d.quizAttempts.english) && isCount(d.quizAttempts.math)
           && d.schema == 2
-          && d.updatedAt == request.time;
+          && d.updatedAt == request.time
+          // optional: when the profile was created on the device (ms since epoch) — for "new users" stats
+          && (!('createdAt' in d) || (d.createdAt is int && d.createdAt >= 1704067200000
+                                      && d.createdAt <= request.time.toMillis() + 86400000));
       }
       function isOwner() { return signedIn() && request.auth.uid == uid; }
 

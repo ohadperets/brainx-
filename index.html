@@ -158,6 +158,7 @@
       </div>
       <p>איך לקרוא לך? <small class="name-hint">(שם פרטי או כינוי · נשמר רק במכשיר הזה)</small></p>
       <input type="text" id="profile-name-input" class="text-input" placeholder="שם או כינוי..." maxlength="20">
+      <div id="profile-name-error" class="admin-error hidden">צריך לכתוב שם או כינוי 🙂</div>
       <p>בחר אווטאר:</p>
       <div class="avatar-grid" id="avatar-grid"></div>
       <button class="btn-primary" onclick="saveProfile()">!בואו נתחיל 🚀</button>
@@ -1308,10 +1309,26 @@
               <div id="stat-quizzes" style="font-size: 2rem; font-weight: bold;">-</div>
               <div style="font-size: 0.8rem;">📝 חידונים</div>
             </div>
+            <div class="stat-card-mini" style="background: linear-gradient(135deg, #f6d365, #fda085); border-radius: 12px; padding: 15px; text-align: center; color: white;">
+              <div id="stat-new-7" style="font-size: 2rem; font-weight: bold;">-</div>
+              <div style="font-size: 0.8rem;">🆕 חדשים (7 ימים)</div>
+            </div>
+            <div class="stat-card-mini" style="background: linear-gradient(135deg, #30cfd0, #330867); border-radius: 12px; padding: 15px; text-align: center; color: white;">
+              <div id="stat-active-7" style="font-size: 2rem; font-weight: bold;">-</div>
+              <div style="font-size: 0.8rem;">🟢 פעילים (7 ימים)</div>
+            </div>
           </div>
           
           <button class="btn-primary" onclick="loadAnalytics()" style="margin-bottom: 15px; width: 100%;">🔄 רענן נתונים</button>
           <div id="analytics-last-update" style="text-align: center; color: #666; font-size: 0.8rem; margin-bottom: 15px;"></div>
+          <label style="display: flex; gap: 8px; align-items: center; justify-content: center; margin-bottom: 10px; font-size: 0.9rem;">
+            מיין לפי:
+            <select id="analytics-sort" onchange="renderAnalyticsTable()" style="padding: 6px 10px; border-radius: 8px; border: 1px solid #dee2e6;">
+              <option value="joined">🆕 הצטרפו לאחרונה</option>
+              <option value="active">🟢 פעילים לאחרונה</option>
+              <option value="stars">⭐ כוכבים</option>
+            </select>
+          </label>
           
           <div id="analytics-table" style="background: white; border-radius: 12px; padding: 10px; overflow-x: auto;">
             <div style="text-align: center; padding: 30px; color: #666;">לחץ על 'רענן נתונים' לטעינה</div>

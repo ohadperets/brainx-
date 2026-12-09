@@ -564,7 +564,58 @@ document.addEventListener('DOMContentLoaded', () => {
   if ('serviceWorker' in navigator && !BrainXCloud.isNativeApp()) {
     navigator.serviceWorker.register('sw.js').catch(() => {});
   }
+  AutoUpdate.init();
 });
+
+// ===== AUTO UPDATE (website only) =====
+// A tab or installed home-screen app can stay open for days and keep running the old code in memory.
+// When the app is opened/resumed (and at most every 10 minutes), compare the running APP_VERSION with
+// version.js on the server. If it is newer, reload — right away on the home screen, otherwise the next
+// time the child goes home or leaves and returns, so a game in progress is never interrupted.
+var AutoUpdate = (() => {  // var: safe to test with typeof before this line runs
+  const CHECK_EVERY_MS = 10 * 60 * 1000;
+  let lastCheck = 0;
+  let pending = false;
+
+  function safeToReload() {
+    return currentScreen === 'home' || document.visibilityState === 'hidden';
+  }
+
+  function reloadIfSafe() {
+    if (!pending || !safeToReload()) return;
+    // never loop: reload at most once per server version per tab session
+    try {
+      if (sessionStorage.getItem('brainx-reloaded-for') === pending) return;
+      sessionStorage.setItem('brainx-reloaded-for', pending);
+    } catch (e) {}
+    location.reload();
+  }
+
+  function check() {
+    if (Date.now() - lastCheck < CHECK_EVERY_MS || !navigator.onLine) return;
+    lastCheck = Date.now();
+    fetch('/version.js', { cache: 'no-store' })
+      .then(r => (r.ok ? r.text() : ''))
+      .then(text => {
+        const m = text.match(/APP_VERSION\s*=\s*'(\d+)'/);
+        if (!m || Number(m[1]) <= Number(APP_VERSION)) return;
+        pending = m[1];
+        if (navigator.serviceWorker) navigator.serviceWorker.getRegistration().then(r => r && r.update()).catch(() => {});
+        reloadIfSafe();
+      })
+      .catch(() => {});
+  }
+
+  function init() {
+    if (BrainXCloud.isNativeApp() || !/^https?:/.test(location.protocol)) return;
+    check();
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') check(); else reloadIfSafe();
+    });
+  }
+
+  return { init, onHome() { reloadIfSafe(); check(); } };
+})();
 
 // ===== STREAK TRACKING =====
 function updateStreak() {
@@ -801,6 +852,7 @@ function navigate(screen, subject, skipHistory = false) {
 
   currentScreen = screen;
   if (subject !== undefined) currentSubject = subject;
+  if (screen === 'home' && typeof AutoUpdate !== 'undefined') AutoUpdate.onHome();
 
   // Update browser history for back button support (re-opening the same screen, e.g.
   // "play again", must not add an extra history entry)

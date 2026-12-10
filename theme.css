@@ -680,3 +680,13 @@ button.daily-challenge-card { width: 100%; font: inherit; text-align: start; }
 .er-review-ans { margin: 6px 0 4px; font-weight: 700; }
 .er-review-why { font-size: .88rem; color: var(--text-2); line-height: 1.4; }
 .er-review-actions { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+/* column arithmetic in exam review ("חברו בטור") */
+.er-col-wrap { display: flex; justify-content: center; margin-top: 10px; }
+.er-col { display: inline-grid; grid-template-columns: auto auto; column-gap: 10px; row-gap: 2px; direction: ltr;
+  font-size: 1.7rem; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.2; color: var(--text); }
+.er-col-op { text-align: left; min-width: .7em; }
+.er-col-num { text-align: right; letter-spacing: 1px; }
+.er-col-line { grid-column: 1 / -1; height: 0; border-top: 3px solid var(--text); margin: 4px 0 2px; }
+.er-col-ans { color: var(--text-3); }
+.er-col-sm { font-size: 1.15rem; }
+.er-col-sm .er-col-line { border-top-width: 2px; }

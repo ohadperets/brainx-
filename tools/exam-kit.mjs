@@ -126,7 +126,10 @@ export function add(...ns) {
     carry = Math.floor(s / 10);
   }
   const expl = `${steps.join(' · ')} → ${fmt(ans)}.`;
-  return mc('חברו:', fmt(ans), nums(ans, [noCarry, ans + 100, ans - 10, ans + 1000]), expl, `${ns.map(fmt).join(' + ')} = ?`);
+  // column: shown stacked, right-aligned, with the sign on the last row and a line underneath (as in the exam)
+  const item = mc('חברו בטור:', fmt(ans), nums(ans, [noCarry, ans + 100, ans - 10, ans + 1000]), expl, `${ns.map(fmt).join(' + ')} = ?`);
+  item.column = { op: '+', nums: ns.map(String) };
+  return item;
 }
 
 export function sub(a, b) {

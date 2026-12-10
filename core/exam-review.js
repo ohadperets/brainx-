@@ -17,6 +17,12 @@ function erEscape(s) { return typeof escapeText === 'function' ? escapeText(s) :
 const erHasHebrew = s => /[֐-׿]/.test(String(s));
 // expression: shown left-to-right; [7] = the exam's marked digit
 const erExpr = s => erEscape(s).replace(/\[(\d)\]/g, '<u class="er-mark">$1</u>');
+// column arithmetic ("חברו בטור"): numbers right-aligned, sign on the last row, a line, then ?
+function erColumn(c, small) {
+  const rows = c.nums.map((n, i) => `<span class="er-col-op">${i === c.nums.length - 1 ? erEscape(c.op) : ''}</span><span class="er-col-num">${erEscape(n)}</span>`).join('');
+  return `<div class="er-col-wrap"><div class="er-col${small ? ' er-col-sm' : ''}" dir="ltr" aria-label="${erEscape(c.nums.join(' ' + c.op + ' '))}">${rows}<span class="er-col-line"></span><span class="er-col-op"></span><span class="er-col-num er-col-ans">?</span></div></div>`;
+}
+const erMath = (q, small) => q.column ? erColumn(q.column, small) : q.expr ? `<div class="er-expr${small ? ' er-expr-sm' : ''}" dir="ltr">${erExpr(q.expr)}</div>` : '';
 
 function examReviewBest(examId, partId) {
   const rec = (typeof getHighScores === 'function' ? getHighScores() : {})[`exam-${examId}-${partId}`];
@@ -100,7 +106,7 @@ function renderExamReviewQuestion() {
   document.getElementById('er-progress-fill').style.width = `${(s.current / s.questions.length) * 100}%`;
   document.getElementById('er-part').textContent = q.part;
   document.getElementById('er-question').innerHTML =
-    `<div class="er-q" dir="rtl">${erEscape(q.q)}</div>` + (q.expr ? `<div class="er-expr" dir="ltr">${erExpr(q.expr)}</div>` : '');
+    `<div class="er-q" dir="rtl">${erEscape(q.q)}</div>` + erMath(q);
   document.getElementById('er-options').innerHTML = q.options.map((o, i) =>
     `<button class="quiz-option" dir="${erHasHebrew(o) ? 'rtl' : 'ltr'}" onclick="answerExamReview(${i})">${erEscape(o)}</button>`).join('');
   document.getElementById('er-feedback').classList.add('hidden');
@@ -165,7 +171,7 @@ function endExamReview() {
       s.mistakes.map(m => `<div class="er-review-item">
           <div class="er-review-part">${erEscape(m.part)}</div>
           <div class="er-q" dir="rtl">${erEscape(m.q)}</div>
-          ${m.expr ? `<div class="er-expr er-expr-sm" dir="ltr">${erExpr(m.expr)}</div>` : ''}
+          ${erMath(m, true)}
           <div class="er-review-ans">❌ <bdi>${erEscape(m.chosen)}</bdi> &nbsp; ✅ <bdi>${erEscape(m.answer)}</bdi></div>
           <div class="er-review-why" dir="rtl">💡 ${erEscape(m.explanation)}</div>
         </div>`).join('') +

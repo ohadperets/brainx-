@@ -608,6 +608,7 @@ button.daily-challenge-card { width: 100%; font: inherit; text-align: start; }
 #screen-home .subject-card {
   flex-direction: column; align-items: center; justify-content: flex-start; text-align: center;
   gap: 6px; padding: 12px 6px; min-height: 0;
+  min-width: 0; /* styles.css gives cards min-width:250px at ≥600px, which pushed math off-screen */
   border-inline-start: 1px solid var(--border); border-top: 4px solid var(--border);
 }
 #screen-home .subject-card.hebrew { border-top-color: var(--hebrew); }

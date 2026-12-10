@@ -690,3 +690,4 @@ button.daily-challenge-card { width: 100%; font: inherit; text-align: start; }
 .er-col-ans { color: var(--text-3); }
 .er-col-sm { font-size: 1.15rem; }
 .er-col-sm .er-col-line { border-top-width: 2px; }
+.er-m { direction: ltr; unicode-bidi: isolate; white-space: nowrap; }

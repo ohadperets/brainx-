@@ -22,6 +22,19 @@ function erColumn(c, small) {
   const rows = c.nums.map((n, i) => `<span class="er-col-op">${i === c.nums.length - 1 ? erEscape(c.op) : ''}</span><span class="er-col-num">${erEscape(n)}</span>`).join('');
   return `<div class="er-col-wrap"><div class="er-col${small ? ' er-col-sm' : ''}" dir="ltr" aria-label="${erEscape(c.nums.join(' ' + c.op + ' '))}">${rows}<span class="er-col-line"></span><span class="er-col-op"></span><span class="er-col-num er-col-ans">?</span></div></div>`;
 }
+// Hebrew text with math inside: every math run (numbers joined by + − × ÷ = < > …) is isolated
+// left-to-right, so "75 − 20 = 55" is not flipped to "55 = 20 − 75" inside a right-to-left sentence.
+const ER_MATH_RUN = /[\d☐?][\d,.\s+\-−×÷=<>≤≥☐?]*[\d☐?]/g;
+function erRich(text) {
+  const str = String(text ?? '');
+  let out = '', last = 0;
+  for (const m of str.matchAll(ER_MATH_RUN)) {
+    if (!/[+\-−×÷=<>≤≥]/.test(m[0])) continue;          // a lone number needs no isolation
+    out += erEscape(str.slice(last, m.index)) + `<span class="er-m" dir="ltr">${erEscape(m[0])}</span>`;
+    last = m.index + m[0].length;
+  }
+  return out + erEscape(str.slice(last));
+}
 const erMath = (q, small) => q.column ? erColumn(q.column, small) : q.expr ? `<div class="er-expr${small ? ' er-expr-sm' : ''}" dir="ltr">${erExpr(q.expr)}</div>` : '';
 
 function examReviewBest(examId, partId) {
@@ -106,7 +119,7 @@ function renderExamReviewQuestion() {
   document.getElementById('er-progress-fill').style.width = `${(s.current / s.questions.length) * 100}%`;
   document.getElementById('er-part').textContent = q.part;
   document.getElementById('er-question').innerHTML =
-    `<div class="er-q" dir="rtl">${erEscape(q.q)}</div>` + erMath(q);
+    `<div class="er-q" dir="rtl">${erRich(q.q)}</div>` + erMath(q);
   document.getElementById('er-options').innerHTML = q.options.map((o, i) =>
     `<button class="quiz-option" dir="${erHasHebrew(o) ? 'rtl' : 'ltr'}" onclick="answerExamReview(${i})">${erEscape(o)}</button>`).join('');
   document.getElementById('er-feedback').classList.add('hidden');
@@ -140,7 +153,7 @@ function answerExamReview(i) {
     s.mistakes.push({ ...q, chosen: q.options[i] });
     fb.className = 'quiz-feedback wrong';
     fb.dir = 'rtl';
-    fb.textContent = `💡 ${q.explanation}`;
+    fb.innerHTML = `💡 ${erRich(q.explanation)}`;
   }
   const next = document.getElementById('er-next');
   next.textContent = s.current === s.questions.length - 1 ? 'סיום ←' : 'הבא →';
@@ -170,10 +183,10 @@ function endExamReview() {
     review.innerHTML = `<h3 class="er-review-title">${s.mistakes.length ? `📋 שאלות לחזרה (${s.mistakes.length})` : '🎯 בלי טעויות – מוכנים למבחן!'}</h3>` +
       s.mistakes.map(m => `<div class="er-review-item">
           <div class="er-review-part">${erEscape(m.part)}</div>
-          <div class="er-q" dir="rtl">${erEscape(m.q)}</div>
+          <div class="er-q" dir="rtl">${erRich(m.q)}</div>
           ${erMath(m, true)}
           <div class="er-review-ans">❌ <bdi>${erEscape(m.chosen)}</bdi> &nbsp; ✅ <bdi>${erEscape(m.answer)}</bdi></div>
-          <div class="er-review-why" dir="rtl">💡 ${erEscape(m.explanation)}</div>
+          <div class="er-review-why" dir="rtl">💡 ${erRich(m.explanation)}</div>
         </div>`).join('') +
       `<div class="er-review-actions">
          <button class="btn-primary" onclick="startExamReview('${s.examId}','${s.partId}')">נסו שוב 🔄</button>

@@ -1248,6 +1248,18 @@ function navigate(screen, subject, skipHistory = false) {
       startMathBigGeometry();
       break;
 
+    case 'exam-review':
+      document.getElementById('screen-exam-review').classList.add('active');
+      headerTitle.textContent = 'חזרה למבחן';
+      renderExamReviewMenu();
+      break;
+
+    case 'exam-review-play':
+      document.getElementById('screen-exam-review-play').classList.add('active');
+      headerTitle.textContent = 'חזרה למבחן';
+      beginExamReview();
+      break;
+
     case 'geometry-quiz':
       document.getElementById('screen-geometry-quiz').classList.add('active');
       headerTitle.textContent = 'גאומטריה';
@@ -1498,6 +1510,16 @@ function updateSubjectFeatures() {
         <div class="feature-desc">תרגול לוח הכפל 1-12 וחילוק</div>
       </button>`;
     }
+  }
+
+  if (typeof examReviewExams === 'function' && examReviewExams(currentSubject).length > 0) {
+    const n = examReviewExams(currentSubject).length;
+    html += `
+    <button class="feature-card er-feature" style="grid-column: 1 / -1" onclick="navigate('exam-review')" data-tone="rose">
+      <div class="feature-icon">📝</div>
+      <div class="feature-name">חזרה למבחן</div>
+      <div class="feature-desc">${n} מבחנים לדוגמה · לפי חלקים או מבחן מלא</div>
+    </button>`;
   }
 
   if (currentSubject === 'hebrew' && (getData().readingComprehension || []).length > 0) {
@@ -6619,6 +6641,7 @@ const GAME_REGISTRY = [
   { route: 'game-word-problems', title: 'בעיות מילוליות', icon: '🧩', tone: 'blue', subjects: ['math'], has: d => hasItems(d.mathWordProblems) },
   { route: 'geometry-quiz', title: 'גאומטריה', icon: '📐', tone: 'green', subjects: ['math'], has: d => hasItems(d.math?.geometryQuiz) },
   { route: 'multiplication-quiz', title: 'לוח הכפל', icon: '✖️', tone: 'amber', subjects: ['math'], has: d => hasItems(d.math?.multiplicationQuiz) },
+  { route: 'exam-review-play', title: 'חזרה למבחן', icon: '📝', tone: 'rose', subjects: ALL_SUBJECTS, has: (d, s) => typeof examReviewExams === 'function' && examReviewExams(s).length > 0 },
   { route: 'game-patterns', title: 'מה חסר?', icon: '🔢', tone: 'purple', subjects: ['math'], has: () => true },
   { route: 'game-sentence', title: 'סדר את המשפט', icon: '🧱', tone: 'teal', subjects: ['hebrew', 'english'], has: (d, s) => sentenceSource(s).length >= 4 },
   { route: 'game-lightning', title: 'מהיר ומדויק', icon: '⚡', tone: 'amber', subjects: ['mixed'], has: () => true },

@@ -198,6 +198,7 @@ function run(grade) {
     ['game-word-problems', 'math', 'endWordProblems()', [6]],
     ['geometry-quiz', 'math', 'showGeoResults()', [6]],
     ['multiplication-quiz', 'math', 'showMulResults()', [3]],
+    ['exam-review-play', 'math', 'endExamReview()', [3]],
     ['big-exam-grammar', 'english', 'showGrammarResults()', [6]],
     ['math-big-natural', 'math', 'showMathNaturalResults()', [6]],
   ];
@@ -217,6 +218,45 @@ function run(grade) {
       if (r[1] < 0 || r[1] > 3 || Number.isNaN(r[1])) failures.push(`[g${grade}] ${endCall} awarded ${r[1]} stars (expected 0–3)`);
     } catch (e) { failures.push(`[g${grade}] ${endCall}: ${e.message}`); }
   }
+  exec(`navigate('home')`);
+
+  // חזרה למבחן: grade 3 math shows the card; a full run of every part ends with the right score;
+  // Back from the exam returns to the exam list. Other grades/subjects without exams hide it.
+  try {
+    const r = exec(`(() => {
+      navigate('home'); navigate('subject', 'math');
+      const card = document.getElementById('subject-features').innerHTML.includes("navigate('exam-review')");
+      navigate('exam-review', 'math');
+      const exams = examReviewExams('math');
+      const out = { card, exams: exams.length, bad: [] };
+      for (const ex of exams) for (const part of [...ex.parts.map(p => p.id), 'all']) {
+        startExamReview(ex.id, part);
+        const back = (screenHistory[screenHistory.length - 1] || {}).screen;
+        if (back !== 'exam-review') out.bad.push(ex.id + '/' + part + ': back → ' + back);
+        const n = examReviewState.questions.length;
+        let k = 0;
+        while (examReviewState.current < n && k++ < 500) {
+          const q = examReviewState.questions[examReviewState.current];
+          const pick = examReviewState.current % 3 === 0 ? (q.options.indexOf(q.answer) + 1) % q.options.length : q.options.indexOf(q.answer);
+          answerExamReview(pick);
+          nextExamReviewQuestion();
+        }
+        const want = n - Math.ceil(n / 3);
+        if (!lastFinishedGame || lastFinishedGame.correct !== want || lastFinishedGame.total !== n)
+          out.bad.push(ex.id + '/' + part + ': got ' + (lastFinishedGame && lastFinishedGame.correct) + '/' + n + ', want ' + want);
+        if (examReviewState.mistakes.length !== n - want) out.bad.push(ex.id + '/' + part + ': mistakes ' + examReviewState.mistakes.length);
+        navigate('exam-review', 'math');
+      }
+      navigate('home');
+      return out;
+    })()`);
+    if (grade === 3) {
+      if (!r.card) failures.push('[g3] math subject screen has no חזרה למבחן card');
+      if (r.exams !== 6) failures.push(`[g3] expected 6 exams, found ${r.exams}`);
+    } else if (r.card) failures.push(`[g${grade}] חזרה למבחן card shown without exams`);
+    r.bad.forEach(b => failures.push(`[g${grade}] exam review ${b}`));
+    if (grade === 3) console.log(`grade 3: חזרה למבחן — ${r.exams} exams played through (every part + full exam)`);
+  } catch (e) { failures.push(`[g${grade}] exam review: ${e.message}`); }
   exec(`navigate('home')`);
 
   // star rule

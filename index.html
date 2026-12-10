@@ -942,6 +942,34 @@
         </div>
       </section>
 
+      <!-- חזרה למבחן: exam list (core/exam-review.js) -->
+      <section id="screen-exam-review" class="screen">
+        <div class="game-container">
+          <div class="dictation-header">
+            <h2>📝 חזרה למבחן</h2>
+            <p class="er-intro">בוחרים מבחן, ואז חלק אחד או את כל המבחן. אחרי כל טעות מופיע הסבר, ובסוף – רשימת שאלות לחזרה.</p>
+          </div>
+          <div id="er-list" class="er-list"></div>
+        </div>
+      </section>
+
+      <!-- חזרה למבחן: play -->
+      <section id="screen-exam-review-play" class="screen">
+        <div class="game-container">
+          <div id="er-title" class="er-title"></div>
+          <div class="quiz-header">
+            <span id="er-counter" class="quiz-counter"></span>
+            <div class="quiz-progress-bar"><div id="er-progress-fill" class="quiz-progress-fill"></div></div>
+          </div>
+          <div id="er-part" class="er-part"></div>
+          <div id="er-question" class="quiz-question"></div>
+          <div id="er-options" class="quiz-options"></div>
+          <div id="er-feedback" class="quiz-feedback hidden"></div>
+          <button id="er-next" class="btn-primary hidden" onclick="AutoAdvance.next(nextExamReviewQuestion)">הבא →</button>
+          <div id="er-review" class="er-review hidden"></div>
+        </div>
+      </section>
+
       <!-- Math Big Exam - Natural Numbers -->
       <section id="screen-math-big-natural" class="screen">
         <div class="game-container">
@@ -1660,8 +1688,10 @@
   <script src="core/cloud.js"></script>
   <script src="data.js"></script>
   <script src="content-imports.js"></script>
+  <script src="exam-review.js"></script>
   <script src="app.js"></script>
   <script src="core/games-extra.js"></script>
+  <script src="core/exam-review.js"></script>
   <script src="core/classroom.js"></script>
   <script src="core/audio-studio.js"></script>
 </body>

@@ -15,7 +15,7 @@ const OUT = path.join(ROOT, 'www');
 const FILES = [
   'index.html', 'privacy.html', 'manifest.json',
   'styles.css', 'theme.css',
-  'version.js', 'data.js', 'content-imports.js', 'app.js',
+  'version.js', 'data.js', 'content-imports.js', 'exam-review.js', 'app.js',
 ];
 const DIRS = ['core', 'icons'];
 

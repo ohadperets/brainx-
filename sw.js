@@ -20,6 +20,8 @@ const ASSETS = [
   '/core/audio-studio.js',
   '/data.js',
   '/content-imports.js',
+  '/exam-review.js',
+  '/core/exam-review.js',
   '/manifest.json',
   '/icons/icon-192.svg',
   '/icons/icon-512.svg',

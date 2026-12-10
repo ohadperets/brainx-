@@ -1,0 +1,912 @@
+{
+  "dataset": "Grade 3 Math – Thin topics (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/math/primary-school/math2023/Newprogramgrade3.pdf",
+    "references/curriculum/mathematics/grade-3.md: math-3-sequences-skip-counting, math-3-gematria, math-3-multiplicative-comparison, math-3-angles, math-3-data, math-3-place-value-10000, math-3-compare-order, math-3-number-line, math-3-order-of-operations, math-3-boxes-cubes, math-3-time"
+  ],
+  "questions": [
+    {
+      "id": "bx-3-math-0132",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "סדרות",
+      "curriculumTopic": "math-3-sequences-skip-counting",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "המשיכו את הסדרה: 1,975, 2,000, 2,025, ___",
+      "options": [
+        "2,030",
+        "2,075",
+        "2,100",
+        "2,050"
+      ],
+      "correctAnswer": "2,050",
+      "explanation": "הסדרה עולה בקפיצות של 25: 2,025 + 25 = 2,050.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0133",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "סדרות",
+      "curriculumTopic": "math-3-sequences-skip-counting",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה מספר חסר בסדרה? 3,600, 3,400, ___, 3,000, 2,800",
+      "options": [
+        "3,300",
+        "3,100",
+        "3,200",
+        "3,500"
+      ],
+      "correctAnswer": "3,200",
+      "explanation": "הסדרה יורדת בקפיצות של 200: 3,400 − 200 = 3,200, ואחריו 3,200 − 200 = 3,000.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0134",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "סדרה עם טעות",
+      "curriculumTopic": "math-3-sequences-skip-counting",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בסדרה הבאה יש מספר אחד שגוי: 120, 140, 160, 190, 200. איזה מספר שגוי?",
+      "options": [
+        "140",
+        "190",
+        "200",
+        "160"
+      ],
+      "correctAnswer": "190",
+      "explanation": "הסדרה עולה בקפיצות של 20: 120, 140, 160, 180, 200. במקום 180 נכתב 190.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0135",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "סדרות",
+      "curriculumTopic": "math-3-sequences-skip-counting",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "מהו המספר הבא בסדרה? 5, 15, 10, 20, 15, 25, ___",
+      "options": [
+        "20",
+        "35",
+        "30",
+        "15"
+      ],
+      "correctAnswer": "20",
+      "explanation": "החוק: ועוד 10, פחות 5, לסירוגין. אחרי 25 (שהתקבל מ־15 + 10) מחסרים 5: 25 − 5 = 20.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0136",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "סדרות",
+      "curriculumTopic": "math-3-sequences-skip-counting",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "סדרה מתחילה ב־500 ועולה בקפיצות של 500: 500, 1,000, 1,500, … מהו המספר העשירי בסדרה?",
+      "options": [
+        "4,500",
+        "5,500",
+        "1,000",
+        "5,000"
+      ],
+      "correctAnswer": "5,000",
+      "explanation": "המספר במקום ה־n הוא n × 500, לכן המספר העשירי הוא 10 × 500 = 5,000. (4,500 הוא המספר התשיעי.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0137",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "גימטרייה",
+      "curriculumTopic": "math-3-gematria",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "מה ערכה של האות נ׳ בגימטרייה?",
+      "options": [
+        "14",
+        "5",
+        "50",
+        "40"
+      ],
+      "correctAnswer": "50",
+      "explanation": "לפי ערכי האותיות: י=10, כ=20, ל=30, מ=40, נ=50. (14 הוא מקומה של נ׳ באלף־בית, לא ערכה.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0138",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "גימטרייה",
+      "curriculumTopic": "math-3-gematria",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה ערך המילה ״לב״ בגימטרייה?",
+      "options": [
+        "23",
+        "32",
+        "302",
+        "14"
+      ],
+      "correctAnswer": "32",
+      "explanation": "ל = 30 ו־ב = 2, לכן ״לב״ = 30 + 2 = 32.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0139",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "גימטרייה",
+      "curriculumTopic": "math-3-gematria",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איך כותבים את המספר 26 באותיות?",
+      "options": [
+        "כ״ו",
+        "כ״ה",
+        "ב״ו",
+        "ל״ו"
+      ],
+      "correctAnswer": "כ״ו",
+      "explanation": "26 = 20 + 6, כלומר כ (20) ו־ו (6): כ״ו. כ״ה = 25, ב״ו = 8, ל״ו = 36.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0140",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "שנה עברית",
+      "curriculumTopic": "math-3-gematria",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "השנה העברית היא תשפ״ז. מה הערך של האותיות ת, ש, פ, ז יחד?",
+      "options": [
+        "777",
+        "887",
+        "687",
+        "787"
+      ],
+      "correctAnswer": "787",
+      "explanation": "ת = 400, ש = 300, פ = 80, ז = 7. יחד: 400 + 300 + 80 + 7 = 787 (ולכן תשפ״ז היא השנה 5787).",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0141",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "גימטרייה",
+      "curriculumTopic": "math-3-gematria",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "לאיזו מילה ערך הגימטרייה הגדול ביותר?",
+      "options": [
+        "שלום",
+        "ברכה",
+        "תודה",
+        "חבר"
+      ],
+      "correctAnswer": "תודה",
+      "explanation": "תודה = 400+6+4+5 = 415; שלום = 300+30+6+40 = 376; ברכה = 2+200+20+5 = 227; חבר = 8+2+200 = 210. הגדול ביותר: תודה.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0142",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "פי / ב־",
+      "curriculumTopic": "math-3-multiplicative-comparison",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "לעומר 8 קלפים. לאיתי יש 3 קלפים יותר מעומר. כמה קלפים יש לאיתי?",
+      "options": [
+        "24",
+        "11",
+        "5",
+        "14"
+      ],
+      "correctAnswer": "11",
+      "explanation": "״יותר ב־3״ פירושו חיבור: 8 + 3 = 11. (24 היה נכון אילו נאמר ״פי 3״.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0143",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "פי / ב־",
+      "curriculumTopic": "math-3-multiplicative-comparison",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "חולצה עולה 45 ₪, וכובע זול ממנה פי 5. כמה עולה הכובע?",
+      "options": [
+        "9 ₪",
+        "40 ₪",
+        "225 ₪",
+        "50 ₪"
+      ],
+      "correctAnswer": "9 ₪",
+      "explanation": "״זול פי 5״ פירושו לחלק ב־5: 45 : 5 = 9 ₪. (40 ₪ היה ״זול ב־5״.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0144",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "פי / ב־",
+      "curriculumTopic": "math-3-multiplicative-comparison",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה משפט נכון?",
+      "options": [
+        "30 גדול ב־5 מ־6",
+        "30 גדול פי 24 מ־6",
+        "30 גדול ב־30 מ־6",
+        "30 גדול פי 5 מ־6"
+      ],
+      "correctAnswer": "30 גדול פי 5 מ־6",
+      "explanation": "6 × 5 = 30, לכן 30 גדול פי 5 מ־6. ההפרש הוא 30 − 6 = 24, כלומר 30 גדול ב־24 (ולא ב־5) מ־6.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0145",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "פי / ב־",
+      "curriculumTopic": "math-3-multiplicative-comparison",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "לנועה 36 ₪ ולעידו 9 ₪. בכמה שקלים יש לנועה יותר, ופי כמה?",
+      "options": [
+        "ב־4 ₪ יותר, פי 27",
+        "ב־27 ₪ יותר, פי 3",
+        "ב־27 ₪ יותר, פי 4",
+        "ב־25 ₪ יותר, פי 4"
+      ],
+      "correctAnswer": "ב־27 ₪ יותר, פי 4",
+      "explanation": "ההפרש: 36 − 9 = 27, כלומר ב־27 ₪ יותר. היחס: 36 : 9 = 4, כלומר פי 4.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0146",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "פי / ב־",
+      "curriculumTopic": "math-3-multiplicative-comparison",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "באוטובוס א׳ יש 48 נוסעים, וזה פי 2 ממספר הנוסעים באוטובוס ב׳. באוטובוס ג׳ יש 10 נוסעים יותר מבאוטובוס ב׳. כמה נוסעים באוטובוס ג׳?",
+      "options": [
+        "58",
+        "34",
+        "106",
+        "14"
+      ],
+      "correctAnswer": "34",
+      "explanation": "באוטובוס ב׳: 48 : 2 = 24 נוסעים. באוטובוס ג׳: 24 + 10 = 34 נוסעים.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0147",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "זוויות",
+      "curriculumTopic": "math-3-angles",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איך נקראת זווית שגדולה מזווית ישרה וקטנה מזווית שטוחה?",
+      "options": [
+        "קהה",
+        "חדה",
+        "ישרה",
+        "שטוחה"
+      ],
+      "correctAnswer": "קהה",
+      "explanation": "זווית חדה קטנה מזווית ישרה; זווית קהה גדולה מזווית ישרה אבל קטנה מזווית שטוחה.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0148",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "זוויות בשעון",
+      "curriculumTopic": "math-3-angles",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בשעה 6:00 בדיוק, איזו זווית יוצרים מחוגי השעון?",
+      "options": [
+        "ישרה",
+        "קהה",
+        "חדה",
+        "שטוחה"
+      ],
+      "correctAnswer": "שטוחה",
+      "explanation": "בשעה 6:00 המחוג הגדול על 12 והקטן על 6 — הם בקו ישר אחד בכיוונים מנוגדים, ולכן הזווית שטוחה.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0149",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "זוויות",
+      "curriculumTopic": "math-3-angles",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "זווית שטוחה שווה בגודלה לכמה זוויות ישרות?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "correctAnswer": "2",
+      "explanation": "אם מקפלים דף לאורך קו ישר ומקפלים שוב, מקבלים שתי זוויות ישרות שיחד יוצרות זווית שטוחה. לכן זווית שטוחה = 2 זוויות ישרות.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0150",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "זוויות",
+      "curriculumTopic": "math-3-angles",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "מאיה ציירה זווית ישרה שזרועותיה באורך 2 ס״מ. יואב צייר זווית ישרה שזרועותיה באורך 8 ס״מ. איזו זווית גדולה יותר?",
+      "options": [
+        "הזווית של יואב",
+        "הזוויות שוות בגודלן",
+        "הזווית של מאיה",
+        "אי אפשר לדעת בלי למדוד את הזרועות"
+      ],
+      "correctAnswer": "הזוויות שוות בגודלן",
+      "explanation": "גודל זווית תלוי במידת הפתיחה בין הזרועות ולא באורכן. שתיהן זוויות ישרות, ולכן הן שוות בגודלן.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0151",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "זוויות בשעון",
+      "curriculumTopic": "math-3-angles",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "באיזו מהשעות הבאות מחוגי השעון יוצרים זווית קהה?",
+      "options": [
+        "4:00",
+        "1:00",
+        "2:00",
+        "9:00"
+      ],
+      "correctAnswer": "4:00",
+      "explanation": "ב־3:00 הזווית ישרה. ב־1:00 וב־2:00 המחוגים קרובים יותר — זווית חדה. ב־9:00 זווית ישרה. ב־4:00 הפתיחה גדולה מזווית ישרה וקטנה משטוחה — זווית קהה.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0152",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "דיאגרמת עמודות",
+      "curriculumTopic": "math-3-data",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "בדיאגרמת עמודות, הקווים בציר הגובה מסומנים בקפיצות של 50 (0, 50, 100, …). העמודה של ״תפוזים״ מגיעה בדיוק לקו הרביעי מעל 0. כמה תפוזים נמכרו?",
+      "options": [
+        "4",
+        "54",
+        "150",
+        "200"
+      ],
+      "correctAnswer": "200",
+      "explanation": "הקווים מעל 0 הם 50, 100, 150, 200 — הקו הרביעי הוא 200.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0153",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "פיקטוגרם",
+      "curriculumTopic": "math-3-data",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בפיקטוגרם כל סמל 🍎 מייצג 4 תפוחים. בשורה של יום ב׳ יש 3 סמלים שלמים וחצי סמל. כמה תפוחים נקטפו ביום ב׳?",
+      "options": [
+        "12",
+        "16",
+        "14",
+        "7"
+      ],
+      "correctAnswer": "14",
+      "explanation": "3 סמלים = 3 × 4 = 12 תפוחים, וחצי סמל = 2 תפוחים. יחד: 12 + 2 = 14.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0154",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "דיאגרמת עמודות כפולה",
+      "curriculumTopic": "math-3-data",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בדיאגרמת עמודות כפולה מוצגים בנים ובנות בכל כיתה. בכיתה ג׳1: 14 בנים ו־13 בנות. בכיתה ג׳2: 12 בנים ו־16 בנות. באיזו כיתה יש יותר תלמידים?",
+      "options": [
+        "ג׳1",
+        "ג׳2",
+        "בשתי הכיתות מספר שווה",
+        "אי אפשר לדעת מהדיאגרמה"
+      ],
+      "correctAnswer": "ג׳2",
+      "explanation": "ג׳1: 14 + 13 = 27 תלמידים. ג׳2: 12 + 16 = 28 תלמידים. בג׳2 יש יותר (אף שיש בה פחות בנים).",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0155",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "טבלה",
+      "curriculumTopic": "math-3-data",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "בטבלה מופיע מספר הספרים שקראו ילדים: רון – 15, שירה – 23, עומר – 9. כמה ספרים עוד צריך עומר לקרוא כדי שיגיע למספר הספרים של רון ושירה יחד?",
+      "options": [
+        "29",
+        "38",
+        "14",
+        "47"
+      ],
+      "correctAnswer": "29",
+      "explanation": "רון ושירה יחד: 15 + 23 = 38 ספרים. לעומר יש 9, לכן חסרים לו 38 − 9 = 29 ספרים.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0156",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "פיקטוגרם",
+      "curriculumTopic": "math-3-data",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "בפיקטוגרם כל סמל 🎈 מייצג 25 בלונים. ביום א׳ נמכרו 100 בלונים וביום ב׳ נמכרו 175 בלונים. בכמה סמלים יותר יש בשורה של יום ב׳ מאשר בשורה של יום א׳?",
+      "options": [
+        "75",
+        "7",
+        "4",
+        "3"
+      ],
+      "correctAnswer": "3",
+      "explanation": "יום א׳: 100 : 25 = 4 סמלים. יום ב׳: 175 : 25 = 7 סמלים. ההפרש: 7 − 4 = 3 סמלים.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0157",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "ערך המקום",
+      "curriculumTopic": "math-3-place-value-10000",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איך כותבים בספרות: שלושת אלפים ותשעים?",
+      "options": [
+        "3,900",
+        "3,009",
+        "3,090",
+        "30,090"
+      ],
+      "correctAnswer": "3,090",
+      "explanation": "3 אלפים, 0 מאות, 9 עשרות ו־0 יחידות: 3,090.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0158",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "פירוק מספר",
+      "curriculumTopic": "math-3-place-value-10000",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה פירוק שווה למספר 2,356?",
+      "options": [
+        "2 אלפים ו־356 עשרות",
+        "23 מאות ו־56 יחידות",
+        "23 עשרות ו־56 יחידות",
+        "235 מאות ו־6 יחידות"
+      ],
+      "correctAnswer": "23 מאות ו־56 יחידות",
+      "explanation": "23 מאות = 2,300, ועוד 56 יחידות: 2,300 + 56 = 2,356. למשל, 23 עשרות ו־56 יחידות הם רק 286.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0159",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "בניית מספרים",
+      "curriculumTopic": "math-3-place-value-10000",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "בונים מספר ארבע־ספרתי מהספרות 0, 2, 4, 7 (כל ספרה פעם אחת בדיוק). מהו המספר האי־זוגי הגדול ביותר שאפשר לבנות?",
+      "options": [
+        "4,207",
+        "7,420",
+        "4,027",
+        "2,407"
+      ],
+      "correctAnswer": "4,207",
+      "explanation": "כדי שהמספר יהיה אי־זוגי, ספרת האחדות חייבת להיות 7 (הספרה האי־זוגית היחידה). מהספרות 4, 2, 0 בונים את הגדול ביותר בסדר יורד: 4,207. (7,420 זוגי.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0160",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "מי אני?",
+      "curriculumTopic": "math-3-place-value-10000",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "אני מספר ארבע־ספרתי. ספרת האלפים שלי היא 6, ספרת המאות גדולה ממנה ב־2, ספרת העשרות היא 0, וספרת האחדות קטנה ב־1 מספרת האלפים. מי אני?",
+      "options": [
+        "6,850",
+        "6,407",
+        "8,605",
+        "6,805"
+      ],
+      "correctAnswer": "6,805",
+      "explanation": "אלפים: 6; מאות: 6 + 2 = 8; עשרות: 0; אחדות: 6 − 1 = 5. המספר: 6,805.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0161",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "השוואת מספרים",
+      "curriculumTopic": "math-3-compare-order",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איזה מספר הוא הקטן ביותר?",
+      "options": [
+        "6,109",
+        "6,190",
+        "6,019",
+        "6,091"
+      ],
+      "correctAnswer": "6,019",
+      "explanation": "בכולם ספרת האלפים 6. משווים את ספרת המאות: ב־6,019 וב־6,091 היא 0. אז משווים עשרות: 1 < 9, לכן 6,019 הוא הקטן ביותר.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0162",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "השוואת מספרים",
+      "curriculumTopic": "math-3-compare-order",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה מספר נמצא בין 7,089 ל־7,098?",
+      "options": [
+        "7,080",
+        "7,091",
+        "7,099",
+        "7,009"
+      ],
+      "correctAnswer": "7,091",
+      "explanation": "7,089 < 7,091 < 7,098. המספרים 7,080 ו־7,009 קטנים מ־7,089, ו־7,099 גדול מ־7,098.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0163",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "השוואת מספרים",
+      "curriculumTopic": "math-3-compare-order",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "כמה מספרים שלמים יש בין 4,995 ל־5,001 (בלי 4,995 ובלי 5,001)?",
+      "options": [
+        "5",
+        "6",
+        "4",
+        "7"
+      ],
+      "correctAnswer": "5",
+      "explanation": "המספרים הם 4,996, 4,997, 4,998, 4,999, 5,000 — חמישה מספרים.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0164",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "ישר המספרים",
+      "curriculumTopic": "math-3-number-line",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "על ישר המספרים, בין אילו אלפים שלמים נמצא המספר 6,482?",
+      "options": [
+        "בין 5,000 ל־6,000",
+        "בין 7,000 ל־8,000",
+        "בין 4,000 ל־5,000",
+        "בין 6,000 ל־7,000"
+      ],
+      "correctAnswer": "בין 6,000 ל־7,000",
+      "explanation": "ספרת האלפים של 6,482 היא 6, לכן 6,000 < 6,482 < 7,000.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0165",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "ישר המספרים",
+      "curriculumTopic": "math-3-number-line",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "על ישר מספרים כל שנתה גדולה ב־50 מהשנתה שלפניה. ליד אחת השנתות כתוב 1,200. איזה מספר כתוב שלוש שנתות אחריה?",
+      "options": [
+        "1,230",
+        "1,203",
+        "1,350",
+        "1,250"
+      ],
+      "correctAnswer": "1,350",
+      "explanation": "שלוש קפיצות של 50: 1,200 + 50 + 50 + 50 = 1,200 + 150 = 1,350.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0166",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "ישר המספרים",
+      "curriculumTopic": "math-3-number-line",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "על ישר המספרים, בין אילו שתי מאות שלמות נמצא המספר 3,075?",
+      "options": [
+        "3,100 ו־3,200",
+        "3,000 ו־3,100",
+        "2,900 ו־3,000",
+        "3,700 ו־3,800"
+      ],
+      "correctAnswer": "3,000 ו־3,100",
+      "explanation": "ב־3,075 יש 30 מאות שלמות ועוד 75, לכן הוא בין 3,000 ל־3,100. (3,700 היא טעות של קריאת 7 העשרות כמאות.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0167",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "ישר המספרים",
+      "curriculumTopic": "math-3-number-line",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "בקצוות של ישר מספרים מסומנים 0 ו־10,000. איזה מהמספרים הבאים קרוב יותר ל־10,000 מאשר ל־0?",
+      "options": [
+        "6,200",
+        "4,900",
+        "3,500",
+        "5,000"
+      ],
+      "correctAnswer": "6,200",
+      "explanation": "אמצע הישר הוא 5,000. מספר שקרוב יותר ל־10,000 חייב להיות גדול מ־5,000: רק 6,200. (5,000 נמצא בדיוק באמצע.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0168",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "סדר פעולות",
+      "curriculumTopic": "math-3-order-of-operations",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "36 : 4 + 5 = ?",
+      "options": [
+        "4",
+        "9",
+        "45",
+        "14"
+      ],
+      "correctAnswer": "14",
+      "explanation": "קודם חילוק ואחר כך חיבור: 36 : 4 = 9, ו־9 + 5 = 14. (4 מתקבל אם מחברים קודם, וזו טעות.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0169",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "סוגריים",
+      "curriculumTopic": "math-3-order-of-operations",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איפה צריך להוסיף סוגריים בתרגיל 2 × 6 + 4 כדי שהתוצאה תהיה 20?",
+      "options": [
+        "סביב 2 × 6",
+        "סביב כל התרגיל",
+        "סביב 6 + 4",
+        "אין צורך בסוגריים"
+      ],
+      "correctAnswer": "סביב 6 + 4",
+      "explanation": "עם סוגריים סביב 6 + 4: 2 × (6 + 4) = 2 × 10 = 20. בלי סוגריים, או עם סוגריים סביב 2 × 6 או סביב כל התרגיל, כופלים קודם: 12 + 4 = 16.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0170",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "סדר פעולות",
+      "curriculumTopic": "math-3-order-of-operations",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "100 − (8 × 5 + 20) = ?",
+      "options": [
+        "80",
+        "40",
+        "60",
+        "20"
+      ],
+      "correctAnswer": "40",
+      "explanation": "בתוך הסוגריים קודם כפל: 8 × 5 = 40, ועוד 20 = 60. אחר כך 100 − 60 = 40.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0171",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "פריסת קובייה",
+      "curriculumTopic": "math-3-boxes-cubes",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "מכמה ריבועים מורכבת פריסה של קובייה?",
+      "options": [
+        "6",
+        "4",
+        "8",
+        "12"
+      ],
+      "correctAnswer": "6",
+      "explanation": "לקובייה 6 פאות, וכל פאה היא ריבוע, לכן בפריסה יש 6 ריבועים. (12 הוא מספר המקצועות, 8 מספר הקודקודים.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0172",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "תיבות",
+      "curriculumTopic": "math-3-boxes-cubes",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בכל קודקוד של תיבה נפגשים כמה מקצועות?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "3"
+      ],
+      "correctAnswer": "3",
+      "explanation": "בכל קודקוד של תיבה נפגשים 3 מקצועות: אחד לאורך, אחד לרוחב ואחד לגובה (וגם 3 פאות).",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0173",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "שטח פאה",
+      "curriculumTopic": "math-3-boxes-cubes",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "לתיבה אורך 5 ס״מ, רוחב 3 ס״מ וגובה 2 ס״מ. מה שטח הפאה הגדולה ביותר שלה?",
+      "options": [
+        "10 סמ״ר",
+        "6 סמ״ר",
+        "15 סמ״ר",
+        "30 סמ״ר"
+      ],
+      "correctAnswer": "15 סמ״ר",
+      "explanation": "לתיבה שלושה סוגי פאות: 5 × 3 = 15, 5 × 2 = 10, 3 × 2 = 6 סמ״ר. הגדולה ביותר: 15 סמ״ר. (30 = 5 × 3 × 2 אינו שטח של פאה.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0174",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "שעון 24 שעות",
+      "curriculumTopic": "math-3-time",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "שעון דיגיטלי מראה 19:00. מה השעה בשפה של יום־יום?",
+      "options": [
+        "9 בערב",
+        "7 בערב",
+        "7 בבוקר",
+        "5 אחר הצהריים"
+      ],
+      "correctAnswer": "7 בערב",
+      "explanation": "אחרי 12:00 מחסירים 12 כדי לעבור למחזור של 12 שעות: 19 − 12 = 7, כלומר 7 בערב.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0175",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "שעון מחוגים",
+      "curriculumTopic": "math-3-time",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בשעון מחוגים, המחוג הגדול מצביע על 9 והמחוג הקטן נמצא בין 4 ל־5. מה השעה?",
+      "options": [
+        "4:45",
+        "9:20",
+        "5:45",
+        "4:09"
+      ],
+      "correctAnswer": "4:45",
+      "explanation": "המחוג הקטן בין 4 ל־5, לכן השעה 4 ומשהו. המחוג הגדול על 9 מראה 9 × 5 = 45 דקות. השעה 4:45.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-3-math-0176",
+      "grade": 3,
+      "subject": "Math",
+      "topic": "משך זמן",
+      "curriculumTopic": "math-3-time",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "הגן נפתח ב־7:30 ונסגר ב־16:00. כמה זמן הגן פתוח?",
+      "options": [
+        "9 שעות ו־30 דקות",
+        "8 שעות",
+        "9 שעות",
+        "8 שעות ו־30 דקות"
+      ],
+      "correctAnswer": "8 שעות ו־30 דקות",
+      "explanation": "מ־7:30 עד 15:30 עוברות 8 שעות, ומ־15:30 עד 16:00 עוד 30 דקות. יחד: 8 שעות ו־30 דקות.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    }
+  ]
+}

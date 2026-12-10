@@ -1,0 +1,926 @@
+{
+  "dataset": "Grade 6 Math – Thin topics (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/mazkirut_pedagogit/matematika/tochnyotlemud/kita6.pdf",
+    "https://meyda.education.gov.il/files/Rama/Mifrat_math_6_2027.pdf",
+    "references/curriculum/mathematics/grade-6.md: math-6-fraction-as-quotient",
+    "references/curriculum/mathematics/grade-6.md: math-6-number-line-density",
+    "references/curriculum/mathematics/grade-6.md: math-6-fraction-multiplication",
+    "references/curriculum/mathematics/grade-6.md: math-6-fraction-division",
+    "references/curriculum/mathematics/grade-6.md: math-6-decimal-powers-of-10",
+    "references/curriculum/mathematics/grade-6.md: math-6-decimal-multiplication",
+    "references/curriculum/mathematics/grade-6.md: math-6-decimal-division",
+    "references/curriculum/mathematics/grade-6.md: math-6-part-of-quantity",
+    "references/curriculum/mathematics/grade-6.md: math-6-whole-from-part",
+    "references/curriculum/mathematics/grade-6.md: math-6-percent-applications",
+    "references/curriculum/mathematics/grade-6.md: math-6-number-systems",
+    "references/curriculum/mathematics/grade-6.md: math-6-solids",
+    "references/curriculum/mathematics/grade-6.md: math-6-data-mean",
+    "references/assessments/mathematics.md"
+  ],
+  "questions": [
+    {
+      "id": "bx-6-math-0105",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שבר כמנת חילוק",
+      "curriculumTopic": "math-6-fraction-as-quotient",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איזה שבר שווה לתרגיל החילוק 5 : 8?",
+      "options": [
+        "0.58",
+        "⅝",
+        "5.8",
+        "⁸⁄₅"
+      ],
+      "correctAnswer": "⅝",
+      "explanation": "כל מנת חילוק אפשר לכתוב כשבר: המחולק (5) במונה והמחלק (8) במכנה, ולכן 5 : 8 = ⅝. ⁸⁄₅ הוא 8 : 5, ו־0.58 רק מצמיד את הספרות.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0106",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שבר כמנת חילוק",
+      "curriculumTopic": "math-6-fraction-as-quotient",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "3 חבילות בצק חולקו שווה בשווה בין 5 ילדים. איזה חלק מחבילה קיבל כל ילד?",
+      "options": [
+        "⅕",
+        "⅓",
+        "⁵⁄₃",
+        "⅗"
+      ],
+      "correctAnswer": "⅗",
+      "explanation": "מחלקים 3 חבילות ל־5 ילדים: 3 : 5 = ⅗. כל ילד מקבל ⅕ מכל אחת מ־3 החבילות, כלומר 3 × ⅕ = ⅗ חבילה.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0107",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שבר כמנת חילוק",
+      "curriculumTopic": "math-6-fraction-as-quotient",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה תרגיל חילוק שווה למספר 2⅓?",
+      "options": [
+        "6 : 3",
+        "3 : 7",
+        "2 : 3",
+        "7 : 3"
+      ],
+      "correctAnswer": "7 : 3",
+      "explanation": "2⅓ = ⁷⁄₃ (2 שלמים הם ⁶⁄₃, ועוד ⅓). שבר הוא מנת חילוק של המונה במכנה, ולכן ⁷⁄₃ = 7 : 3. בדיקה: 7 : 3 = 2 ושארית 1, כלומר 2⅓.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0108",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שבר כמנת חילוק",
+      "curriculumTopic": "math-6-fraction-as-quotient",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "מיכל חילקה כמה עוגות שוות שווה בשווה בין 6 ילדים, וכל ילד קיבל ⁵⁄₆ עוגה. כמה עוגות חילקה מיכל?",
+      "options": [
+        "11 עוגות",
+        "30 עוגות",
+        "5 עוגות",
+        "6 עוגות"
+      ],
+      "correctAnswer": "5 עוגות",
+      "explanation": "אם כל ילד קיבל ⁵⁄₆ עוגה, אז העוגות חולקו בתרגיל ☐ : 6 = ⁵⁄₆, ולכן ☐ = 5. בדיקה: 6 × ⁵⁄₆ = 5 עוגות.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0109",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שברים ועשרוניים על ישר המספרים",
+      "curriculumTopic": "math-6-number-line-density",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איזה מן השברים נמצא על ישר המספרים בין 0 ל־1?",
+      "options": [
+        "⁵⁄₄",
+        "1½",
+        "⁷⁄₉",
+        "⁹⁄₇"
+      ],
+      "correctAnswer": "⁷⁄₉",
+      "explanation": "שבר נמצא בין 0 ל־1 כשהמונה קטן מהמכנה. רק ב־⁷⁄₉ המונה (7) קטן מהמכנה (9). ⁵⁄₄, ⁹⁄₇ ו־1½ גדולים מ־1.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0110",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שברים ועשרוניים על ישר המספרים",
+      "curriculumTopic": "math-6-number-line-density",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה הסדר הנכון מהקטן לגדול של המספרים 0.4, 0.04, 0.44, 0.404?",
+      "options": [
+        "0.04 < 0.4 < 0.44 < 0.404",
+        "0.4 < 0.44 < 0.04 < 0.404",
+        "0.4 < 0.04 < 0.44 < 0.404",
+        "0.04 < 0.4 < 0.404 < 0.44"
+      ],
+      "correctAnswer": "0.04 < 0.4 < 0.404 < 0.44",
+      "explanation": "משווים לפי ערך המקום, לא לפי מספר הספרות: 0.040 < 0.400 < 0.404 < 0.440. לכן 0.404 קטן מ־0.44 למרות שיש לו יותר ספרות.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0111",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שברים ועשרוניים על ישר המספרים",
+      "curriculumTopic": "math-6-number-line-density",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה מספר נמצא בין ⅗ ל־0.65?",
+      "options": [
+        "0.7",
+        "0.62",
+        "0.59",
+        "0.66"
+      ],
+      "correctAnswer": "0.62",
+      "explanation": "⅗ = 0.6. מחפשים מספר בין 0.60 ל־0.65: רק 0.62 מתאים. 0.59 קטן מ־0.6, ו־0.66 ו־0.7 גדולים מ־0.65.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0112",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "שברים ועשרוניים על ישר המספרים",
+      "curriculumTopic": "math-6-number-line-density",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "על ישר מספרים הקטע שבין 0 ל־1 מחולק ל־8 חלקים שווים. הנקודה A נמצאת בשנתה החמישית אחרי 0. איזה מספר עשרוני מתאים לנקודה A?",
+      "options": [
+        "0.85",
+        "0.5",
+        "0.58",
+        "0.625"
+      ],
+      "correctAnswer": "0.625",
+      "explanation": "כל חלק הוא ⅛, ולכן A = ⅝. ⅝ = 5 : 8 = 0.625 (⅛ = 0.125, ו־5 × 0.125 = 0.625).",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0113",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל שברים",
+      "curriculumTopic": "math-6-fraction-multiplication",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "20 × ⅕ = ?",
+      "options": [
+        "20⅕",
+        "5",
+        "100",
+        "4"
+      ],
+      "correctAnswer": "4",
+      "explanation": "כפל ב־⅕ הוא כמו מציאת חמישית: 20 : 5 = 4. (100 מתקבל אם כופלים ב־5 במקום ב־⅕.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0114",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל שברים",
+      "curriculumTopic": "math-6-fraction-multiplication",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "3 × 2⅔ = ?",
+      "options": [
+        "5⅔",
+        "9",
+        "6⅔",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "explanation": "לפי חוק הפילוג: 3 × 2⅔ = 3 × 2 + 3 × ⅔ = 6 + 2 = 8. אפשר גם: 2⅔ = ⁸⁄₃, ו־3 × ⁸⁄₃ = 8.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0115",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל שברים",
+      "curriculumTopic": "math-6-fraction-multiplication",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "בלי לחשב: איזו מכפלה קטנה מ־⁵⁄₆?",
+      "options": [
+        "⁵⁄₆ × 1⅛",
+        "⁵⁄₆ × ⁴⁄₃",
+        "⁵⁄₆ × ⅞",
+        "⁵⁄₆ × 2"
+      ],
+      "correctAnswer": "⁵⁄₆ × ⅞",
+      "explanation": "כופלים את ⁵⁄₆ במספר: אם המספר קטן מ־1, המכפלה קטנה מ־⁵⁄₆. רק ⅞ קטן מ־1. 1⅛, 2 ו־⁴⁄₃ גדולים מ־1 ולכן מגדילים.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0116",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק שברים",
+      "curriculumTopic": "math-6-fraction-division",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "6 : ⅕ = ?",
+      "options": [
+        "⁵⁄₆",
+        "30",
+        "1⅕",
+        "6⅕"
+      ],
+      "correctAnswer": "30",
+      "explanation": "שואלים כמה חמישיות יש ב־6: בכל שלם 5 חמישיות, ולכן 6 × 5 = 30. חילוק בשבר = כפל בשבר ההפוך: 6 × 5 = 30.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0117",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק שברים",
+      "curriculumTopic": "math-6-fraction-division",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "⅖ : ⅘ = ?",
+      "options": [
+        "2",
+        "1",
+        "½",
+        "⁸⁄₂₅"
+      ],
+      "correctAnswer": "½",
+      "explanation": "מחלקים בשבר = כופלים בהפוך: ⅖ × ⁵⁄₄ = ¹⁰⁄₂₀ = ½. דרך נוספת: ⅖ הוא חצי מ־⁴⁄₅. (⁸⁄₂₅ מתקבל אם כופלים במקום לחלק.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0118",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק שברים",
+      "curriculumTopic": "math-6-fraction-division",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "יואב צועד בצעדים שאורך כל אחד מהם ¾ מטר. כמה צעדים יצעד לאורך מסלול של 60 מטר?",
+      "options": [
+        "240 צעדים",
+        "80 צעדים",
+        "45 צעדים",
+        "20 צעדים"
+      ],
+      "correctAnswer": "80 צעדים",
+      "explanation": "מחלקים את אורך המסלול באורך צעד: 60 : ¾ = 60 × ⁴⁄₃ = 80 צעדים. בדיקה: 80 × ¾ = 60 מטר.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0119",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק שברים",
+      "curriculumTopic": "math-6-fraction-division",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "איזה מספר צריך לכתוב במקום ה־☐ כדי שהתרגיל יהיה נכון? ☐ × ⅔ = 4",
+      "options": [
+        "2⅔",
+        "3",
+        "8",
+        "6"
+      ],
+      "correctAnswer": "6",
+      "explanation": "מוצאים גורם חסר בחילוק: ☐ = 4 : ⅔ = 4 × ³⁄₂ = 6. בדיקה: 6 × ⅔ = 4. (2⅔ הוא 4 × ⅔.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0120",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל וחילוק ב-10, 100, 1,000",
+      "curriculumTopic": "math-6-decimal-powers-of-10",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "0.6 : 10 = ?",
+      "options": [
+        "0.006",
+        "0.06",
+        "6",
+        "60"
+      ],
+      "correctAnswer": "0.06",
+      "explanation": "בחילוק ב־10 כל ספרה עוברת מקום אחד ימינה בטבלת ערך המקום (הנקודה זזה מקום אחד שמאלה): 6 עשיריות הופכות ל־6 מאיות, 0.06.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0121",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל וחילוק ב-10, 100, 1,000",
+      "curriculumTopic": "math-6-decimal-powers-of-10",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "45.3 × 1,000 = ?",
+      "options": [
+        "45,300",
+        "45.3000",
+        "4,530",
+        "453,000"
+      ],
+      "correctAnswer": "45,300",
+      "explanation": "בכפל ב־1,000 הנקודה העשרונית זזה 3 מקומות ימינה, ומשלימים אפסים: 45.3 → 453 → 4,530 → 45,300.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0122",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל וחילוק ב-10, 100, 1,000",
+      "curriculumTopic": "math-6-decimal-powers-of-10",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בכמה צריך לכפול את 0.072 כדי לקבל 72?",
+      "options": [
+        "100",
+        "10",
+        "1,000",
+        "10,000"
+      ],
+      "correctAnswer": "1,000",
+      "explanation": "הספרה 2 עוברת ממקום האלפיות למקום היחידות, כלומר הנקודה זזה 3 מקומות ימינה: 0.072 × 1,000 = 72.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0123",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל וחילוק ב-10, 100, 1,000",
+      "curriculumTopic": "math-6-decimal-powers-of-10",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מחיר מחברת הוא 3.85 ₪. בית ספר קנה 100 מחברות וחילק אותן שווה בשווה בין 10 כיתות. מה המחיר של המחברות שקיבלה כל כיתה?",
+      "options": [
+        "0.385 ₪",
+        "3.85 ₪",
+        "38.5 ₪",
+        "385 ₪"
+      ],
+      "correctAnswer": "38.5 ₪",
+      "explanation": "כל כיתה קיבלה 100 : 10 = 10 מחברות, ולכן מחירן 3.85 × 10 = 38.5 ₪. (385 ₪ הוא מחיר כל 100 המחברות.)",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0124",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל שברים עשרוניים",
+      "curriculumTopic": "math-6-decimal-multiplication",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "1.25 × 4 = ?",
+      "options": [
+        "5",
+        "4.8",
+        "50",
+        "0.5"
+      ],
+      "correctAnswer": "5",
+      "explanation": "1.25 × 4 = 1 × 4 + 0.25 × 4 = 4 + 1 = 5. (4.8 מתקבל אם שוכחים את 0.05 × 4.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0125",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל שברים עשרוניים",
+      "curriculumTopic": "math-6-decimal-multiplication",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "3.25 × 2.4 = ?",
+      "options": [
+        "78",
+        "0.78",
+        "7.8",
+        "6.1"
+      ],
+      "correctAnswer": "7.8",
+      "explanation": "מחשבים 325 × 24 = 7,800. בגורמים יש 2 + 1 = 3 ספרות אחרי הנקודה, ולכן 7,800 : 1,000 = 7.8. אומדן: 3 × 2.5 = 7.5, קרוב.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0126",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל שברים עשרוניים",
+      "curriculumTopic": "math-6-decimal-multiplication",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בלי לחשב בדיוק: לאיזה מספר קרובה ביותר המכפלה 4.9 × 6.1?",
+      "options": [
+        "30",
+        "3",
+        "300",
+        "24"
+      ],
+      "correctAnswer": "30",
+      "explanation": "מעגלים: 4.9 ≈ 5 ו־6.1 ≈ 6, ולכן המכפלה בערך 5 × 6 = 30 (התוצאה המדויקת 29.89).",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0127",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "כפל שברים עשרוניים",
+      "curriculumTopic": "math-6-decimal-multiplication",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "ק״ג תפוחים עולה 7.5 ₪ וק״ג אגסים עולה 9.2 ₪. מאיה קנתה 2.4 ק״ג תפוחים ו־1.5 ק״ג אגסים. כמה שילמה מאיה בסך הכול?",
+      "options": [
+        "16.7 ₪",
+        "31.8 ₪",
+        "65.13 ₪",
+        "18 ₪"
+      ],
+      "correctAnswer": "31.8 ₪",
+      "explanation": "תפוחים: 7.5 × 2.4 = 18 ₪. אגסים: 9.2 × 1.5 = 13.8 ₪. בסך הכול: 18 + 13.8 = 31.8 ₪.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0128",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק שברים עשרוניים",
+      "curriculumTopic": "math-6-decimal-division",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "8.4 : 4 = ?",
+      "options": [
+        "21",
+        "2.4",
+        "0.21",
+        "2.1"
+      ],
+      "correctAnswer": "2.1",
+      "explanation": "מחלקים כל חלק: 8 : 4 = 2 ו־0.4 : 4 = 0.1, ולכן 8.4 : 4 = 2.1. בדיקה: 2.1 × 4 = 8.4.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0129",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק שברים עשרוניים",
+      "curriculumTopic": "math-6-decimal-division",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "52.3 : 0.4 = ?",
+      "options": [
+        "130.75",
+        "20.92",
+        "1,307.5",
+        "13.075"
+      ],
+      "correctAnswer": "130.75",
+      "explanation": "מכפילים את המחולק והמחלק פי 10 והמנה לא משתנה: 52.3 : 0.4 = 523 : 4 = 130.75. (20.92 הוא 52.3 × 0.4.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0130",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק שברים עשרוניים",
+      "curriculumTopic": "math-6-decimal-division",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה תרגיל שווה בתוצאתו ל־3.6 : 0.09?",
+      "options": [
+        "360 : 9",
+        "36 : 9",
+        "3,600 : 9",
+        "3.6 : 9"
+      ],
+      "correctAnswer": "360 : 9",
+      "explanation": "כדי שהמחלק יהיה מספר שלם כופלים את שני המספרים פי 100: 3.6 × 100 = 360 ו־0.09 × 100 = 9. לכן 3.6 : 0.09 = 360 : 9 = 40.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0131",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חילוק שברים עשרוניים",
+      "curriculumTopic": "math-6-decimal-division",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "דנה קנתה 0.6 ק״ג גבינה ושילמה 27 ₪. מה המחיר של ק״ג גבינה אחד?",
+      "options": [
+        "45 ₪",
+        "450 ₪",
+        "16.2 ₪",
+        "4.5 ₪"
+      ],
+      "correctAnswer": "45 ₪",
+      "explanation": "מחיר לק״ג = 27 : 0.6 = 270 : 6 = 45 ₪. בדיקה: 0.6 × 45 = 27 ₪.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0132",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חלק של כמות",
+      "curriculumTopic": "math-6-part-of-quantity",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איזה חלק מ־20 הוא 4?",
+      "options": [
+        "¼",
+        "5",
+        "⅙",
+        "⅕"
+      ],
+      "correctAnswer": "⅕",
+      "explanation": "החלק הוא ⁴⁄₂₀, ומצמצמים ב־4: ⁴⁄₂₀ = ⅕. בדיקה: ⅕ מ־20 = 4.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0133",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חלק של כמות",
+      "curriculumTopic": "math-6-part-of-quantity",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בספרייה 450 ספרים, ו־⁷⁄₁₀ מהם ספרי קריאה. כמה ספרי קריאה יש בספרייה?",
+      "options": [
+        "350",
+        "45",
+        "135",
+        "315"
+      ],
+      "correctAnswer": "315",
+      "explanation": "עשירית מ־450 היא 45, ולכן ⁷⁄₁₀ הם 7 × 45 = 315 ספרים. (135 הם שאר הספרים.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0134",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חלק של כמות",
+      "curriculumTopic": "math-6-part-of-quantity",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בכיתה 28 תלמידים, ו־12 מהם בנים. איזה חלק מתלמידי הכיתה הן בנות?",
+      "options": [
+        "⁴⁄₃",
+        "³⁄₇",
+        "⁴⁄₇",
+        "¾"
+      ],
+      "correctAnswer": "⁴⁄₇",
+      "explanation": "הבנות: 28 − 12 = 16. החלק: ¹⁶⁄₂₈, ומצמצמים ב־4: ⁴⁄₇. (³⁄₇ הוא חלק הבנים, ו־¾ הוא היחס בין בנים לבנות.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0135",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חלק של כמות",
+      "curriculumTopic": "math-6-part-of-quantity",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "ההכנסה החודשית של משפחה היא 8,000 ₪. ¼ ממנה הולך לשכר דירה ו־⅕ ממנה לאוכל. כמה כסף נשאר אחרי שכר הדירה והאוכל?",
+      "options": [
+        "6,400 ₪",
+        "6,000 ₪",
+        "3,600 ₪",
+        "4,400 ₪"
+      ],
+      "correctAnswer": "4,400 ₪",
+      "explanation": "שכר דירה: ¼ מ־8,000 = 2,000 ₪. אוכל: ⅕ מ־8,000 = 1,600 ₪. נשאר: 8,000 − 2,000 − 1,600 = 4,400 ₪.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0136",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מציאת השלם לפי החלק",
+      "curriculumTopic": "math-6-whole-from-part",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "⅘ מתלמידי הכיתה, שהם 20 תלמידים, יצאו לחצר. כמה תלמידים יש בכיתה?",
+      "options": [
+        "24",
+        "100",
+        "25",
+        "16"
+      ],
+      "correctAnswer": "25",
+      "explanation": "⅘ הם 20, ולכן ⅕ הוא 20 : 4 = 5, והשלם (⁵⁄₅) הוא 5 × 5 = 25 תלמידים. (16 הוא ⅘ מ־20.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0137",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מציאת השלם לפי החלק",
+      "curriculumTopic": "math-6-whole-from-part",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "איתי שתה 0.4 מהמים שבבקבוק, ונשארו בבקבוק 0.9 ליטר. כמה ליטר היו בבקבוק בהתחלה?",
+      "options": [
+        "1.5 ליטר",
+        "3.6 ליטר",
+        "1.3 ליטר",
+        "2.25 ליטר"
+      ],
+      "correctAnswer": "1.5 ליטר",
+      "explanation": "אם נשתו 0.4 מהבקבוק, נשארו 0.6 ממנו, והם 0.9 ליטר. 0.1 מהבקבוק = 0.9 : 6 = 0.15 ליטר, והבקבוק כולו 10 × 0.15 = 1.5 ליטר.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0138",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מציאת השלם לפי החלק",
+      "curriculumTopic": "math-6-whole-from-part",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "60% מהמושבים באולם תפוסים, והם 180 מושבים. כמה מושבים יש באולם כולו?",
+      "options": [
+        "240",
+        "120",
+        "300",
+        "108"
+      ],
+      "correctAnswer": "300",
+      "explanation": "60% הם 180 מושבים, ולכן 10% הם 180 : 6 = 30, ו־100% הם 30 × 10 = 300 מושבים. (108 הוא 60% מ־180.)",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0139",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מציאת השלם לפי החלק",
+      "curriculumTopic": "math-6-whole-from-part",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "עומר הוציא ⅓ מהכסף שלו על ספר, ואחר כך ¼ ממה שנשאר על מחברת. נשארו לו 36 ₪. כמה כסף היה לעומר בהתחלה?",
+      "options": [
+        "86.4 ₪",
+        "48 ₪",
+        "72 ₪",
+        "108 ₪"
+      ],
+      "correctAnswer": "72 ₪",
+      "explanation": "אחרי הספר נשארו ⅔ מהכסף. הוא הוציא ¼ מהם, ונשארו ¾ × ⅔ = ½ מהכסף. ½ הוא 36 ₪, ולכן בהתחלה היו 72 ₪. בדיקה: ⅓ מ־72 = 24, נשארו 48; ¼ מ־48 = 12, נשארו 36.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0140",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "אחוזים: הנחה והתייקרות",
+      "curriculumTopic": "math-6-percent-applications",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מחיר זוג נעליים ירד מ־250 ₪ ל־200 ₪. בכמה אחוזים ירד המחיר?",
+      "options": [
+        "80%",
+        "50%",
+        "25%",
+        "20%"
+      ],
+      "correctAnswer": "20%",
+      "explanation": "המחיר ירד ב־50 ₪. מחשבים את החלק ביחס למחיר המקורי: ⁵⁰⁄₂₅₀ = ⅕ = 20%. (25% מתקבל אם מחלקים במחיר החדש 200.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0141",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "אחוזים: הנחה והתייקרות",
+      "curriculumTopic": "math-6-percent-applications",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "ספר עולה 72 ₪. בחנות א׳ יש עליו הנחה של 25%, ובחנות ב׳ הנחה של 15 ₪. באיזו חנות הספר זול יותר, ובכמה?",
+      "options": [
+        "בחנות ב׳, ב־3 ₪",
+        "בחנות א׳, ב־3 ₪",
+        "המחיר בשתי החנויות זהה",
+        "בחנות א׳, ב־10 ₪"
+      ],
+      "correctAnswer": "בחנות א׳, ב־3 ₪",
+      "explanation": "חנות א׳: 25% מ־72 = 18 ₪ הנחה, המחיר 54 ₪. חנות ב׳: 72 − 15 = 57 ₪. הספר זול יותר בחנות א׳, ב־57 − 54 = 3 ₪.",
+      "sourceTag": "curriculum",
+      "target": "mathWordProblems"
+    },
+    {
+      "id": "bx-6-math-0142",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מערכות המספרים",
+      "curriculumTopic": "math-6-number-systems",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה מספר נמצא על ישר המספרים בדיוק באמצע בין −6 ל־2?",
+      "options": [
+        "−3",
+        "4",
+        "−2",
+        "0"
+      ],
+      "correctAnswer": "−2",
+      "explanation": "המרחק מ־(−6) ל־2 הוא 8 יחידות, וחצי ממנו 4. מ־(−6) מתקדמים 4 יחידות ומגיעים ל־(−2); גם מ־2 חוזרים 4 ומגיעים ל־(−2). (4 הוא חצי מהמרחק, לא הנקודה עצמה.)",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0143",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "מערכות המספרים",
+      "curriculumTopic": "math-6-number-systems",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איזה מספר אפשר לכתוב במקום ה־☐ כדי שהטענה תהיה נכונה? 3.75 × ☐ < 3.75",
+      "options": [
+        "1.2",
+        "1",
+        "2⅓",
+        "0.9"
+      ],
+      "correctAnswer": "0.9",
+      "explanation": "כפל במספר חיובי קטן מ־1 מקטין את המספר, כפל ב־1 לא משנה, וכפל במספר גדול מ־1 מגדיל. רק 0.9 קטן מ־1: 3.75 × 0.9 = 3.375 < 3.75.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0144",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "גופים",
+      "curriculumTopic": "math-6-solids",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "כמה מקצועות יש למנסרה משולשת?",
+      "options": [
+        "6",
+        "9",
+        "5",
+        "12"
+      ],
+      "correctAnswer": "9",
+      "explanation": "למנסרה משולשת 2 בסיסים משולשים (3 + 3 = 6 מקצועות) ו־3 מקצועות צדדיים שמחברים ביניהם: 6 + 3 = 9 מקצועות.",
+      "sourceTag": "curriculum",
+      "target": "math.geometryQuiz"
+    },
+    {
+      "id": "bx-6-math-0145",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "גופים",
+      "curriculumTopic": "math-6-solids",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "לפירמידה יש 6 קודקודים. מה צורת הבסיס שלה?",
+      "options": [
+        "משולש",
+        "ריבוע",
+        "מחומש",
+        "משושה"
+      ],
+      "correctAnswer": "מחומש",
+      "explanation": "לפירמידה יש קודקוד ראש אחד ועוד הקודקודים של הבסיס. 6 − 1 = 5 קודקודים בבסיס, ולכן הבסיס מחומש.",
+      "sourceTag": "curriculum",
+      "target": "math.geometryQuiz"
+    },
+    {
+      "id": "bx-6-math-0146",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "גופים",
+      "curriculumTopic": "math-6-solids",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "בפריסה של גוף יש 2 עיגולים שווים ומלבן אחד. איזה גוף זה?",
+      "options": [
+        "פירמידה",
+        "מנסרה",
+        "גליל",
+        "חרוט"
+      ],
+      "correctAnswer": "גליל",
+      "explanation": "לגליל 2 בסיסים עגולים שווים, והמעטפת שלו נפרסת למלבן. לחרוט עיגול אחד בלבד, ולמנסרה ולפירמידה אין בסיסים עגולים.",
+      "sourceTag": "curriculum",
+      "target": "math.geometryQuiz"
+    },
+    {
+      "id": "bx-6-math-0147",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "גופים",
+      "curriculumTopic": "math-6-solids",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "למנסרה יש 18 מקצועות. כמה פאות יש לה?",
+      "options": [
+        "12",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctAnswer": "8",
+      "explanation": "במנסרה שבסיסה מצולע בן n צלעות יש 3n מקצועות: 3n = 18, ולכן n = 6 (מנסרה משושה). פאות: 6 פאות צדדיות + 2 בסיסים = 8. (12 הוא מספר הקודקודים.)",
+      "sourceTag": "curriculum",
+      "target": "math.geometryQuiz"
+    },
+    {
+      "id": "bx-6-math-0148",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חקר נתונים וממוצע",
+      "curriculumTopic": "math-6-data-mean",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "בדיאגרמת עמודות כפולה מוצג מספר הקוראים בספרייה. ביום א׳: 14 בנים ו־18 בנות. ביום ב׳: 20 בנים ו־12 בנות. ביום ג׳: 17 בנים ו־16 בנות. באיזה יום ההפרש בין מספר הבנים למספר הבנות הוא הגדול ביותר?",
+      "options": [
+        "ביום א׳",
+        "ביום ג׳",
+        "בכל הימים ההפרש שווה",
+        "ביום ב׳"
+      ],
+      "correctAnswer": "ביום ב׳",
+      "explanation": "ההפרשים: יום א׳ 18 − 14 = 4, יום ב׳ 20 − 12 = 8, יום ג׳ 17 − 16 = 1. ההפרש הגדול ביותר, 8, הוא ביום ב׳.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    },
+    {
+      "id": "bx-6-math-0149",
+      "grade": 6,
+      "subject": "Math",
+      "topic": "חקר נתונים וממוצע",
+      "curriculumTopic": "math-6-data-mean",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "יואב קיבל בחמישה מבחנים את הציונים 80, 90, 70, 90 וציון נוסף שנמחק. ממוצע חמשת הציונים הוא 84. מה השכיח של חמשת הציונים?",
+      "options": [
+        "80",
+        "70",
+        "90",
+        "84"
+      ],
+      "correctAnswer": "90",
+      "explanation": "סכום חמשת הציונים: 84 × 5 = 420. סכום הארבעה הידועים: 80 + 90 + 70 + 90 = 330, ולכן הציון החסר 420 − 330 = 90. הציונים 80, 90, 70, 90, 90, והשכיח (הציון שמופיע הכי הרבה) הוא 90.",
+      "sourceTag": "curriculum",
+      "target": "math.quiz"
+    }
+  ]
+}

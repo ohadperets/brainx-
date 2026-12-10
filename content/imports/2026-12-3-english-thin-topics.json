@@ -1,0 +1,923 @@
+{
+  "dataset": "Grade 3 English – Thin topics (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/curriculum2020Elementary.pdf",
+    "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/prefoundationcando.pdf",
+    "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/CurriculumFilesAugust21/LexicalBand1.pdf",
+    "references/curriculum/english/grade-3.md: english-3-copy-write-words",
+    "references/curriculum/english/grade-3.md: english-3-sight-words",
+    "references/curriculum/english/grade-3.md: english-3-classroom-instructions",
+    "references/curriculum/english/grade-3.md: english-3-what-is-this",
+    "references/curriculum/english/grade-3.md: english-3-sentence-punctuation",
+    "references/curriculum/english/grade-3.md: english-3-rhyme-phonological-awareness",
+    "references/curriculum/english/grade-3.md: english-3-greetings",
+    "references/curriculum/english/grade-3.md: english-3-about-me",
+    "references/curriculum/english/grade-3.md: english-3-feelings",
+    "references/curriculum/english/grade-3.md: english-3-likes-dislikes"
+  ],
+  "questions": [
+    {
+      "id": "bx-3-english-0110",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Copying and writing",
+      "curriculumTopic": "english-3-copy-write-words",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Copy the word: dog. Which one is exactly the same?",
+      "options": [
+        "dag",
+        "bog",
+        "dog",
+        "god"
+      ],
+      "correctAnswer": "dog",
+      "explanation": "d-o-g: the letters must be in the same order. \"bog\" starts with b, \"god\" has the letters backwards, \"dag\" has a instead of o.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0111",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Copying and writing",
+      "curriculumTopic": "english-3-copy-write-words",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Label the picture 🐱 (חתול). Which word do you write?",
+      "options": [
+        "cat",
+        "cap",
+        "cut",
+        "hat"
+      ],
+      "correctAnswer": "cat",
+      "explanation": "The picture is a cat (חתול): c-a-t. \"cap\" = כובע מצחייה, \"cut\" = לחתוך, \"hat\" = כובע.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0112",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Copying and writing",
+      "curriculumTopic": "english-3-copy-write-words",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Noa writes her name. What must the first letter of a name be?",
+      "options": [
+        "a small letter",
+        "a capital letter",
+        "a number",
+        "a full stop"
+      ],
+      "correctAnswer": "a capital letter",
+      "explanation": "Names always start with a capital (big) letter, so Noa writes N as a capital: Noa.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0113",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Copying and writing",
+      "curriculumTopic": "english-3-copy-write-words",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Copy the word: pencil. Which one is exactly the same?",
+      "options": [
+        "pencel",
+        "pensil",
+        "pencil",
+        "pecnil"
+      ],
+      "correctAnswer": "pencil",
+      "explanation": "p-e-n-c-i-l. \"pencel\" has e instead of i, \"pensil\" has s instead of c, \"pecnil\" swaps n and c.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0114",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Copying and writing",
+      "curriculumTopic": "english-3-copy-write-words",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Label the picture ☀️ (שמש). Which word do you write?",
+      "options": [
+        "san",
+        "sum",
+        "sun",
+        "snu"
+      ],
+      "correctAnswer": "sun",
+      "explanation": "שמש = sun: s-u-n. \"san\" has a instead of u, \"sum\" ends with m, \"snu\" has the letters in the wrong order.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0115",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Copying and writing",
+      "curriculumTopic": "english-3-copy-write-words",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Yoav wrote his first and last name like this: \"yoav levi\". How many letters must he change to capital letters?",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "correctAnswer": "2",
+      "explanation": "The first name and the last name each start with a capital letter: Y in Yoav and L in Levi, so 2 letters: Yoav Levi.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0116",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Copying and writing",
+      "curriculumTopic": "english-3-copy-write-words",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Copy the sentence: \"I have a cat.\" Which copy is correct?",
+      "options": [
+        "I have a cat.",
+        "I hav a cat.",
+        "I have a cap.",
+        "I have cat."
+      ],
+      "correctAnswer": "I have a cat.",
+      "explanation": "Check every word: \"hav\" is missing e, \"cap\" is a different word, and \"I have cat.\" is missing the word \"a\".",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0117",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Copying and writing",
+      "curriculumTopic": "english-3-copy-write-words",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "Itai copies the sentence \"My name is Omer.\" Which copy has NO mistakes?",
+      "options": [
+        "My name is Omar.",
+        "My name Omer.",
+        "My nam is Omer.",
+        "My name is Omer."
+      ],
+      "correctAnswer": "My name is Omer.",
+      "explanation": "Compare word by word: \"nam\" is missing e, \"Omar\" has a instead of e, and \"My name Omer.\" is missing the word \"is\".",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0118",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Sight words",
+      "curriculumTopic": "english-3-sight-words",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Choose the word for \"הוא\".",
+      "options": [
+        "me",
+        "his",
+        "she",
+        "he"
+      ],
+      "correctAnswer": "he",
+      "explanation": "הוא = he. \"me\" = אותי/לי, \"she\" = היא, \"his\" = שלו.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0119",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Sight words",
+      "curriculumTopic": "english-3-sight-words",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Choose the word for \"ו־ / וגם\" (Noa ___ Gil).",
+      "options": [
+        "an",
+        "end",
+        "and",
+        "ant"
+      ],
+      "correctAnswer": "and",
+      "explanation": "\"Noa and Gil\" = נועה וגיל. \"an\" goes before a word like egg, \"end\" = סוף, \"ant\" = נמלה.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0120",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Sight words",
+      "curriculumTopic": "english-3-sight-words",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Read: \"I can swim.\" What does \"can\" mean here?",
+      "options": [
+        "יכול",
+        "רוצה",
+        "הולך",
+        "אוהב"
+      ],
+      "correctAnswer": "יכול",
+      "explanation": "\"I can swim\" = אני יכול לשחות. \"can\" tells us what someone is able to do.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0121",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Sight words",
+      "curriculumTopic": "english-3-sight-words",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which word means \"שלו\" (belongs to a boy)?",
+      "options": [
+        "his",
+        "he",
+        "him",
+        "her"
+      ],
+      "correctAnswer": "his",
+      "explanation": "his = שלו (his bag = התיק שלו). he = הוא, him = אותו, her = שלה.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0122",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Sight words",
+      "curriculumTopic": "english-3-sight-words",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Complete: \"Dan and Gil are my friends. ___ are nice.\"",
+      "options": [
+        "It",
+        "I",
+        "He",
+        "They"
+      ],
+      "correctAnswer": "They",
+      "explanation": "Dan and Gil are two people, so we say They (הם). He is for one boy, It is for a thing, I is me.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0123",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Sight words",
+      "curriculumTopic": "english-3-sight-words",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Complete: \"Let's ___ to the park!\"",
+      "options": [
+        "went",
+        "go",
+        "goes",
+        "going"
+      ],
+      "correctAnswer": "go",
+      "explanation": "The chunk is \"Let's go\" (בואו נלך). After Let's we use the simple word go.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0124",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Sight words",
+      "curriculumTopic": "english-3-sight-words",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "Read: \"This is my mom. Her name is Dana.\" Who is Dana?",
+      "options": [
+        "my friend",
+        "my dad",
+        "my mom",
+        "me"
+      ],
+      "correctAnswer": "my mom",
+      "explanation": "\"Her\" (שלה) points back to my mom, so \"Her name is Dana\" means my mom's name is Dana.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0125",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Classroom instructions",
+      "curriculumTopic": "english-3-classroom-instructions",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "The teacher says: \"Stand up!\" What do you do?",
+      "options": [
+        "יושבים",
+        "קופצים",
+        "קמים",
+        "מוחאים כפיים"
+      ],
+      "correctAnswer": "קמים",
+      "explanation": "\"Stand up\" = לקום / קומו. \"Sit down\" is לשבת, \"clap\" is למחוא כפיים, \"jump\" is לקפוץ.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0126",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Classroom instructions",
+      "curriculumTopic": "english-3-classroom-instructions",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Which word means \"לקפוץ\"?",
+      "options": [
+        "walk",
+        "jump",
+        "clap",
+        "stop"
+      ],
+      "correctAnswer": "jump",
+      "explanation": "jump = לקפוץ. clap = למחוא כפיים, stop = לעצור, walk = ללכת.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0127",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Classroom instructions",
+      "curriculumTopic": "english-3-classroom-instructions",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "The teacher says: \"Open your book.\" What do you do?",
+      "options": [
+        "פותחים את התיק",
+        "פותחים את הספר",
+        "סוגרים את הספר",
+        "קוראים בקול"
+      ],
+      "correctAnswer": "פותחים את הספר",
+      "explanation": "open = לפתוח, book = ספר, so \"Open your book\" means פותחים את הספר.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0128",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Classroom instructions",
+      "curriculumTopic": "english-3-classroom-instructions",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which instruction means \"מחאו כפיים\"?",
+      "options": [
+        "Sit down.",
+        "Clap your hands.",
+        "Stamp your feet.",
+        "Close the door."
+      ],
+      "correctAnswer": "Clap your hands.",
+      "explanation": "clap = למחוא, hands = ידיים. \"Stamp your feet\" = רקעו ברגליים, \"Close the door\" = סגרו את הדלת, \"Sit down\" = שבו.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0129",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Classroom instructions",
+      "curriculumTopic": "english-3-classroom-instructions",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "The teacher says: \"Close the door, please.\" What do you do?",
+      "options": [
+        "פותחים את הדלת",
+        "יוצאים מהדלת",
+        "סוגרים את הדלת",
+        "סוגרים את הספר"
+      ],
+      "correctAnswer": "סוגרים את הדלת",
+      "explanation": "close = לסגור, door = דלת, so we close the door.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0130",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Classroom instructions",
+      "curriculumTopic": "english-3-classroom-instructions",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "The children are running in the classroom. Which word tells them to stop?",
+      "options": [
+        "Jump!",
+        "Stop!",
+        "Go!",
+        "Run!"
+      ],
+      "correctAnswer": "Stop!",
+      "explanation": "\"Stop!\" = עצרו! \"Go\", \"Run\" and \"Jump\" all tell them to move.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0131",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Classroom instructions",
+      "curriculumTopic": "english-3-classroom-instructions",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "Read: \"Stand up. Clap two times. Sit down.\" What do you do LAST?",
+      "options": [
+        "מוחאים כפיים",
+        "יושבים",
+        "קופצים",
+        "קמים"
+      ],
+      "correctAnswer": "יושבים",
+      "explanation": "The order is: stand up (קמים), clap two times (מוחאים כפיים פעמיים), sit down (יושבים). The last one is sit down.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0132",
+      "grade": 3,
+      "subject": "English",
+      "topic": "What is this?",
+      "curriculumTopic": "english-3-what-is-this",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "\"What is this?\" 🐶 Choose the answer.",
+      "options": [
+        "It is a cat.",
+        "It is a bag.",
+        "It is a dog.",
+        "It is a sun."
+      ],
+      "correctAnswer": "It is a dog.",
+      "explanation": "The picture is a dog (כלב), so we answer \"It is a dog.\"",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0133",
+      "grade": 3,
+      "subject": "English",
+      "topic": "What is this?",
+      "curriculumTopic": "english-3-what-is-this",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which question matches the answer \"It is a bag.\"?",
+      "options": [
+        "What is this?",
+        "How are you?",
+        "How old are you?",
+        "What is your name?"
+      ],
+      "correctAnswer": "What is this?",
+      "explanation": "\"It is a …\" names a thing, so the question is \"What is this?\" (מה זה?).",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0134",
+      "grade": 3,
+      "subject": "English",
+      "topic": "What is this?",
+      "curriculumTopic": "english-3-what-is-this",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "\"What's this?\" (ביצה) Choose the answer.",
+      "options": [
+        "It is a egg.",
+        "It are an egg.",
+        "It is an egg.",
+        "It is egg."
+      ],
+      "correctAnswer": "It is an egg.",
+      "explanation": "Egg starts with a vowel sound, so we say \"an egg\", and with \"it\" we say \"is\": It is an egg.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0135",
+      "grade": 3,
+      "subject": "English",
+      "topic": "What is this?",
+      "curriculumTopic": "english-3-what-is-this",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Complete the question: \"What ___ this?\"",
+      "options": [
+        "is",
+        "am",
+        "do",
+        "are"
+      ],
+      "correctAnswer": "is",
+      "explanation": "The chunk is \"What is this?\" (מה זה?). \"this\" is one thing, so we use is.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0136",
+      "grade": 3,
+      "subject": "English",
+      "topic": "What is this?",
+      "curriculumTopic": "english-3-what-is-this",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Noa asks: \"Is it a box?\" The thing is a gift (מתנה). Choose the answer.",
+      "options": [
+        "No, it is a box.",
+        "Yes, it is a gift.",
+        "Yes, it is.",
+        "No, it is a gift."
+      ],
+      "correctAnswer": "No, it is a gift.",
+      "explanation": "It is not a box, so the answer starts with No, and then we say what it is: \"No, it is a gift.\"",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0137",
+      "grade": 3,
+      "subject": "English",
+      "topic": "What is this?",
+      "curriculumTopic": "english-3-what-is-this",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "\"Who is this?\" (אבא) Choose the answer.",
+      "options": [
+        "I am a dad.",
+        "This is my bag.",
+        "He is a desk.",
+        "This is my dad."
+      ],
+      "correctAnswer": "This is my dad.",
+      "explanation": "\"Who\" asks about a person. The picture is אבא = dad: \"This is my dad.\" A bag and a desk are things.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0138",
+      "grade": 3,
+      "subject": "English",
+      "topic": "What is this?",
+      "curriculumTopic": "english-3-what-is-this",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "Read: Noa: \"What is it?\" Yoav: \"It is a hat. It is red.\" What is red?",
+      "options": [
+        "Yoav",
+        "the hat",
+        "Noa",
+        "the bag"
+      ],
+      "correctAnswer": "the hat",
+      "explanation": "Yoav says \"It is a hat. It is red.\" The second \"It\" is the same hat, so the hat is red.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0139",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Punctuation",
+      "curriculumTopic": "english-3-sentence-punctuation",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Which mark do we put at the end of a question?",
+      "options": [
+        ". (full stop)",
+        "- (dash)",
+        "? (question mark)",
+        ", (comma)"
+      ],
+      "correctAnswer": "? (question mark)",
+      "explanation": "A question ends with a question mark: ?",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0140",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Punctuation",
+      "curriculumTopic": "english-3-sentence-punctuation",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "What goes at the end of this sentence? \"I have a dog_\"",
+      "options": [
+        ", (comma)",
+        "? (question mark)",
+        ". (full stop)",
+        "- (dash)"
+      ],
+      "correctAnswer": ". (full stop)",
+      "explanation": "\"I have a dog\" tells us something; it is not a question, so it ends with a full stop (.).",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0141",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Punctuation",
+      "curriculumTopic": "english-3-sentence-punctuation",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Look at this sentence: \"my cat is big.\" What is wrong?",
+      "options": [
+        "Nothing is wrong.",
+        "It needs a question mark.",
+        "It needs a capital C.",
+        "It needs a capital M."
+      ],
+      "correctAnswer": "It needs a capital M.",
+      "explanation": "A sentence starts with a capital letter, so \"my\" must be \"My\". It is not a question, and \"cat\" is not a name, so it stays small.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0142",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Punctuation",
+      "curriculumTopic": "english-3-sentence-punctuation",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which word in this sentence needs a capital letter? \"My friend dana is happy.\"",
+      "options": [
+        "is",
+        "happy",
+        "dana",
+        "friend"
+      ],
+      "correctAnswer": "dana",
+      "explanation": "Dana is a name. Names always start with a capital letter: Dana.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0143",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Punctuation",
+      "curriculumTopic": "english-3-sentence-punctuation",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which sentence should end with a question mark (?)?",
+      "options": [
+        "This is a pen",
+        "My name is Dan",
+        "How old are you",
+        "I am eight"
+      ],
+      "correctAnswer": "How old are you",
+      "explanation": "\"How old are you\" asks something, so it ends with ?. The other three tell us something and end with a full stop.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0144",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Punctuation",
+      "curriculumTopic": "english-3-sentence-punctuation",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Look at: \"gil lives in haifa.\" Which words need a capital letter?",
+      "options": [
+        "only gil",
+        "gil and haifa",
+        "lives and in",
+        "only haifa"
+      ],
+      "correctAnswer": "gil and haifa",
+      "explanation": "Gil is a name and the first word, and Haifa is the name of a city, so both need capitals: Gil lives in Haifa.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0145",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Punctuation",
+      "curriculumTopic": "english-3-sentence-punctuation",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "How many capital letters should this sentence have? \"my friends are noa and gil.\"",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "correctAnswer": "3",
+      "explanation": "My (the first word), Noa (a name) and Gil (a name): 3 capital letters.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0146",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Rhymes",
+      "curriculumTopic": "english-3-rhyme-phonological-awareness",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which word rhymes with \"sun\"?",
+      "options": [
+        "run",
+        "sad",
+        "sock",
+        "sit"
+      ],
+      "correctAnswer": "run",
+      "explanation": "sun and run end with the same sound, \"-un\". sit, sad and sock only start with the same s sound.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0147",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Rhymes",
+      "curriculumTopic": "english-3-rhyme-phonological-awareness",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Which word does NOT rhyme with the others?",
+      "options": [
+        "hat",
+        "hot",
+        "pot",
+        "dot"
+      ],
+      "correctAnswer": "hat",
+      "explanation": "hot, pot and dot all end with \"-ot\". hat ends with \"-at\", so it does not rhyme with them.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0148",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Greetings",
+      "curriculumTopic": "english-3-greetings",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "You go home from school. What do you say to your friend?",
+      "options": [
+        "Thank you!",
+        "Good morning!",
+        "Goodbye!",
+        "Hello!"
+      ],
+      "correctAnswer": "Goodbye!",
+      "explanation": "When we leave we say \"Goodbye!\" (להתראות). \"Hello\" and \"Good morning\" are for meeting someone.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0149",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Greetings",
+      "curriculumTopic": "english-3-greetings",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "You bump into Maya by mistake. What do you say?",
+      "options": [
+        "I'm sorry!",
+        "Good luck!",
+        "Happy birthday!",
+        "Thank you!"
+      ],
+      "correctAnswer": "I'm sorry!",
+      "explanation": "When we do something by mistake we say \"I'm sorry!\" (סליחה / אני מצטער).",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0150",
+      "grade": 3,
+      "subject": "English",
+      "topic": "About me",
+      "curriculumTopic": "english-3-about-me",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "\"Where do you live?\" Choose the answer.",
+      "options": [
+        "I live in Haifa.",
+        "I am nine.",
+        "My name is Noa.",
+        "I am fine."
+      ],
+      "correctAnswer": "I live in Haifa.",
+      "explanation": "\"Where\" (איפה) asks about a place, so we answer \"I live in …\" with a place: I live in Haifa.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0151",
+      "grade": 3,
+      "subject": "English",
+      "topic": "About me",
+      "curriculumTopic": "english-3-about-me",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Complete: \"My ___ is Itai.\"",
+      "options": [
+        "name",
+        "live",
+        "am",
+        "old"
+      ],
+      "correctAnswer": "name",
+      "explanation": "The chunk is \"My name is …\" (קוראים לי…). \"My name is Itai.\"",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0152",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Feelings",
+      "curriculumTopic": "english-3-feelings",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Yoav wants to drink water. He is ___.",
+      "options": [
+        "sad",
+        "thirsty",
+        "hungry",
+        "tired"
+      ],
+      "correctAnswer": "thirsty",
+      "explanation": "thirsty = צמא, so he wants to drink. hungry = רעב (wants food), tired = עייף (wants to sleep).",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0153",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Feelings",
+      "curriculumTopic": "english-3-feelings",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Gil is sad. Which face shows how Gil feels?",
+      "options": [
+        "😢 (crying face)",
+        "😀 (smiling face)",
+        "😋 (yummy face)",
+        "😴 (sleeping face)"
+      ],
+      "correctAnswer": "😢 (crying face)",
+      "explanation": "sad = עצוב, a crying face 😢. 😀 is happy, 😴 is tired, 😋 is hungry/yummy.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-3-english-0154",
+      "grade": 3,
+      "subject": "English",
+      "topic": "Likes and dislikes",
+      "curriculumTopic": "english-3-likes-dislikes",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Maya does not like milk. What does she say?",
+      "options": [
+        "I like milk.",
+        "I have milk.",
+        "I am milk.",
+        "I don't like milk."
+      ],
+      "correctAnswer": "I don't like milk.",
+      "explanation": "\"I don't like …\" = אני לא אוהבת … . \"I like milk\" is the opposite.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    }
+  ]
+}

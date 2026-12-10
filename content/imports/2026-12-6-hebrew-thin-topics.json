@@ -1,0 +1,919 @@
+{
+  "dataset": "Grade 6 Hebrew – Thin topics (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/Curriculum/hebrew-1-6.pdf",
+    "https://meyda.education.gov.il/files/Rama/meitzav20/Heb_LangH_5_2020_Mifrat.pdf",
+    "references/curriculum/hebrew/grade-6.md: hebrew-6-fact-opinion",
+    "references/curriculum/hebrew/grade-6.md: hebrew-6-prepositions",
+    "references/curriculum/hebrew/grade-6.md: hebrew-6-poetry-figurative",
+    "references/curriculum/hebrew/grade-6.md: hebrew-6-information-texts",
+    "references/curriculum/hebrew/grade-6.md: hebrew-6-reading-evaluation",
+    "references/curriculum/hebrew/grade-6.md: hebrew-6-literature-narrative",
+    "references/curriculum/hebrew/grade-6.md: hebrew-6-reading-explicit"
+  ],
+  "questions": [
+    {
+      "id": "bx-6-hebrew-0075",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "עובדה ודעה",
+      "curriculumTopic": "hebrew-6-fact-opinion",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איזה משפט הוא עובדה?",
+      "options": [
+        "בגובה פני הים, מים רותחים בטמפרטורה של 100 מעלות צלזיוס.",
+        "הקיץ היא העונה הכי כיפית בשנה.",
+        "כדאי לכל ילד ללמוד לנגן על כלי.",
+        "סרטים מצוירים משעממים."
+      ],
+      "correctAnswer": "בגובה פני הים, מים רותחים בטמפרטורה של 100 מעלות צלזיוס.",
+      "explanation": "עובדה היא מידע שאפשר לבדוק ולאמת. נקודת הרתיחה של מים בגובה פני הים (100 מעלות) נמדדת ונבדקת. ״הכי כיפית״, ״כדאי״ ו״משעממים״ הן הערכות אישיות – דעות.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0076",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "עובדה ודעה",
+      "curriculumTopic": "hebrew-6-fact-opinion",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "״הסרט החדש הוא הסרט הטוב ביותר שנעשה אי פעם.״ האם המשפט מבטא עובדה או דעה?",
+      "options": [
+        "עובדה, כי הסרט באמת חדש",
+        "עובדה, כי כתוב בו ״ביותר״",
+        "דעה, כי המשפט ארוך",
+        "דעה, כי זו הערכה אישית שאי אפשר לבדוק"
+      ],
+      "correctAnswer": "דעה, כי זו הערכה אישית שאי אפשר לבדוק",
+      "explanation": "״הטוב ביותר״ הוא שיפוט אישי: אדם אחר יכול לחשוב אחרת, ואין דרך למדוד זאת. לכן זו דעה. המילה ״ביותר״ לא הופכת משפט לעובדה, ואורך המשפט לא קובע דבר.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0077",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "עובדה ודעה",
+      "curriculumTopic": "hebrew-6-fact-opinion",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "באיזה משפט יש גם עובדה וגם דעה?",
+      "options": [
+        "לדעתי הספרייה צריכה להיות גדולה יותר.",
+        "הספרייה נמצאת ליד בית הספר.",
+        "הספרייה נפתחת בשמונה בבוקר, וזו שעה מוקדמת מדי.",
+        "הספרייה נפתחת בשמונה בבוקר."
+      ],
+      "correctAnswer": "הספרייה נפתחת בשמונה בבוקר, וזו שעה מוקדמת מדי.",
+      "explanation": "״נפתחת בשמונה בבוקר״ היא עובדה שאפשר לבדוק בשלט; ״שעה מוקדמת מדי״ היא דעה. בשאר המשפטים יש רק עובדה (שעת הפתיחה, המיקום) או רק דעה (״לדעתי…״).",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0078",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "עובדה ודעה",
+      "curriculumTopic": "hebrew-6-fact-opinion",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מהי הדרך הטובה ביותר לבדוק אם משפט מבטא עובדה?",
+      "options": [
+        "לבדוק אם הכותב נשמע בטוח בעצמו",
+        "לבדוק אם אפשר לאמת אותו במקור מידע אמין",
+        "לבדוק אם רוב החברים מסכימים איתו",
+        "לבדוק אם הוא כתוב בלשון גבוהה"
+      ],
+      "correctAnswer": "לבדוק אם אפשר לאמת אותו במקור מידע אמין",
+      "explanation": "עובדה נבדקת מול מקור אמין (מדידה, ספר מידע, נתונים רשמיים). גם דעה יכולה להיות מקובלת על רבים, כתובה בלשון גבוהה או נאמרת בביטחון – ועדיין להישאר דעה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0079",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "עובדה ודעה",
+      "curriculumTopic": "hebrew-6-fact-opinion",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איזה ביטוי מופיע בדרך כלל במשפט שמבטא דעה?",
+      "options": [
+        "״לדעתי״",
+        "״בשנת 1948״",
+        "״לפי המדידה״",
+        "״בגובה 300 מטר״"
+      ],
+      "correctAnswer": "״לדעתי״",
+      "explanation": "״לדעתי״ מציין במפורש שהכותב מביע את עמדתו האישית. תאריך, מדידה וגובה הם פרטים שאפשר לבדוק – הם מאפיינים עובדות.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0080",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "עובדה ודעה",
+      "curriculumTopic": "hebrew-6-fact-opinion",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "בכתבה נכתב: ״במחקר נמצא שילדים שקוראים לפני השינה נרדמים מהר יותר. לכן, כל הורה חייב להקריא לילדיו בכל ערב.״ מה המשפט השני?",
+      "options": [
+        "עובדה נוספת שנמצאה במחקר",
+        "הגדרה של מושג מדעי",
+        "תיאור של שלבי המחקר",
+        "דעה של הכותב שמבוססת על העובדה שבמשפט הראשון"
+      ],
+      "correctAnswer": "דעה של הכותב שמבוססת על העובדה שבמשפט הראשון",
+      "explanation": "המשפט הראשון מוסר ממצא של מחקר (עובדה). המשפט השני, שמתחיל ב״לכן״, הוא מסקנה של הכותב: ״כל הורה חייב״ – זו דעה שהוא מבסס על העובדה, ולא ממצא של המחקר.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0081",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "עובדה ודעה",
+      "curriculumTopic": "hebrew-6-fact-opinion",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "איזה משפט נשמע כמו עובדה, אבל הוא בעצם דעה?",
+      "options": [
+        "לפי השלט, הטיול יוצא בשעה שמונה.",
+        "לדעתי כדאי לצאת לטיול בחורף.",
+        "כולם יודעים שהחורף הוא העונה הטובה ביותר לטיולים.",
+        "בחורף יורד בישראל רוב הגשם של השנה."
+      ],
+      "correctAnswer": "כולם יודעים שהחורף הוא העונה הטובה ביותר לטיולים.",
+      "explanation": "״כולם יודעים ש…״ מציג את המשפט כאילו הוא ידוע ובדוק, אבל ״העונה הטובה ביותר״ היא הערכה אישית – דעה. ״לדעתי…״ היא דעה גלויה, לא כזו שנשמעת כמו עובדה; שני המשפטים האחרים הם עובדות.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0082",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מילות יחס ונטייתן",
+      "curriculumTopic": "hebrew-6-prepositions",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "מהי הנטייה הנכונה של מילת היחס ״על״ בגוף ראשון יחיד?",
+      "options": [
+        "עליו",
+        "עליי",
+        "עלייך",
+        "עלינו"
+      ],
+      "correctAnswer": "עליי",
+      "explanation": "על + אני = עליי (גוף ראשון יחיד). עלייך = על + את, עלינו = על + אנחנו, עליו = על + הוא.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0083",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מילות יחס ונטייתן",
+      "curriculumTopic": "hebrew-6-prepositions",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "״אותנו״ היא נטייה של מילת היחס ״את״ באיזה גוף?",
+      "options": [
+        "גוף ראשון רבים",
+        "גוף ראשון יחיד",
+        "גוף שני רבים",
+        "גוף שלישי רבים"
+      ],
+      "correctAnswer": "גוף ראשון רבים",
+      "explanation": "אותנו = את + אנחנו, כלומר גוף ראשון רבים. אותי = גוף ראשון יחיד, אתכם = גוף שני רבים, אותם = גוף שלישי רבים.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0084",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מילות יחס ונטייתן",
+      "curriculumTopic": "hebrew-6-prepositions",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "באיזה משפט מילת היחס נטויה וכתובה נכון?",
+      "options": [
+        "סבתא שלחה אל אנחנו מכתב.",
+        "סבתא שלחה אלנו מכתב.",
+        "סבתא שלחה לאנחנו מכתב.",
+        "סבתא שלחה אלינו מכתב."
+      ],
+      "correctAnswer": "סבתא שלחה אלינו מכתב.",
+      "explanation": "אל + אנחנו = אלינו, ונכתב עם י׳. אין מצמידים מילת יחס לכינוי גוף נפרד (״אל אנחנו״, ״לאנחנו״) – משתמשים בצורה הנטויה. ״אלנו״ חסרה את הי׳.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0085",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מילות יחס ונטייתן",
+      "curriculumTopic": "hebrew-6-prepositions",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "השלימו: ״מאיה ועומר, המורה מחפשת ___.״",
+      "options": [
+        "אתכן",
+        "אותך",
+        "אתכם",
+        "אותכם"
+      ],
+      "correctAnswer": "אתכם",
+      "explanation": "פונים לשניים (מאיה ועומר) – גוף שני רבים, ובקבוצה מעורבת משתמשים בלשון זכר: אתכם. הצורה התקנית היא אתכם ולא ״אותכם״. ״אתכן״ מתאימה לבנות בלבד, ו״אותך״ – לאדם אחד.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0086",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מילות יחס ונטייתן",
+      "curriculumTopic": "hebrew-6-prepositions",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "השלימו: ״שירה חולה, ולכן הבאנו ___ את שיעורי הבית.״",
+      "options": [
+        "בה",
+        "לה",
+        "לו",
+        "אותה"
+      ],
+      "correctAnswer": "לה",
+      "explanation": "מביאים משהו ל־מישהו: ל + היא = לה (שירה – נקבה, יחידה). ״לו״ מתאים לזכר, ״אותה״ אינו מתאים כי שיעורי הבית הם מה שהבאנו, ו״בה״ אינו מתאים לפועל ״הביא״.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0087",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מילות יחס ונטייתן",
+      "curriculumTopic": "hebrew-6-prepositions",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "״דיברתי בטלפון עם איתי, ושמחתי לשמוע ממנו שהוא החלים.״ מה פירוש המילה ״ממנו״ במשפט?",
+      "options": [
+        "מאיתי",
+        "מאיתנו",
+        "ממני",
+        "מהטלפון"
+      ],
+      "correctAnswer": "מאיתי",
+      "explanation": "״ממנו״ יכולה להיות נטייה של ״מן״ בגוף שלישי יחיד (מאיתו) או בגוף ראשון רבים (מאיתנו). כאן ההקשר קובע: שמעתי מאיתי שהוא החלים – כלומר ממנו = מאיתי.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0088",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מילות יחס ונטייתן",
+      "curriculumTopic": "hebrew-6-prepositions",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "באיזה משפט יש שגיאה בשימוש במילת היחס?",
+      "options": [
+        "חיכינו לכם בכניסה לאולם.",
+        "המורה פנתה אליהן בשאלה.",
+        "סיפרתי לו על הטיול.",
+        "ביקשתי מהם שיעזרו לי, והם עזרו אותי."
+      ],
+      "correctAnswer": "ביקשתי מהם שיעזרו לי, והם עזרו אותי.",
+      "explanation": "הפועל ״עזר״ מתחבר למילת היחס ל־: ״עזרו לי״, ולא ״עזרו אותי״. בשאר המשפטים מילות היחס נכונות: חיכה ל־ (לכם), פנה אל (אליהן), סיפר ל־ (לו).",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0089",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "שירה ולשון ציורית",
+      "curriculumTopic": "hebrew-6-poetry-figurative",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "״השמש חייכה אל הילדים.״ באיזה אמצעי ספרותי משתמשים במשפט?",
+      "options": [
+        "חרוז",
+        "חזרה",
+        "האנשה",
+        "דימוי"
+      ],
+      "correctAnswer": "האנשה",
+      "explanation": "האנשה היא ייחוס תכונה או פעולה של אדם למשהו שאינו אדם. השמש אינה יכולה לחייך – הכותב מתאר אותה כמו אדם. אין כאן ״כמו״ (דימוי), חרוז או מילה שחוזרת.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0090",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "שירה ולשון ציורית",
+      "curriculumTopic": "hebrew-6-poetry-figurative",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איזה צמד מילים מתחרז?",
+      "options": [
+        "שמש – אור",
+        "פרח – ירח",
+        "פרח – עץ",
+        "ירח – כוכב"
+      ],
+      "correctAnswer": "פרח – ירח",
+      "explanation": "מילים מתחרזות כשסופן נשמע אותו דבר: פֶּרַח – יָרֵחַ מסתיימות שתיהן בצליל ״־ַח״. בשאר הצמדים המילים קשורות בתוכן, אבל סופן אינו נשמע דומה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0091",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "שירה ולשון ציורית",
+      "curriculumTopic": "hebrew-6-poetry-figurative",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "באיזה משפט יש דימוי?",
+      "options": [
+        "הילד רץ מהר כמו הרוח.",
+        "הרוח שרה בין העצים.",
+        "הרוח נשבה חזק כל הלילה.",
+        "הרוח, הרוח, הרוח בחוץ."
+      ],
+      "correctAnswer": "הילד רץ מהר כמו הרוח.",
+      "explanation": "דימוי משווה בין שני דברים בעזרת מילת השוואה כמו ״כמו״ או ״כ־״: מהירות הילד מושווית לרוח. ״הרוח שרה״ היא האנשה, ״נשבה חזק״ הוא תיאור רגיל, ובמשפט האחרון יש חזרה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0092",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "שירה ולשון ציורית",
+      "curriculumTopic": "hebrew-6-poetry-figurative",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בשיר כתוב: ״העץ הזקן פורש ידיים / ומחבק את הציפורים.״ מה מבטאת ההאנשה בשורות האלה?",
+      "options": [
+        "שהעץ עומד ליפול",
+        "שהציפורים מפחדות מהעץ",
+        "שהעץ גבוה מאוד",
+        "שהעץ מגן על הציפורים כמו אדם אוהב"
+      ],
+      "correctAnswer": "שהעץ מגן על הציפורים כמו אדם אוהב",
+      "explanation": "העץ מתואר כאדם שפורש ידיים ומחבק – פעולות של אהבה ושמירה. כך השיר מראה שהענפים מגינים על הציפורים כמו אדם על יקיריו. אין בשורות רמז לנפילה, לפחד או לגובה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0093",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "שירה ולשון ציורית",
+      "curriculumTopic": "hebrew-6-poetry-figurative",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "בשיר חוזרת בסוף כל בית השורה ״ועוד יום עובר״. מה התפקיד הסביר ביותר של החזרה?",
+      "options": [
+        "ליצור ניגוד בין שתי דמויות",
+        "להחליף את הכותרת של השיר",
+        "להדגיש את תחושת הזמן שחולף",
+        "להוסיף מידע חדש בכל בית"
+      ],
+      "correctAnswer": "להדגיש את תחושת הזמן שחולף",
+      "explanation": "חזרה על שורה בשיר מדגישה רעיון ומעניקה לו משקל. החזרה על ״ועוד יום עובר״ שוב ושוב יוצרת תחושה של זמן שחולף ללא הפסקה. שורה חוזרת אינה מוסיפה מידע חדש ואינה יוצרת ניגוד בין דמויות.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0094",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "שירה ולשון ציורית",
+      "curriculumTopic": "hebrew-6-poetry-figurative",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מהו ״פזמון״ בשיר?",
+      "options": [
+        "שם המשורר שכתב את השיר",
+        "שורות שחוזרות כמה פעמים בשיר, לרוב אחרי כל בית",
+        "השורה הראשונה בשיר",
+        "מילה שמתחרזת עם המילה שלפניה"
+      ],
+      "correctAnswer": "שורות שחוזרות כמה פעמים בשיר, לרוב אחרי כל בית",
+      "explanation": "פזמון הוא קבוצת שורות שחוזרת בשיר, לרוב בין הבתים (כמו ב״זמר״). השורה הראשונה, החרוז ושם המשורר אינם פזמון.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0095",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "שירה ולשון ציורית",
+      "curriculumTopic": "hebrew-6-poetry-figurative",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "מה ההבדל בין ״הדרך הייתה נחש ארוך שהתפתל בין ההרים״ לבין ״הדרך התפתלה כמו נחש בין ההרים״?",
+      "options": [
+        "במשפט הראשון אין מילת השוואה, ולכן הדרך מתוארת כאילו היא עצמה נחש",
+        "במשפט הראשון יש חרוז ובמשפט השני יש האנשה",
+        "אין הבדל בין המשפטים בדרך שבה הם משווים",
+        "במשפט השני הדרך מתוארת כאילו היא נחש אמיתי"
+      ],
+      "correctAnswer": "במשפט הראשון אין מילת השוואה, ולכן הדרך מתוארת כאילו היא עצמה נחש",
+      "explanation": "במשפט השני יש דימוי גלוי עם ״כמו״: הדרך דומה לנחש. במשפט הראשון אין ״כמו״ – הדרך ״הייתה נחש״, וההשוואה חזקה יותר, כאילו הדרך עצמה הפכה לנחש. אין חרוז באף אחד מהמשפטים.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0096",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "טקסט מידעי",
+      "curriculumTopic": "hebrew-6-information-texts",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "בספר מידע על בעלי חיים רוצה יואב למצוא במהירות את העמודים שבהם מוזכרים ״צבים״. היכן כדאי לו לחפש?",
+      "options": [
+        "בהקדשה בתחילת הספר",
+        "ברשימת התודות",
+        "בתמונה שעל הכריכה",
+        "במפתח בסוף הספר"
+      ],
+      "correctAnswer": "במפתח בסוף הספר",
+      "explanation": "המפתח הוא רשימה אלפביתית של נושאים ומושגים בסוף הספר, ולצד כל אחד מספרי העמודים שבהם הוא מופיע. ההקדשה, התודות והכריכה אינן מפנות לעמודים.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0097",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "טקסט מידעי",
+      "curriculumTopic": "hebrew-6-information-texts",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה התפקיד של הערת שוליים בטקסט מידעי?",
+      "options": [
+        "להציג את שם הכותב",
+        "לחלק את הטקסט לפרקים",
+        "להוסיף הסבר או מקור למילה או לפרט שבטקסט",
+        "לסכם את כל הטקסט"
+      ],
+      "correctAnswer": "להוסיף הסבר או מקור למילה או לפרט שבטקסט",
+      "explanation": "הערת שוליים מסומנת במספר או בכוכבית ליד מילה, ובתחתית העמוד מופיע הסבר נוסף או המקור של המידע. היא אינה מסכמת, אינה מציגה את הכותב ואינה מחלקת לפרקים.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0098",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "טקסט מידעי",
+      "curriculumTopic": "hebrew-6-information-texts",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "דנה כותבת עבודה על נדידת ציפורים. איזה מקור מידע הוא האמין ביותר?",
+      "options": [
+        "סיפור דמיוני על ציפור נודדת",
+        "אתר של מכון מחקר לטבע, שעודכן השנה",
+        "הודעה שהועברה בקבוצת צ׳אט בלי שם כותב",
+        "תגובה של גולש מתחת לכתבה באתר חדשות"
+      ],
+      "correctAnswer": "אתר של מכון מחקר לטבע, שעודכן השנה",
+      "explanation": "מקור אמין נכתב בידי מומחים מזוהים, ועדיף שיהיה עדכני. אתר של מכון מחקר שעודכן השנה עומד בכך. בהודעה ובתגובה אין כותב מומחה ידוע, וסיפור דמיוני אינו מקור למידע מדעי.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0099",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "טקסט מידעי",
+      "curriculumTopic": "hebrew-6-information-texts",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בטקסט מידעי כתוב: ״כל החורף כמעט לא ירד גשם. כתוצאה מכך, מפלס האגם ירד מאוד.״ איזה קשר מארגן את המשפטים?",
+      "options": [
+        "סיבה ותוצאה",
+        "בעיה ופתרון",
+        "השוואה",
+        "הגדרה ודוגמה"
+      ],
+      "correctAnswer": "סיבה ותוצאה",
+      "explanation": "״כתוצאה מכך״ מראה שהמשפט השני נובע מהראשון: מחסור בגשם (סיבה) גרם לירידת מפלס האגם (תוצאה). אין בטקסט פתרון, השוואה בין שני דברים או הגדרה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0100",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "טקסט מידעי",
+      "curriculumTopic": "hebrew-6-information-texts",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "קטע בטקסט מידעי נפתח במשפט: ״לדבורים ולצרעות יש כמה הבדלים חשובים.״ מה כנראה יהיה מבנה הקטע?",
+      "options": [
+        "הוראות הפעלה",
+        "סיפור בגוף ראשון",
+        "בעיה ופתרון",
+        "השוואה"
+      ],
+      "correctAnswer": "השוואה",
+      "explanation": "משפט הפתיחה מציג שני דברים ו״הבדלים״ ביניהם – זה סימן למבנה של השוואה, שבו יתוארו הדברים המשותפים והשונים בין דבורים לצרעות.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0101",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "טקסט מידעי",
+      "curriculumTopic": "hebrew-6-information-texts",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "בטקסט מידעי על הים התיכון כתוב: ״(1) הים התיכון מלוח פחות מים המלח. (2) עם זאת, מימיו מלוחים מדי לשתייה. (3) סבתא של הכותבת אהבה לשחות בו בצעירותה.״ איזה משפט הוא פרט לא חשוב בטקסט מידעי?",
+      "options": [
+        "משפט 2",
+        "משפטים 1 ו־2",
+        "משפט 3",
+        "משפט 1"
+      ],
+      "correctAnswer": "משפט 3",
+      "explanation": "טקסט מידעי מוסר מידע כללי על הנושא. משפטים 1 ו־2 מלמדים על מליחות הים התיכון. משפט 3 הוא זיכרון משפחתי אישי שאינו מוסיף מידע על הים – פרט לא חשוב.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0102",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "טקסט מידעי",
+      "curriculumTopic": "hebrew-6-information-texts",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "עומר מחפש מידע עדכני על מספר התושבים בעיר שלו היום. איזה מקור מתאים ביותר?",
+      "options": [
+        "שיחה עם שכן שגר בעיר שנים רבות",
+        "נתונים של הלשכה המרכזית לסטטיסטיקה שפורסמו השנה",
+        "אנציקלופדיה מודפסת משנת 1995",
+        "ספר היסטוריה על הקמת העיר"
+      ],
+      "correctAnswer": "נתונים של הלשכה המרכזית לסטטיסטיקה שפורסמו השנה",
+      "explanation": "צריך מקור שהוא גם אמין וגם עדכני. נתונים רשמיים שפורסמו השנה עונים על שני התנאים. האנציקלופדיה ישנה, ספר ההיסטוריה עוסק בעבר, והשכן אינו מקור מדויק למספרים.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0103",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מטרת הטקסט ועמדת הכותב",
+      "curriculumTopic": "hebrew-6-reading-evaluation",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "מה המטרה העיקרית של טקסט שכותרתו ״חמישה שלבים להכנת עפיפון״?",
+      "options": [
+        "להדריך איך לעשות משהו",
+        "לשכנע לקנות עפיפון",
+        "לספר סיפור על ילד ועפיפון",
+        "להביע דעה על עפיפונים"
+      ],
+      "correctAnswer": "להדריך איך לעשות משהו",
+      "explanation": "״שלבים להכנת…״ מעידים על טקסט הוראות (הפעלה): מטרתו להדריך את הקורא צעד אחר צעד. אין בכותרת סימן לשכנוע, לסיפור או להבעת דעה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0104",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מטרת הטקסט ועמדת הכותב",
+      "curriculumTopic": "hebrew-6-reading-evaluation",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״הטלפונים מפריעים לנו לשחק ולדבר זה עם זה! הגיע הזמן לאסור שימוש בטלפונים בהפסקות.״ מהי עמדת הכותב?",
+      "options": [
+        "הוא תומך בשימוש בטלפונים בהפסקות",
+        "אין לו עמדה בנושא",
+        "הוא רוצה לבטל את ההפסקות",
+        "הוא תומך באיסור טלפונים בהפסקות"
+      ],
+      "correctAnswer": "הוא תומך באיסור טלפונים בהפסקות",
+      "explanation": "הכותב טוען שהטלפונים מפריעים וקורא במפורש ״הגיע הזמן לאסור״ – כלומר הוא תומך באיסור. הוא אינו רוצה לבטל את ההפסקות אלא לשנות את מה שעושים בהן.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0105",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מטרת הטקסט ועמדת הכותב",
+      "curriculumTopic": "hebrew-6-reading-evaluation",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״כל בוקר אני מתלבט: לקום עכשיו או לישון עוד חמש דקות? בסוף אני תמיד בוחר בחמש הדקות – ותמיד מצטער.״ מה כנראה מטרת הכותב?",
+      "options": [
+        "להתלונן על בית הספר",
+        "למסור מידע מדעי על שינה",
+        "לשעשע את הקוראים בתיאור מצב מוכר",
+        "ללמד את הקוראים איך מכוונים שעון מעורר"
+      ],
+      "correctAnswer": "לשעשע את הקוראים בתיאור מצב מוכר",
+      "explanation": "הכותב מתאר בהומור מצב יומיומי שרבים מכירים (״תמיד בוחר… ותמיד מצטער״). אין בקטע הוראות, תלונה על בית הספר או מידע מדעי – המטרה היא לשעשע.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0106",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מטרת הטקסט ועמדת הכותב",
+      "curriculumTopic": "hebrew-6-reading-evaluation",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "בכתבה על מיחזור מופיעה תמונה של ערימת בקבוקי פלסטיק על חוף ים. מה התפקיד הסביר של התמונה?",
+      "options": [
+        "לקשט את הכתבה בלי קשר לתוכן",
+        "להמחיש את בעיית הפסולת שהכתבה עוסקת בה",
+        "לפרסם חוף רחצה",
+        "להראות איך מייצרים בקבוק"
+      ],
+      "correctAnswer": "להמחיש את בעיית הפסולת שהכתבה עוסקת בה",
+      "explanation": "טקסט נלווה (כמו תמונה) בכתבה מחזק את התוכן. ערימת בקבוקים על החוף מראה לעין את בעיית הפסולת, וכך מחזקת את המסר בעד מיחזור.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0107",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מטרת הטקסט ועמדת הכותב",
+      "curriculumTopic": "hebrew-6-reading-evaluation",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "בטקסט כתוב: ״יש הטוענים שכדאי להתחיל את יום הלימודים מאוחר יותר. אולם מחקרים מראים שהרגלי שינה טובים חשובים יותר משעת ההתחלה.״ מה אפשר לומר על עמדת הכותב?",
+      "options": [
+        "הוא מסתייג מהרעיון להתחיל מאוחר יותר",
+        "הוא תומך בהתחלה מאוחרת יותר",
+        "הוא חושב שהשינה אינה חשובה",
+        "הוא אינו מביע שום עמדה"
+      ],
+      "correctAnswer": "הוא מסתייג מהרעיון להתחיל מאוחר יותר",
+      "explanation": "הכותב מציג את דעתם של ״יש הטוענים״ ומיד מסתייג ממנה במילת הניגוד ״אולם״ ובטענה שהרגלי השינה חשובים יותר. מכאן שהוא אינו תומך בשינוי השעה, ושהשינה חשובה בעיניו.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0108",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מטרת הטקסט ועמדת הכותב",
+      "curriculumTopic": "hebrew-6-reading-evaluation",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "איזו מילה בכותרת ״המסע המופלא של צבי הים״ מלמדת שהכותב מביע יחס והתפעלות?",
+      "options": [
+        "המסע",
+        "צבי",
+        "הים",
+        "המופלא"
+      ],
+      "correctAnswer": "המופלא",
+      "explanation": "״מופלא״ היא מילה של הערכה והתפעלות – היא חושפת את יחסו של הכותב לנושא. ״מסע״, ״צבי״ ו״ים״ רק מציינים את הנושא בלי להביע יחס.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0109",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "מטרת הטקסט ועמדת הכותב",
+      "curriculumTopic": "hebrew-6-reading-evaluation",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "מודעה של המועצה המקומית: ״תושבים יקרים, ביום שלישי תיסגר הספרייה לשיפוצים לשבועיים. נשמח לראותכם בספרייה המחודשת!״ מה מטרות המודעה?",
+      "options": [
+        "לספר על ההיסטוריה של הספרייה",
+        "להתלונן על מצב הספרייה הישן",
+        "למסור מידע על הסגירה ולעודד לבוא לספרייה אחרי השיפוץ",
+        "לשכנע את התושבים לתרום כסף לשיפוץ"
+      ],
+      "correctAnswer": "למסור מידע על הסגירה ולעודד לבוא לספרייה אחרי השיפוץ",
+      "explanation": "למודעה שתי מטרות: החלק הראשון מוסר מידע (מתי הספרייה נסגרת ולמה), והמשפט ״נשמח לראותכם…״ מעודד לבוא בעתיד. אין בה בקשה לתרומה, היסטוריה או תלונה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0110",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "ספרות – דמות, עלילה ומספר",
+      "curriculumTopic": "hebrew-6-literature-narrative",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "״יום אחד גיליתי בחצר גור חתולים קטן ורועד.״ מי המספר בקטע?",
+      "options": [
+        "אין מספר בקטע",
+        "מספר בגוף ראשון, שהוא גם דמות בסיפור",
+        "מספר כל־יודע שאינו דמות בסיפור",
+        "גור החתולים"
+      ],
+      "correctAnswer": "מספר בגוף ראשון, שהוא גם דמות בסיפור",
+      "explanation": "המילה ״גיליתי״ כתובה בגוף ראשון (אני): המספר משתתף בעלילה ומספר מה קרה לו. מספר כל־יודע מספר בגוף שלישי (״הוא גילה״). הגור הוא מה שהתגלה, לא המספר.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0111",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "ספרות – דמות, עלילה ומספר",
+      "curriculumTopic": "hebrew-6-literature-narrative",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״נועה מעולם לא הסכימה לוותר. גם כשכולם עזבו את המגרש, היא נשארה להתאמן עד החושך.״ איזו תכונה של נועה עולה מהקטע?",
+      "options": [
+        "התמדה",
+        "עצלות",
+        "פחדנות",
+        "קנאה"
+      ],
+      "correctAnswer": "התמדה",
+      "explanation": "נועה ״לא הסכימה לוותר״ והמשיכה להתאמן לבד עד החושך – אלה מעשים של התמדה. אין בקטע סימן לעצלות, לפחד או לקנאה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0112",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "ספרות – דמות, עלילה ומספר",
+      "curriculumTopic": "hebrew-6-literature-narrative",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מהי ״נקודת מפנה״ בעלילה של סיפור?",
+      "options": [
+        "התיאור של מקום ההתרחשות",
+        "שם הסיפור",
+        "רשימת הדמויות בסיפור",
+        "רגע שבו המצב בסיפור משתנה באופן משמעותי"
+      ],
+      "correctAnswer": "רגע שבו המצב בסיפור משתנה באופן משמעותי",
+      "explanation": "נקודת מפנה היא אירוע שמשנה את כיוון העלילה – לאחריו מצב הדמויות כבר אינו כפי שהיה. תיאור המקום, השם והדמויות אינם שינוי בעלילה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0113",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "ספרות – דמות, עלילה ומספר",
+      "curriculumTopic": "hebrew-6-literature-narrative",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "בסיפור, איתי מתבייש לדבר מול הכיתה. יום אחד הוא מציל את חברו שנפל לבריכה, ומאז הוא מדבר בביטחון מול כולם. מהי נקודת המפנה בסיפור?",
+      "options": [
+        "הדיבור בביטחון בסוף הסיפור",
+        "הימים שבהם איתי שתק בכיתה",
+        "הצלת החבר שנפל לבריכה",
+        "הבושה של איתי בתחילת הסיפור"
+      ],
+      "correctAnswer": "הצלת החבר שנפל לבריכה",
+      "explanation": "נקודת המפנה היא האירוע שגורם לשינוי: לפני ההצלה איתי מתבייש, ואחריה הוא בטוח בעצמו. הבושה והשתיקה הן המצב שלפני השינוי, והביטחון בסוף הוא התוצאה שלו.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0114",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "ספרות – דמות, עלילה ומספר",
+      "curriculumTopic": "hebrew-6-literature-narrative",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "״המורה ראתה את הציור של מיכל והחמיאה לה. מיכל חייכה, אבל בלבה חשבה שהציור של אחיה יפה יותר.״ איך יודע המספר מה מיכל חושבת?",
+      "options": [
+        "הוא מספר בגוף ראשון",
+        "הוא מספר כל־יודע, שמכיר גם את מחשבות הדמויות",
+        "מיכל אמרה זאת בקול לכולם",
+        "המורה סיפרה לו על כך"
+      ],
+      "correctAnswer": "הוא מספר כל־יודע, שמכיר גם את מחשבות הדמויות",
+      "explanation": "הקטע כתוב בגוף שלישי (״מיכל חייכה… חשבה״), והמספר חושף מחשבה שמיכל לא אמרה בקול. מספר שמכיר את מחשבותיהן הסמויות של הדמויות הוא מספר כל־יודע.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0115",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "ספרות – דמות, עלילה ומספר",
+      "curriculumTopic": "hebrew-6-literature-narrative",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "איזה משפט מאפיין דמות באופן עקיף – דרך מעשיה – ולא באופן ישיר?",
+      "options": [
+        "דני חילק את הכריך שלו עם ילד שלא הביא אוכל.",
+        "דני היה ילד נדיב.",
+        "דני היה תמיד שמח ועליז.",
+        "דני היה טוב לב ואהב לעזור."
+      ],
+      "correctAnswer": "דני חילק את הכריך שלו עם ילד שלא הביא אוכל.",
+      "explanation": "באפיון ישיר המספר אומר מה התכונה (״נדיב״, ״שמח״, ״טוב לב״). באפיון עקיף הקורא מסיק את התכונה מהמעשה: מכך שדני חילק את הכריך אנחנו מבינים שהוא נדיב.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0116",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "הבנת הנקרא – המשמעות הגלויה",
+      "curriculumTopic": "hebrew-6-reading-explicit",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "קראו: ״הספרייה העירונית פתוחה בימים א׳–ה׳ בין 9:00 ל־18:00, וביום ו׳ בין 9:00 ל־12:00.״ לפי הקטע, עד איזו שעה אפשר להגיע לספרייה ביום שישי?",
+      "options": [
+        "עד 18:00",
+        "הספרייה סגורה ביום שישי",
+        "עד 9:00",
+        "עד 12:00"
+      ],
+      "correctAnswer": "עד 12:00",
+      "explanation": "הקטע אומר במפורש שביום ו׳ הספרייה פתוחה בין 9:00 ל־12:00. 18:00 היא שעת הסגירה בימים א׳–ה׳, ו־9:00 היא שעת הפתיחה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0117",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "הבנת הנקרא – המשמעות הגלויה",
+      "curriculumTopic": "hebrew-6-reading-explicit",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "קראו: ״הדבורים אוספות צוף מהפרחים. בכוורת הן הופכות אותו לדבש ושומרות את הדבש לחורף.״ לפי הקטע, מה עושות הדבורים עם הצוף בכוורת?",
+      "options": [
+        "מחזירות אותו לפרחים",
+        "שומרות אותו לחורף בלי לשנות אותו",
+        "הופכות אותו לדבש",
+        "אוכלות אותו מיד"
+      ],
+      "correctAnswer": "הופכות אותו לדבש",
+      "explanation": "הקטע אומר: ״בכוורת הן הופכות אותו לדבש״. מה שנשמר לחורף הוא הדבש, לא הצוף כפי שהוא, ואין בקטע מידע על אכילה מיידית או החזרה לפרחים.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0118",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "הבנת הנקרא – המשמעות הגלויה",
+      "curriculumTopic": "hebrew-6-reading-explicit",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "קראו: ״הכלב של דנה ברח מהבית. אחרי שעה מצאה אותו שכנה בגינה הציבורית.״ לפי הקטע, את מי מצאה השכנה?",
+      "options": [
+        "את השכנה",
+        "את הכלב של דנה",
+        "את דנה",
+        "את הגינה הציבורית"
+      ],
+      "correctAnswer": "את הכלב של דנה",
+      "explanation": "״אותו״ היא מילה בלשון זכר יחיד, והיא מפנה לכלב שברח – הוא זה שאבד ונמצא. דנה, הגינה והשכנה הן בלשון נקבה, ולכן היו מתאימות למילה ״אותה״.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-6-hebrew-0119",
+      "grade": 6,
+      "subject": "Hebrew",
+      "topic": "הבנת הנקרא – המשמעות הגלויה",
+      "curriculumTopic": "hebrew-6-reading-explicit",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "קראו: ״לפני שיצאנו לטיול בדקנו את תחזית מזג האוויר. אחר כך ארזנו בקבוקי מים, ורק בסוף הכנו כריכים.״ לפי הקטע, מה עשו מיד אחרי שבדקו את התחזית?",
+      "options": [
+        "ארזו בקבוקי מים",
+        "הכינו כריכים",
+        "יצאו לטיול",
+        "בדקו את המפה"
+      ],
+      "correctAnswer": "ארזו בקבוקי מים",
+      "explanation": "סדר הפעולות בקטע: בדקו תחזית ← ״אחר כך״ ארזו מים ← ״רק בסוף״ הכינו כריכים ← יצאו. מילות הזמן ״אחר כך״ ו״בסוף״ מלמדות שאריזת המים באה מיד אחרי בדיקת התחזית. המפה לא מוזכרת.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    }
+  ]
+}

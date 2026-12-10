@@ -1,0 +1,929 @@
+{
+  "dataset": "Grade 3 Hebrew – Thin topics (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/Curriculum/hebrew-1-6.pdf",
+    "https://meyda.education.gov.il/files/Pop/0files/ivrit_hinuch_leshoni/Yesodi/evaluation-tools.pdf",
+    "https://meyda.education.gov.il/files/Rama/Mifrat_heb_4_2027.pdf",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-reading-explicit",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-text-purpose-topic",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-word-in-context",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-information-texts",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-nikud-reading",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-literature-story",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-folk-genres",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-reading-inference",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-fact-opinion",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-spelling",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-pronouns",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-numbers-gender",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-connectives",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-prepositions",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-idioms",
+    "references/curriculum/hebrew/grade-3.md: hebrew-3-poetry"
+  ],
+  "questions": [
+    {
+      "id": "bx-3-hebrew-0100",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "הבנת הנקרא",
+      "curriculumTopic": "hebrew-3-reading-explicit",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״בבוקר יואב השקה את העציצים, אחר כך האכיל את הכלב, ובסוף יצא לבית הספר.״ מה עשה יואב מיד אחרי שהשקה את העציצים?",
+      "options": [
+        "יצא לבית הספר",
+        "אכל ארוחת בוקר",
+        "השקה את העציצים",
+        "האכיל את הכלב"
+      ],
+      "correctAnswer": "האכיל את הכלב",
+      "explanation": "בקטע כתוב: ״השקה את העציצים, אחר כך האכיל את הכלב״. המילים ״אחר כך״ מראות שהאכלת הכלב באה מיד אחרי ההשקיה; היציאה לבית הספר הייתה ״בסוף״.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0101",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "הבנת הנקרא",
+      "curriculumTopic": "hebrew-3-reading-explicit",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "״לדנה יש שני אחים: איתי בן שמונה ועומר בן חמש. עומר אוהב לצייר, ואיתי אוהב לשחק כדורגל.״ מה עומר אוהב לעשות?",
+      "options": [
+        "לשחק כדורגל",
+        "לקרוא ספרים",
+        "לצייר",
+        "לשחות בבריכה"
+      ],
+      "correctAnswer": "לצייר",
+      "explanation": "המידע כתוב במפורש: ״עומר אוהב לצייר״. כדורגל הוא התחביב של איתי, ועל קריאה ושחייה לא כתוב בקטע.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0102",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "הבנת הנקרא",
+      "curriculumTopic": "hebrew-3-reading-explicit",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "״הספרייה פתוחה בימים א׳–ה׳ מ־8:00 עד 14:00, וביום ו׳ רק עד 12:00. בשבת הספרייה סגורה.״ נועה רוצה להגיע לספרייה ביום ו׳ בשעה 13:00. מה יקרה?",
+      "options": [
+        "הספרייה תהיה פתוחה",
+        "הספרייה תהיה סגורה",
+        "הספרייה תיסגר רק בשעה 14:00",
+        "הספרייה תיפתח בשעה 13:00"
+      ],
+      "correctAnswer": "הספרייה תהיה סגורה",
+      "explanation": "ביום ו׳ הספרייה פתוחה ״רק עד 12:00״. בשעה 13:00 היא כבר סגורה. השעה 14:00 נכונה רק לימים א׳–ה׳.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0103",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "נושא הטקסט ומטרתו",
+      "curriculumTopic": "hebrew-3-text-purpose-topic",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "מה המטרה העיקרית של הזמנה למסיבת יום הולדת?",
+      "options": [
+        "להזמין למסיבה ולמסור מתי ואיפה היא תהיה",
+        "ללמד איך מכינים עוגת יום הולדת",
+        "לספר סיפור דמיוני על מסיבה",
+        "להסביר למה חשוב לחגוג ימי הולדת"
+      ],
+      "correctAnswer": "להזמין למסיבה ולמסור מתי ואיפה היא תהיה",
+      "explanation": "הזמנה היא טקסט שמטרתו להזמין אנשים לאירוע ולתת להם את הפרטים החשובים: תאריך, שעה ומקום. היא לא מלמדת, לא מספרת סיפור ולא מסבירה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0104",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "נושא הטקסט ומטרתו",
+      "curriculumTopic": "hebrew-3-text-purpose-topic",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״הדבורה עפה מפרח לפרח ואוספת צוף. היא מביאה את הצוף לכוורת, ושם הדבורים הופכות אותו לדבש.״ איזו כותרת מתאימה ביותר לקטע?",
+      "options": [
+        "הפרחים בגינה",
+        "הדבורה שאבדה בדרך",
+        "למה דבורים עוקצות",
+        "איך נוצר הדבש"
+      ],
+      "correctAnswer": "איך נוצר הדבש",
+      "explanation": "כל המשפטים בקטע מתארים את הדרך מהצוף בפרח אל הדבש בכוורת, ולכן ״איך נוצר הדבש״ מתאימה. הפרחים הם רק חלק מהקטע, ועל דבורה שאבדה או על עקיצות לא כתוב בו.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0105",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "נושא הטקסט ומטרתו",
+      "curriculumTopic": "hebrew-3-text-purpose-topic",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "״כדאי לכולם לבוא ברגל לבית הספר: ההליכה שומרת על הבריאות, חוסכת דלק ומשאירה את האוויר נקי יותר.״ מה מטרת הכותב?",
+      "options": [
+        "להסביר איך בונים בית ספר",
+        "לספר על טיול שהוא עשה",
+        "לשכנע את הקוראים ללכת ברגל לבית הספר",
+        "לתאר את הדרך לבית הספר"
+      ],
+      "correctAnswer": "לשכנע את הקוראים ללכת ברגל לבית הספר",
+      "explanation": "המילה ״כדאי״ והנימוקים (בריאות, חיסכון בדלק, אוויר נקי) מראים שזה טקסט שכנוע: הכותב רוצה שהקוראים יעשו משהו.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0106",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "משמעות מילה בהקשר",
+      "curriculumTopic": "hebrew-3-word-in-context",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״אחרי הריצה הארוכה יואב היה מותש, ונשכב על הספה.״ מה פירוש המילה ״מותש״?",
+      "options": [
+        "שמח מאוד",
+        "עייף מאוד",
+        "רעב מאוד",
+        "כועס מאוד"
+      ],
+      "correctAnswer": "עייף מאוד",
+      "explanation": "ההקשר עוזר: אחרי ריצה ארוכה יואב נשכב לנוח. ״מותש״ פירושו עייף מאוד, בלי כוח.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0107",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "משמעות מילה בהקשר",
+      "curriculumTopic": "hebrew-3-word-in-context",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״הכלב נבח בקול רם, והחתול ברח מבוהל אל מתחת לשולחן.״ מה פירוש המילה ״מבוהל״?",
+      "options": [
+        "מפוחד",
+        "רגוע",
+        "שמח",
+        "רעב"
+      ],
+      "correctAnswer": "מפוחד",
+      "explanation": "החתול ברח והתחבא מתחת לשולחן אחרי נביחה חזקה, כלומר נבהל. ״מבוהל״ פירושו מפוחד.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0108",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "משמעות מילה בהקשר",
+      "curriculumTopic": "hebrew-3-word-in-context",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "״העץ בחצר נתן השנה הרבה פירות.״ מה פירוש המילה ״נתן״ במשפט הזה?",
+      "options": [
+        "מסר ביד לאדם אחר",
+        "הרשה",
+        "שילם",
+        "הצמיח"
+      ],
+      "correctAnswer": "הצמיח",
+      "explanation": "למילה ״נתן״ יש כמה משמעויות. עץ לא מוסר דברים ביד ולא משלם; כשאומרים שעץ ״נתן פירות״ הכוונה שהוא הצמיח פירות.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0109",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "משמעות מילה בהקשר",
+      "curriculumTopic": "hebrew-3-word-in-context",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "במילון, באיזו צורה נחפש את המילה ״הכלבים״?",
+      "options": [
+        "כלבים",
+        "הכלבים",
+        "כלב",
+        "כלבה"
+      ],
+      "correctAnswer": "כלב",
+      "explanation": "במילון מופיעים שמות עצם בצורת היחיד, בלי ה״א הידיעה. לכן מורידים את ה־ה׳ ואת סיומת הרבים ־ים ומחפשים ״כלב״.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0110",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "טקסט מידעי והוראות",
+      "curriculumTopic": "hebrew-3-information-texts",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״קחו כוס, מלאו אותה במים עד חציה, הניחו בתוכה גבעול סלרי וחכו יום אחד.״ לאיזה סוג טקסט שייך הקטע?",
+      "options": [
+        "סיפור על ילד",
+        "הוראות לביצוע ניסוי",
+        "שיר על צמחים",
+        "מכתב לחבר"
+      ],
+      "correctAnswer": "הוראות לביצוע ניסוי",
+      "explanation": "הקטע בנוי מפעלים שאומרים לקורא מה לעשות, שלב אחרי שלב (קחו, מלאו, הניחו, חכו). כך נראה טקסט הוראות.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0111",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "טקסט מידעי והוראות",
+      "curriculumTopic": "hebrew-3-information-texts",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "בספר על בעלי חיים יש ארבעה פרקים: יונקים, עופות, דגים, זוחלים. באיזה פרק נחפש מידע על הנשר?",
+      "options": [
+        "עופות",
+        "יונקים",
+        "דגים",
+        "זוחלים"
+      ],
+      "correctAnswer": "עופות",
+      "explanation": "הנשר הוא ציפור – יש לו כנפיים ונוצות, והוא מטיל ביצים. ציפורים נקראות ״עופות״, ולכן נחפש בפרק הזה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0112",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "טקסט מידעי והוראות",
+      "curriculumTopic": "hebrew-3-information-texts",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "הוראות להכנת כריך: א. מורחים גבינה על הפרוסה. ב. מוציאים פרוסת לחם. ג. מניחים עגבנייה על הגבינה. מה הסדר הנכון של השלבים?",
+      "options": [
+        "א, ב, ג",
+        "ב, ג, א",
+        "ג, א, ב",
+        "ב, א, ג"
+      ],
+      "correctAnswer": "ב, א, ג",
+      "explanation": "קודם צריך פרוסת לחם (ב), אחר כך מורחים עליה גבינה (א), ורק אז מניחים עגבנייה ״על הגבינה״ (ג).",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0113",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "ניקוד",
+      "curriculumTopic": "hebrew-3-nikud-reading",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "איך קוראים את המילה ״בקר״ במשפט ״כל בקר אני מצחצח שיניים.״, ומה פירושה?",
+      "options": [
+        "בָּקָר – פרות ושוורים",
+        "בִּקֵּר – בא לבקר מישהו",
+        "בֹּקֶר – חלק היום שאחרי הלילה",
+        "בַּקָּר – מי שבודק"
+      ],
+      "correctAnswer": "בֹּקֶר – חלק היום שאחרי הלילה",
+      "explanation": "בלי ניקוד כל המילים נכתבות ״בקר״. במשפט צריך זמן ביום – ״כל בֹּקֶר״. בָּקָר הוא פרות ושוורים, בִּקֵּר הוא פועל (בא לבקר), ובַּקָּר הוא מי שבודק.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0114",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "ניקוד",
+      "curriculumTopic": "hebrew-3-nikud-reading",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "מה פירוש המילה ״דוד״ במשפט: ״הדוד במקלחת התקלקל, ואין לנו מים חמים.״?",
+      "options": [
+        "אח של אבא או של אמא",
+        "מכל שמחמם מים",
+        "שם של ילד",
+        "שכן שגר בבניין"
+      ],
+      "correctAnswer": "מכל שמחמם מים",
+      "explanation": "בלי ניקוד ״דוד״ יכול להיות דּוֹד (אח של ההורה) או דּוּד (מכל לחימום מים). ההקשר – מקלחת ומים חמים – מראה שמדובר בדּוּד.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0115",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "ניקוד",
+      "curriculumTopic": "hebrew-3-nikud-reading",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "באיזו מילה יש חיריק מתחת לאות הראשונה?",
+      "options": [
+        "שִׁיר",
+        "שָׁר",
+        "שׁוּר",
+        "שֵׁם"
+      ],
+      "correctAnswer": "שִׁיר",
+      "explanation": "חיריק הוא נקודה אחת מתחת לאות (תנועת i). בשִׁיר יש חיריק מתחת ל־ש׳; בשָׁר יש קמץ, בשׁוּר יש שורוק ובשֵׁם יש צירה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0116",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "ניקוד",
+      "curriculumTopic": "hebrew-3-nikud-reading",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "איך קוראים את המילה ״ספרה״ במשפט ״נועה ספרה את הכוכבים בשמיים.״, ומה פירושה?",
+      "options": [
+        "סִפְּרָה – סיפרה סיפור",
+        "סִפְרָה – סימן של מספר",
+        "סִפְרָהּ – הספר שלה",
+        "סָפְרָה – מנתה כמה יש"
+      ],
+      "correctAnswer": "סָפְרָה – מנתה כמה יש",
+      "explanation": "נועה מנתה את הכוכבים (1, 2, 3...), ולכן קוראים סָפְרָה. סִפְּרָה פירושו סיפרה סיפור, סִפְרָה היא סימן במספר (כמו 7), וסִפְרָהּ פירושו ״הספר שלה״ – ואף אחת מהן לא מתאימה למשפט.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0117",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "ספרות",
+      "curriculumTopic": "hebrew-3-literature-story",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "״איתי פחד מכלבים. יום אחד ראה כלב קטן רועד מקור ליד השער. איתי הביא לו שמיכה ונשאר לידו עד שבעליו הגיעו.״ מה אפשר ללמוד על איתי מהסיפור?",
+      "options": [
+        "הוא התחיל לפחד מכלבים יותר מבעבר",
+        "הוא כעס על בעלי הכלב",
+        "הוא התגבר על הפחד שלו כדי לעזור לכלב",
+        "הוא לא שם לב לכלב"
+      ],
+      "correctAnswer": "הוא התגבר על הפחד שלו כדי לעזור לכלב",
+      "explanation": "בתחילת הסיפור כתוב שאיתי פחד מכלבים, אבל הוא הביא לכלב שמיכה ונשאר לידו. מכאן שהרצון לעזור היה חזק יותר מהפחד – הדמות השתנתה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0118",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "ספרות",
+      "curriculumTopic": "hebrew-3-literature-story",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״הילדים שכחו לסגור את דלת הלול, ובבוקר התרנגולות טיילו בכל החצר.״ מדוע התרנגולות טיילו בחצר?",
+      "options": [
+        "כי הילדים הוציאו אותן",
+        "כי דלת הלול נשארה פתוחה",
+        "כי הן היו רעבות",
+        "כי היה בוקר יפה"
+      ],
+      "correctAnswer": "כי דלת הלול נשארה פתוחה",
+      "explanation": "בסיפור יש קשר של סיבה ותוצאה: הסיבה – הילדים שכחו לסגור את הדלת; התוצאה – התרנגולות יצאו לחצר.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0119",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "ספרות",
+      "curriculumTopic": "hebrew-3-literature-story",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "מהי ״עלילה״ בסיפור?",
+      "options": [
+        "רצף האירועים שקורים בסיפור",
+        "שם הסופר שכתב את הסיפור",
+        "המקום שבו הסיפור קורה",
+        "הציור שעל כריכת הספר"
+      ],
+      "correctAnswer": "רצף האירועים שקורים בסיפור",
+      "explanation": "העלילה היא מה שקורה בסיפור, אירוע אחרי אירוע, מההתחלה ועד הסוף. המקום שבו הסיפור קורה הוא חלק מהרקע, והסופר אינו חלק מהעלילה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0120",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "משלים, אגדות והומור",
+      "curriculumTopic": "hebrew-3-folk-genres",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "״השועל קפץ וקפץ, אבל לא הצליח להגיע לענבים הגבוהים. לבסוף אמר: ׳הם בטח חמוצים בכלל.׳״ מהו מוסר ההשכל של המשל?",
+      "options": [
+        "ענבים חמוצים אינם בריאים",
+        "שועלים אינם אוהבים ענבים",
+        "כדאי לאכול רק פירות מתוקים",
+        "יש מי שמזלזל בדבר שלא הצליח להשיג"
+      ],
+      "correctAnswer": "יש מי שמזלזל בדבר שלא הצליח להשיג",
+      "explanation": "השועל רצה את הענבים, וכשלא הצליח להשיג אותם אמר שהם חמוצים כדי להרגיש טוב יותר. המשל מלמד על בני אדם (הנמשל), לא על שועלים או על ענבים.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0121",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "משלים, אגדות והומור",
+      "curriculumTopic": "hebrew-3-folk-genres",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "במשל ״הצב והארנבת״ הצב האיטי ניצח במרוץ את הארנבת המהירה, שנרדמה בדרך. מה הלקח?",
+      "options": [
+        "הארנבת היא החיה המהירה ביותר",
+        "אסור להשתתף במרוצים",
+        "מי שמתמיד ולא מוותר יכול להצליח",
+        "צבים רצים מהר מאוד"
+      ],
+      "correctAnswer": "מי שמתמיד ולא מוותר יכול להצליח",
+      "explanation": "הצב המשיך ללכת בלי לעצור, והארנבת סמכה על המהירות שלה ונרדמה. הלקח הוא שהתמדה חשובה יותר מכישרון בלבד.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0122",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "משלים, אגדות והומור",
+      "curriculumTopic": "hebrew-3-folk-genres",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "המורה שאלה את יואב: ״למה איחרת?״ ויואב ענה: ״כי בדרך היה שלט: ׳זהירות, בית ספר – האטו!׳״ מה מצחיק בתשובה של יואב?",
+      "options": [
+        "הוא שכח את התיק בבית",
+        "הוא הבין את השלט כאילו הוא עצמו צריך ללכת לאט",
+        "הוא הגיע לבית הספר מוקדם",
+        "השלט היה כתוב עם שגיאת כתיב"
+      ],
+      "correctAnswer": "הוא הבין את השלט כאילו הוא עצמו צריך ללכת לאט",
+      "explanation": "השלט נועד לנהגים – שיאטו ליד בית הספר. ההומור נוצר כי יואב ״הבין״ אותו כאילו הוא מכוון אליו, וכך הצדיק את האיחור.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0123",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "הבנת הנקרא – הסקת מסקנות",
+      "curriculumTopic": "hebrew-3-reading-inference",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "״כשדני ראה שקיבל 100 במבחן, הוא קפץ במקום וחיבק את אחותו.״ מה הרגיש דני?",
+      "options": [
+        "שמחה",
+        "עצב",
+        "פחד",
+        "שעמום"
+      ],
+      "correctAnswer": "שמחה",
+      "explanation": "בקטע לא כתוב ״שמח״, אבל אפשר להסיק זאת: הוא קיבל ציון מלא, קפץ וחיבק – אלה סימנים של שמחה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0124",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "הבנת הנקרא – הסקת מסקנות",
+      "curriculumTopic": "hebrew-3-reading-inference",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "״כשסבא נכנס הביתה, האורות כבו והילדים צעקו: ׳הפתעה!׳ על השולחן חיכתה עוגה עם נרות.״ מה אפשר להסיק?",
+      "options": [
+        "הייתה הפסקת חשמל בבית",
+        "הילדים פחדו מסבא",
+        "סבא הכין עוגה לילדים",
+        "הילדים הכינו לסבא מסיבת הפתעה ליום ההולדת"
+      ],
+      "correctAnswer": "הילדים הכינו לסבא מסיבת הפתעה ליום ההולדת",
+      "explanation": "הצעקה ״הפתעה!״ והעוגה עם הנרות שחיכתה לסבא מראות שהילדים תכננו לו חגיגה. האורות כבו כחלק מההפתעה, לא בגלל תקלה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0125",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "עובדה ודעה",
+      "curriculumTopic": "hebrew-3-fact-opinion",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "איזה משפט כולל גם עובדה וגם דעה?",
+      "options": [
+        "ים המלח הוא המקום הנמוך ביותר ביבשה.",
+        "הטיול לים המלח היה הכי משעמם.",
+        "ים המלח הוא המקום הנמוך ביותר ביבשה, וזה המקום הכי מעניין לטייל בו.",
+        "כולם חייבים לבקר בים המלח."
+      ],
+      "correctAnswer": "ים המלח הוא המקום הנמוך ביותר ביבשה, וזה המקום הכי מעניין לטייל בו.",
+      "explanation": "החלק הראשון (המקום הנמוך ביותר ביבשה) אפשר לבדוק ולהוכיח – עובדה. ״הכי מעניין״ הוא טעם אישי – דעה. במשפט השני יש רק עובדה, ובשניים האחרונים רק דעה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0126",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "עובדה ודעה",
+      "curriculumTopic": "hebrew-3-fact-opinion",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״לדעתי, חתולים הם חיות המחמד הטובות ביותר.״ איזו מילה במשפט מראה שזו דעה?",
+      "options": [
+        "חתולים",
+        "לדעתי",
+        "חיות המחמד",
+        "הם"
+      ],
+      "correctAnswer": "לדעתי",
+      "explanation": "המילה ״לדעתי״ אומרת לקורא שהכותב מביע את מה שהוא חושב, ולא עובדה שאפשר להוכיח.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0127",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "כתיב",
+      "curriculumTopic": "hebrew-3-spelling",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "איזו מילה כתובה נכון?",
+      "options": [
+        "תפוח",
+        "טפוח",
+        "תפוך",
+        "טפוך"
+      ],
+      "correctAnswer": "תפוח",
+      "explanation": "״תפוח״ נכתב ב־ת׳ בהתחלה וב־ח׳ בסוף. ט׳ ו־ת׳ נשמעות אותו דבר, וגם כ׳ ו־ח׳, ולכן צריך לזכור את הכתיב.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0128",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "כתיב",
+      "curriculumTopic": "hebrew-3-spelling",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "באיזה משפט כל המילים כתובות נכון?",
+      "options": [
+        "הילדימ שיחקו בגנ.",
+        "הילדים שיכקו בגן.",
+        "הילדים שיחקו בגנ.",
+        "הילדים שיחקו בגן."
+      ],
+      "correctAnswer": "הילדים שיחקו בגן.",
+      "explanation": "בסוף מילה כותבים אותיות סופיות: ם (ולא מ) ב״הילדים״, ן (ולא נ) ב״בגן״. ״שיחקו״ נכתב ב־ח׳, מהשורש שח״ק.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0129",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "כתיב",
+      "curriculumTopic": "hebrew-3-spelling",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "באיזו מילה יש טעות כתיב?",
+      "options": [
+        "כיתה",
+        "חתול",
+        "שולכן",
+        "תמונה"
+      ],
+      "correctAnswer": "שולכן",
+      "explanation": "הכתיב הנכון הוא ״שולחן״ – עם ח׳. כ׳ ו־ח׳ נשמעות דומה, ולכן קל להתבלבל. שאר המילים כתובות נכון.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0130",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "כינויי גוף",
+      "curriculumTopic": "hebrew-3-pronouns",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "״___ הולכים לבריכה,״ אמרו יואב ואני. איזה כינוי גוף מתאים?",
+      "options": [
+        "הם",
+        "אנחנו",
+        "אתם",
+        "הן"
+      ],
+      "correctAnswer": "אנחנו",
+      "explanation": "כשהדובר מדבר על עצמו ועל עוד מישהו (יואב ואני), משתמשים בכינוי הגוף ״אנחנו״ – גוף ראשון רבים.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0131",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "כינויי גוף",
+      "curriculumTopic": "hebrew-3-pronouns",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״נועה, האם ___ באה איתנו לים?״ איזה כינוי גוף מתאים?",
+      "options": [
+        "את",
+        "אתה",
+        "אתן",
+        "אתם"
+      ],
+      "correctAnswer": "את",
+      "explanation": "מדברים אל נועה – בת אחת. לכן צריך גוף שני, יחידה, נקבה: ״את״. הפועל ״באה״ מתאים רק ל״את״; עם ״אתן״ היה צריך ״באות״.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0132",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "כינויי גוף",
+      "curriculumTopic": "hebrew-3-pronouns",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "איזה כינוי גוף הוא ״גוף שני, רבים, זכר״?",
+      "options": [
+        "אתן",
+        "הם",
+        "אנחנו",
+        "אתם"
+      ],
+      "correctAnswer": "אתם",
+      "explanation": "גוף שני הוא מי שמדברים אליו. ברבים: ״אתם״ לזכר ו״אתן״ לנקבה. ״הם״ הוא גוף שלישי, ו״אנחנו״ הוא גוף ראשון.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0133",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "שמות המספר",
+      "curriculumTopic": "hebrew-3-numbers-gender",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "השלימו: ״בכיתה שלנו יש ___ בנות.״ (4)",
+      "options": [
+        "ארבעה",
+        "ארבעת",
+        "ארבע",
+        "רביעית"
+      ],
+      "correctAnswer": "ארבע",
+      "explanation": "״בנות״ היא מילה בלשון נקבה, ולכן משתמשים בשם המספר בנקבה: ארבע בנות. ״ארבעה״ מתאים לזכר (ארבעה בנים).",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0134",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "שמות המספר",
+      "curriculumTopic": "hebrew-3-numbers-gender",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "השלימו: ״יואב קנה ___ עפרונות ו־___ מחברות.״ (5, 5)",
+      "options": [
+        "חמש, חמישה",
+        "חמישה, חמש",
+        "חמישה, חמישה",
+        "חמש, חמש"
+      ],
+      "correctAnswer": "חמישה, חמש",
+      "explanation": "״עיפרון״ הוא זכר, ולכן ״חמישה עפרונות״. ״מחברת״ היא נקבה, ולכן ״חמש מחברות״. בשמות המספר, הצורה עם ה׳ בסוף (חמישה) היא דווקא של הזכר.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0135",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "שמות המספר",
+      "curriculumTopic": "hebrew-3-numbers-gender",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "השלימו: ״בשבוע יש ___ ימים, ובשנה יש ___ חודשים.״ (7, 12)",
+      "options": [
+        "שבעה, שנים־עשר",
+        "שבע, שתים־עשרה",
+        "שבעה, שתים־עשרה",
+        "שבע, שנים־עשר"
+      ],
+      "correctAnswer": "שבעה, שנים־עשר",
+      "explanation": "״יום״ ו״חודש״ הן מילים בלשון זכר, ולכן שני המספרים בזכר: שבעה ימים, שנים־עשר חודשים. ״שבע״ ו״שתים־עשרה״ הן צורות הנקבה.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0136",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "מילות קישור",
+      "curriculumTopic": "hebrew-3-connectives",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "השלימו: ״קודם צחצחתי שיניים, ___ הלכתי לישון.״",
+      "options": [
+        "לפני כן",
+        "כי",
+        "אבל",
+        "אחר כך"
+      ],
+      "correctAnswer": "אחר כך",
+      "explanation": "המשפט מתאר סדר זמנים: ״קודם״ צחצוח, ואחריו שינה. מילת הקישור ״אחר כך״ מבטאת את מה שבא אחר כך. ״לפני כן״ הופכת את הסדר.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0137",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "מילות קישור",
+      "curriculumTopic": "hebrew-3-connectives",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "השלימו: ״לא יצאנו לטיול ___ ירד גשם חזק.״",
+      "options": [
+        "לכן",
+        "אבל",
+        "כי",
+        "אחר כך"
+      ],
+      "correctAnswer": "כי",
+      "explanation": "הגשם הוא הסיבה לכך שלא יצאנו לטיול. מילת הקישור ״כי״ מציגה סיבה. ״לכן״ מציגה תוצאה, ו״אבל״ – ניגוד.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0138",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "מילות קישור",
+      "curriculumTopic": "hebrew-3-connectives",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "במשפט ״רציתי לקנות גלידה, אך לא היה לי כסף.״ איזו מילה אפשר לכתוב במקום ״אך״ בלי לשנות את המשמעות?",
+      "options": [
+        "לכן",
+        "אבל",
+        "כי",
+        "ואז"
+      ],
+      "correctAnswer": "אבל",
+      "explanation": "״אך״ היא מילת ניגוד: רציתי – אבל לא יכולתי. גם ״אבל״ מבטאת ניגוד, ולכן אפשר להחליף ביניהן.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0139",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "מילות יחס",
+      "curriculumTopic": "hebrew-3-prepositions",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "השלימו: ״סבתא שלחה ___ מכתב ליום ההולדת.״ (ל + אנחנו)",
+      "options": [
+        "לנו",
+        "אותנו",
+        "שלנו",
+        "עלינו"
+      ],
+      "correctAnswer": "לנו",
+      "explanation": "מילת היחס ״ל״ בנטייה לגוף ראשון רבים היא ״לנו״: סבתא שלחה לנו מכתב. ״אותנו״ היא נטייה של ״את״, ו״שלנו״ – של ״של״.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0140",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "מילות יחס",
+      "curriculumTopic": "hebrew-3-prepositions",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "השלימו: ״דני התקשר ___ בערב.״ (אל + הם)",
+      "options": [
+        "אליהן",
+        "אותם",
+        "אלינו",
+        "אליהם"
+      ],
+      "correctAnswer": "אליהם",
+      "explanation": "מילת היחס ״אל״ בגוף שלישי רבים זכר היא ״אליהם״. ״אליהן״ מתאימה ל״הן״ (נקבה), ו״אלינו״ – ל״אנחנו״.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0141",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "ניבים ופתגמים",
+      "curriculumTopic": "hebrew-3-idioms",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "מה פירוש הביטוי ״על קצה המזלג״?",
+      "options": [
+        "בזמן הארוחה",
+        "בזהירות רבה",
+        "בקצרה, רק מעט",
+        "בצורה חדה ופוגעת"
+      ],
+      "correctAnswer": "בקצרה, רק מעט",
+      "explanation": "כשמספרים משהו ״על קצה המזלג״ מספרים רק מעט ממנו, בקיצור – כמו כמות קטנה של אוכל שנכנסת על קצה המזלג.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0142",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "ניבים ופתגמים",
+      "curriculumTopic": "hebrew-3-idioms",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "מה פירוש הפתגם ״אין עשן בלי אש״?",
+      "options": [
+        "אסור להדליק אש בבית",
+        "לשמועה יש בדרך כלל סיבה אמיתית",
+        "בכל שריפה יש הרבה עשן",
+        "צריך לכבות שריפות מהר"
+      ],
+      "correctAnswer": "לשמועה יש בדרך כלל סיבה אמיתית",
+      "explanation": "הפתגם משתמש בתמונה: אם רואים עשן, כנראה יש אש. כך גם כששומעים שמועה – כנראה יש לה סיבה. הפתגם אינו עוסק בשריפות ממש.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0143",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "שירה",
+      "curriculumTopic": "hebrew-3-poetry",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "״החתול ישן על הכר, / כי בחוץ מאוד ___.״ איזו מילה משלימה את השורה ומתחרזת עם ״כר״?",
+      "options": [
+        "קר",
+        "חם",
+        "גשום",
+        "נעים"
+      ],
+      "correctAnswer": "קר",
+      "explanation": "״קר״ מתחרזת עם ״כר״ (שתיהן מסתיימות בצליל ־ַר), וגם מתאימה לתוכן: החתול נשאר בפנים כי בחוץ קר. שאר המילים אינן מתחרזות.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    },
+    {
+      "id": "bx-3-hebrew-0144",
+      "grade": 3,
+      "subject": "Hebrew",
+      "topic": "שירה",
+      "curriculumTopic": "hebrew-3-poetry",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "בשיר מסוים חוזרת בסוף כל בית אותה שורה: ״והגשם יורד, יורד״. איך נקראת שורה כזאת?",
+      "options": [
+        "חרוז",
+        "כותרת",
+        "מוסר השכל",
+        "פזמון חוזר"
+      ],
+      "correctAnswer": "פזמון חוזר",
+      "explanation": "שורה (או כמה שורות) שחוזרת שוב ושוב בשיר, בדרך כלל בסוף כל בית, נקראת פזמון חוזר. חרוז הוא דמיון בצליל בין סופי מילים, והכותרת היא שם השיר.",
+      "sourceTag": "curriculum",
+      "target": "hebrew.quiz"
+    }
+  ]
+}

@@ -1,0 +1,916 @@
+{
+  "dataset": "Grade 6 English – Thin topics (2026-12)",
+  "version": "1.0",
+  "language": "he-IL",
+  "importPolicy": "draft_only_review_before_publish",
+  "sources": [
+    "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/curriculum2020Elementary.pdf",
+    "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/CurriculumFilesAugust21/GrammarBandI.pdf",
+    "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/CurriculumFilesAugust21/LexicalBand1.pdf",
+    "https://meyda.education.gov.il/files/Rama/Mifrat_Eng_LangH_6_2027.pdf",
+    "references/curriculum/english/grade-6.md",
+    "references/assessments/english.md"
+  ],
+  "questions": [
+    {
+      "id": "bx-6-english-0057",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Writing sentences",
+      "curriculumTopic": "english-6-writing-sentences",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Question: \"What do you do after school?\" Which answer is a full, correct sentence?",
+      "options": [
+        "I play basketball with my friends.",
+        "Basketball with my friends.",
+        "I playing basketball with my friends.",
+        "I plays basketball with my friends."
+      ],
+      "correctAnswer": "I play basketball with my friends.",
+      "explanation": "A full sentence needs a subject and a correct verb: \"I play…\". \"Basketball with my friends\" has no verb, \"I playing\" is missing \"am\", and \"I plays\" adds -s with I.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0058",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Writing sentences",
+      "curriculumTopic": "english-6-writing-sentences",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "You want to invite Noa to your birthday party. Which message is the best invitation?",
+      "options": [
+        "Hi Noa! My birthday party.",
+        "Hi Noa! Come to my birthday party on Friday at 5 p.m. at my house. Hope you can come!",
+        "Noa, Friday.",
+        "Hi Noa! I had a birthday party last Friday."
+      ],
+      "correctAnswer": "Hi Noa! Come to my birthday party on Friday at 5 p.m. at my house. Hope you can come!",
+      "explanation": "An invitation tells the person what, when and where and asks them to come. Only the first message has all of this; the last one talks about a party that already happened.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0059",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Writing sentences",
+      "curriculumTopic": "english-6-writing-sentences",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Put the words in the correct order: always / Yoav / breakfast / eats / at seven",
+      "options": [
+        "Yoav eats always breakfast at seven.",
+        "Yoav breakfast always eats at seven.",
+        "Yoav always eats breakfast at seven.",
+        "Always eats Yoav breakfast at seven."
+      ],
+      "correctAnswer": "Yoav always eats breakfast at seven.",
+      "explanation": "Order: subject (Yoav) + frequency adverb (always) + verb (eats) + object (breakfast) + time (at seven). \"Always\" comes before the main verb, not after it.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0060",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Time and dates",
+      "curriculumTopic": "english-6-time-dates",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "The clock shows 7:30. What time is it?",
+      "options": [
+        "It's half past eight.",
+        "It's seven o'clock.",
+        "It's a quarter past seven.",
+        "It's half past seven."
+      ],
+      "correctAnswer": "It's half past seven.",
+      "explanation": "\":30\" means half an hour after the hour, so 7:30 is \"half past seven\". A quarter past seven is 7:15.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0061",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Time and dates",
+      "curriculumTopic": "english-6-time-dates",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "The clock shows 9:45. What time is it?",
+      "options": [
+        "It's a quarter to ten.",
+        "It's a quarter past nine.",
+        "It's a quarter to nine.",
+        "It's half past nine."
+      ],
+      "correctAnswer": "It's a quarter to ten.",
+      "explanation": "9:45 is 15 minutes (a quarter of an hour) before 10:00, so we say \"a quarter to ten\". A quarter to nine would be 8:45.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0062",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Time and dates",
+      "curriculumTopic": "english-6-time-dates",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Today is Thursday. What day will it be the day after tomorrow?",
+      "options": [
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Tuesday"
+      ],
+      "correctAnswer": "Saturday",
+      "explanation": "Tomorrow is Friday, and the day after tomorrow is one more day: Saturday.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0063",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Time and dates",
+      "curriculumTopic": "english-6-time-dates",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Dana's birthday is on 03/08 (day/month). When is her birthday?",
+      "options": [
+        "on the eighth of March",
+        "on the third of March",
+        "on the third of August",
+        "on the eighth of August"
+      ],
+      "correctAnswer": "on the third of August",
+      "explanation": "The date is written day/month: 03 = the 3rd day, 08 = the 8th month, August. So it is the third of August.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0064",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Responding to poems",
+      "curriculumTopic": "english-6-creative-text-response",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Which word rhymes with \"night\"?",
+      "options": [
+        "nice",
+        "nine",
+        "knit",
+        "light"
+      ],
+      "correctAnswer": "light",
+      "explanation": "Rhyming words end with the same sound: night – light (-ight). \"Nice\" and \"nine\" start the same but end differently.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0065",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Responding to poems",
+      "curriculumTopic": "english-6-creative-text-response",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Read the poem: \"I lost my ball, / I looked in the hall. / I looked up a tree – / It fell down to me!\" How does the child feel at the end?",
+      "options": [
+        "happy",
+        "worried",
+        "angry",
+        "bored"
+      ],
+      "correctAnswer": "happy",
+      "explanation": "At the end the lost ball falls down to the child, so the problem is solved and the child feels happy. The child was worried before, not at the end.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0066",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Responding to poems",
+      "curriculumTopic": "english-6-creative-text-response",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "Which line from a poem shows that the writer feels lonely?",
+      "options": [
+        "We laugh and play together all day.",
+        "I sit alone and no one calls my name.",
+        "The sun is warm, the sky is blue.",
+        "My friends run fast to meet me at the gate."
+      ],
+      "correctAnswer": "I sit alone and no one calls my name.",
+      "explanation": "\"Alone\" and \"no one calls my name\" show that the writer has nobody with them – that is loneliness. The other lines describe friends, fun or the weather.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0067",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Text types",
+      "curriculumTopic": "english-6-text-types",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "\"LOST! A small brown dog. His name is Choco. If you see him, please call Itay.\" What kind of text is this?",
+      "options": [
+        "a recipe",
+        "a diary entry",
+        "a notice",
+        "a poem"
+      ],
+      "correctAnswer": "a notice",
+      "explanation": "A short public text that asks people for help (a lost dog, who to call) is a notice. It has no cooking steps (recipe), no rhymes (poem) and is not a private diary.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0068",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Text types",
+      "curriculumTopic": "english-6-text-types",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "Bus timetable, Haifa → Akko: leaves 08:15, arrives 08:50 / leaves 09:15, arrives 09:50 / leaves 09:40, arrives 10:15 / leaves 10:15, arrives 10:50. Noa must be in Akko by 10:00. What is the LAST bus she can take from Haifa?",
+      "options": [
+        "the 09:40 bus",
+        "the 08:15 bus",
+        "the 10:15 bus",
+        "the 09:15 bus"
+      ],
+      "correctAnswer": "the 09:15 bus",
+      "explanation": "Look at the arrival times: 09:50 is before 10:00, but the 09:40 bus arrives at 10:15 – too late. The 08:15 bus also works, but the last one in time is the 09:15 bus.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0069",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Text types",
+      "curriculumTopic": "english-6-text-types",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "SWIMMING POOL – Open: Sunday–Thursday 7:00–20:00, Friday 7:00–14:00, closed on Saturday. Omer wants to swim on Friday at 4 p.m. Can he?",
+      "options": [
+        "No, on Friday the pool closes at 14:00.",
+        "Yes, the pool is open until 20:00.",
+        "No, the pool is closed on Friday.",
+        "Yes, the pool opens at 7:00 on Friday."
+      ],
+      "correctAnswer": "No, on Friday the pool closes at 14:00.",
+      "explanation": "4 p.m. is 16:00. On Friday the pool is open only from 7:00 to 14:00, so at 16:00 it is already closed. The 20:00 closing time is for Sunday–Thursday.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0070",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Inference",
+      "curriculumTopic": "english-6-inference-critical-thinking",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "\"Amit is yawning, and his eyes are closing. It is eleven o'clock at night.\" How does Amit probably feel?",
+      "options": [
+        "hungry",
+        "tired",
+        "excited",
+        "angry"
+      ],
+      "correctAnswer": "tired",
+      "explanation": "Yawning, closing eyes and a late hour are all signs of being tired. Nothing in the text is about food, a party or a fight.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0071",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Inference",
+      "curriculumTopic": "english-6-inference-critical-thinking",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which sentence is a fact?",
+      "options": [
+        "The Dead Sea is the most beautiful place in Israel.",
+        "Swimming in the Dead Sea is boring.",
+        "The Dead Sea is the lowest place on land.",
+        "Everyone loves the Dead Sea."
+      ],
+      "correctAnswer": "The Dead Sea is the lowest place on land.",
+      "explanation": "A fact can be checked and is true for everyone: the Dead Sea is the lowest place on land. \"Most beautiful\", \"boring\" and \"everyone loves\" are opinions – people can disagree.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0072",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Inference",
+      "curriculumTopic": "english-6-inference-critical-thinking",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "\"When Eyal got home, the kitchen floor was wet, the dog's water bowl was on its side, and the dog was hiding under the bed.\" What probably happened?",
+      "options": [
+        "Eyal washed the kitchen floor.",
+        "It rained inside the house.",
+        "The dog drank all the water because it was thirsty.",
+        "The dog knocked over its water bowl."
+      ],
+      "correctAnswer": "The dog knocked over its water bowl.",
+      "explanation": "Put the clues together: the bowl is on its side, the floor is wet, and the dog is hiding as if it did something wrong. So the dog knocked over the bowl. If it had drunk the water, the floor would be dry.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0073",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Present progressive",
+      "curriculumTopic": "english-6-present-progressive",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "\"Where is Mom?\" \"She ___ dinner in the kitchen right now.\"",
+      "options": [
+        "is cooking",
+        "cooks",
+        "cook",
+        "cooking"
+      ],
+      "correctAnswer": "is cooking",
+      "explanation": "\"Right now\" = an action happening at this moment, so we use present progressive: is + verb-ing → \"is cooking\". \"Cooking\" alone is missing \"is\".",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0074",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Present progressive",
+      "curriculumTopic": "english-6-present-progressive",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "\"___ you listening to me, Omer?\"",
+      "options": [
+        "Do",
+        "Are",
+        "Is",
+        "Does"
+      ],
+      "correctAnswer": "Are",
+      "explanation": "This is a present progressive question (listening = verb-ing), so it starts with a form of \"be\". With \"you\" we use \"Are\".",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0075",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Present progressive",
+      "curriculumTopic": "english-6-present-progressive",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Dan usually ___ to school, but today he ___ the bus because it is raining.",
+      "options": [
+        "is walking … takes",
+        "walk … is taking",
+        "walks … is taking",
+        "walks … are taking"
+      ],
+      "correctAnswer": "walks … is taking",
+      "explanation": "\"Usually\" = a habit → present simple with -s for he: \"walks\". \"Today\" = a temporary situation now → present progressive: \"is taking\" (he → is, not are).",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0076",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Countable / uncountable",
+      "curriculumTopic": "english-6-quantifiers-countable",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "\"Can I have ___ water, please?\"",
+      "options": [
+        "a",
+        "many",
+        "an",
+        "some"
+      ],
+      "correctAnswer": "some",
+      "explanation": "\"Water\" is uncountable, so we cannot use \"a/an\" or \"many\". In a polite request we use \"some\": \"some water\".",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0077",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Countable / uncountable",
+      "curriculumTopic": "english-6-quantifiers-countable",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "\"How ___ sugar do you want in your tea?\"",
+      "options": [
+        "much",
+        "many",
+        "any",
+        "some"
+      ],
+      "correctAnswer": "much",
+      "explanation": "\"Sugar\" is uncountable. To ask about the amount of an uncountable noun we use \"How much\". \"How many\" is for countable nouns, like \"How many spoons\".",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0078",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Countable / uncountable",
+      "curriculumTopic": "english-6-quantifiers-countable",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Which sentence is correct?",
+      "options": [
+        "We have many homeworks today.",
+        "We have a lot of homework today.",
+        "We have a homework today.",
+        "We have a few homeworks today."
+      ],
+      "correctAnswer": "We have a lot of homework today.",
+      "explanation": "\"Homework\" is uncountable in English: no -s and no \"a\". So \"many homeworks\", \"a homework\" and \"a few homeworks\" are wrong; \"a lot of homework\" is correct.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0079",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Possessives and pronouns",
+      "curriculumTopic": "english-6-possessives-pronouns",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "This bike belongs to Noam's sister. It is ___ bike.",
+      "options": [
+        "his",
+        "hers",
+        "her",
+        "their"
+      ],
+      "correctAnswer": "her",
+      "explanation": "The owner is Noam's sister – a girl – so we use \"her\" before the noun: \"her bike\". \"His\" would mean Noam, and \"hers\" cannot come before a noun.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0080",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Possessives and pronouns",
+      "curriculumTopic": "english-6-possessives-pronouns",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "\"Mrs. Levi is my new teacher. I like ___ a lot.\"",
+      "options": [
+        "she",
+        "hers",
+        "him",
+        "her"
+      ],
+      "correctAnswer": "her",
+      "explanation": "After the verb \"like\" we need an object pronoun. Mrs. Levi is a woman, so the object pronoun is \"her\". \"She\" is a subject pronoun.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0081",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Possessives and pronouns",
+      "curriculumTopic": "english-6-possessives-pronouns",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "\"___ jacket is this?\" \"It's Gal's.\"",
+      "options": [
+        "Whose",
+        "Who's",
+        "Who",
+        "Which"
+      ],
+      "correctAnswer": "Whose",
+      "explanation": "The answer \"It's Gal's\" tells us the owner, so we ask with \"Whose\". \"Who's\" sounds the same but means \"who is\", and \"Which jacket is this?\" would not get the answer \"Gal's\".",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0082",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Questions",
+      "curriculumTopic": "english-6-questions-wh",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "\"___ old is your brother?\" \"He is ten.\"",
+      "options": [
+        "What",
+        "How",
+        "Who",
+        "When"
+      ],
+      "correctAnswer": "How",
+      "explanation": "To ask about age we use \"How old…?\". The answer \"He is ten\" tells his age.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0083",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Questions",
+      "curriculumTopic": "english-6-questions-wh",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "\"Did you see the movie?\" Choose the correct short answer.",
+      "options": [
+        "Yes, I saw.",
+        "Yes, I was.",
+        "Yes, I did.",
+        "Yes, I do."
+      ],
+      "correctAnswer": "Yes, I did.",
+      "explanation": "A short answer repeats the helping verb of the question. The question starts with \"Did\", so the answer is \"Yes, I did.\"",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0084",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Questions",
+      "curriculumTopic": "english-6-questions-wh",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "Which question matches this answer: \"I went with my uncle.\"?",
+      "options": [
+        "Where did you go?",
+        "When did you go?",
+        "Why did you go with your uncle?",
+        "Who did you go with?"
+      ],
+      "correctAnswer": "Who did you go with?",
+      "explanation": "The answer tells us the person you went with (my uncle), so the question asks \"Who … with?\". \"Where\" asks for a place, \"When\" for a time and \"Why\" for a reason.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0085",
+      "grade": 6,
+      "subject": "English",
+      "topic": "There is / there are",
+      "curriculumTopic": "english-6-there-is-are",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "\"___ there any milk in the fridge?\"",
+      "options": [
+        "Is",
+        "Are",
+        "Do",
+        "Has"
+      ],
+      "correctAnswer": "Is",
+      "explanation": "\"Milk\" is uncountable, so we use the singular: \"Is there any milk…?\". \"Are there\" is for plural nouns, like \"Are there any eggs?\".",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0086",
+      "grade": 6,
+      "subject": "English",
+      "topic": "There is / there are",
+      "curriculumTopic": "english-6-there-is-are",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "There ___ many people at the beach yesterday.",
+      "options": [
+        "was",
+        "were",
+        "are",
+        "is"
+      ],
+      "correctAnswer": "were",
+      "explanation": "\"Yesterday\" = past, and \"many people\" is plural, so we use \"there were\".",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0087",
+      "grade": 6,
+      "subject": "English",
+      "topic": "There is / there are",
+      "curriculumTopic": "english-6-there-is-are",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "\"How many students ___ in your class?\" \"There are 32.\"",
+      "options": [
+        "there are",
+        "is there",
+        "are there",
+        "there is"
+      ],
+      "correctAnswer": "are there",
+      "explanation": "In a question the order changes: are + there. \"Students\" is plural, so it is \"How many students are there…?\".",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0088",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Phrasal verbs",
+      "curriculumTopic": "english-6-lexical-chunks-phrasal-verbs",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "I ___ at 6:30 every morning and get dressed.",
+      "options": [
+        "turn on",
+        "look after",
+        "pick up",
+        "wake up"
+      ],
+      "correctAnswer": "wake up",
+      "explanation": "\"Wake up\" means to stop sleeping (להתעורר). After you wake up, you get dressed.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0089",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Phrasal verbs",
+      "curriculumTopic": "english-6-lexical-chunks-phrasal-verbs",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Please ___ your toys. They are all over the floor!",
+      "options": [
+        "put away",
+        "take off",
+        "find out",
+        "turn on"
+      ],
+      "correctAnswer": "put away",
+      "explanation": "\"Put away\" means to put something back in its place (לסדר במקום). \"Take off\" is for clothes, \"turn on\" is for lights or machines.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0090",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Phrasal verbs",
+      "curriculumTopic": "english-6-lexical-chunks-phrasal-verbs",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Grandma ___ my little brother when my parents are at work.",
+      "options": [
+        "looks for",
+        "looks after",
+        "finds out",
+        "gets on"
+      ],
+      "correctAnswer": "looks after",
+      "explanation": "\"Look after\" = to take care of someone (לשמור על). \"Look for\" means to search (לחפש) – a trap, because you look for something you lost.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0091",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Spelling and capitals",
+      "curriculumTopic": "english-6-spelling-punctuation",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Which word is spelled correctly?",
+      "options": [
+        "beutiful",
+        "beautifull",
+        "beautiful",
+        "butiful"
+      ],
+      "correctAnswer": "beautiful",
+      "explanation": "The correct spelling is b-e-a-u-t-i-f-u-l: \"beau\" at the start and only one \"l\" in the ending -ful.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0092",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Spelling and capitals",
+      "curriculumTopic": "english-6-spelling-punctuation",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "Which word must ALWAYS start with a capital letter?",
+      "options": [
+        "morning",
+        "summer",
+        "school",
+        "Tuesday"
+      ],
+      "correctAnswer": "Tuesday",
+      "explanation": "Days of the week are names, so they always start with a capital letter: Tuesday. Parts of the day (morning), seasons (summer) and \"school\" do not, unless they start a sentence.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0093",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Spelling and capitals",
+      "curriculumTopic": "english-6-spelling-punctuation",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "Choose the correct word: \"I ___ the answer to this question.\"",
+      "options": [
+        "know",
+        "no",
+        "now",
+        "kno"
+      ],
+      "correctAnswer": "know",
+      "explanation": "\"Know\" (לדעת) sounds like \"no\" but is spelled with a silent k and w: k-n-o-w. \"Now\" means עכשיו.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0094",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Past \"to be\"",
+      "curriculumTopic": "english-6-past-to-be",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "The test ___ difficult. It was easy!",
+      "options": [
+        "weren't",
+        "wasn't",
+        "didn't",
+        "isn't"
+      ],
+      "correctAnswer": "wasn't",
+      "explanation": "The second sentence (\"It was easy\") shows we are in the past. \"The test\" is singular, so the negative is \"wasn't\". \"Didn't\" goes with a main verb, not with an adjective.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0095",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Past \"to be\"",
+      "curriculumTopic": "english-6-past-to-be",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "My friends ___ very happy after the game yesterday.",
+      "options": [
+        "was",
+        "are",
+        "were",
+        "is"
+      ],
+      "correctAnswer": "were",
+      "explanation": "\"Yesterday\" = past, and \"my friends\" is plural, so we use \"were\".",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0096",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Past \"to be\"",
+      "curriculumTopic": "english-6-past-to-be",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "question": "\"Why ___ Ido and Gal late this morning?\" \"Because the bus was late.\"",
+      "options": [
+        "was",
+        "did",
+        "are",
+        "were"
+      ],
+      "correctAnswer": "were",
+      "explanation": "\"This morning\" is in the past and \"Ido and Gal\" are two people (plural), so the question uses \"were\". \"Did\" is not used with an adjective like \"late\".",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0097",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Joining words",
+      "curriculumTopic": "english-6-conjunctions-because",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "I wanted to go to the beach, ___ it was too windy.",
+      "options": [
+        "but",
+        "because",
+        "or",
+        "and"
+      ],
+      "correctAnswer": "but",
+      "explanation": "The two ideas go against each other (I wanted to go – but the weather stopped me), so we join them with \"but\".",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0098",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Joining words",
+      "curriculumTopic": "english-6-conjunctions-because",
+      "type": "multiple_choice",
+      "difficulty": "challenge",
+      "question": "Lior was hungry. He made a sandwich. Which sentence joins the two ideas correctly?",
+      "options": [
+        "Lior was hungry because he made a sandwich.",
+        "Lior made a sandwich because he was hungry.",
+        "Lior made a sandwich but he was hungry.",
+        "Lior was hungry or he made a sandwich."
+      ],
+      "correctAnswer": "Lior made a sandwich because he was hungry.",
+      "explanation": "Being hungry is the reason, and making a sandwich is the result. \"Because\" comes before the reason: \"…because he was hungry\". The second option turns the reason and the result around.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0099",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Adverbs",
+      "curriculumTopic": "english-6-adverbs",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "The road is wet, so please drive ___.",
+      "options": [
+        "careful",
+        "care",
+        "carefully",
+        "carefuller"
+      ],
+      "correctAnswer": "carefully",
+      "explanation": "To describe HOW someone drives we need an adverb of manner: adjective + -ly → \"carefully\". \"Careful\" is an adjective (a careful driver).",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0100",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Adverbs",
+      "curriculumTopic": "english-6-adverbs",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "question": "Yael brushes her teeth every morning and every evening. She ___ brushes her teeth.",
+      "options": [
+        "never",
+        "sometimes",
+        "rarely",
+        "always"
+      ],
+      "correctAnswer": "always",
+      "explanation": "She does it every morning and every evening, without missing a day, so she \"always\" brushes her teeth.",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    },
+    {
+      "id": "bx-6-english-0101",
+      "grade": 6,
+      "subject": "English",
+      "topic": "Articles",
+      "curriculumTopic": "english-6-articles-plurals",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "question": "My uncle is ___ engineer, and my aunt is ___ teacher.",
+      "options": [
+        "an … a",
+        "a … an",
+        "a … a",
+        "an … an"
+      ],
+      "correctAnswer": "an … a",
+      "explanation": "Use \"an\" before a vowel sound (engineer starts with e) and \"a\" before a consonant sound (teacher starts with t): \"an engineer\", \"a teacher\".",
+      "sourceTag": "curriculum",
+      "target": "english.quiz"
+    }
+  ]
+}

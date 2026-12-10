@@ -691,3 +691,8 @@ button.daily-challenge-card { width: 100%; font: inherit; text-align: start; }
 .er-col-sm { font-size: 1.15rem; }
 .er-col-sm .er-col-line { border-top-width: 2px; }
 .er-m { direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
+/* exam review: reading passage above the questions of its part */
+.er-passage { background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--r-md); padding: 10px 12px; margin-bottom: 12px; text-align: start; }
+.er-passage summary { cursor: pointer; font-weight: 700; color: var(--text); }
+.er-passage-text { max-height: 46vh; overflow-y: auto; margin-top: 8px; font-size: 1rem; line-height: 1.6; color: var(--text); font-weight: 400; }
+.er-passage-text p { margin: 0 0 8px; white-space: pre-line; }

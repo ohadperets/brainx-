@@ -236,7 +236,12 @@ export function validate(exams) {
   for (const ex of exams) {
     if (ids.has(ex.id)) problems.push(`duplicate exam id ${ex.id}`);
     ids.add(ex.id);
+    if (!ex.title || !Array.isArray(ex.parts) || !ex.parts.length) problems.push(`${ex.id}: needs title and parts`);
     for (const part of ex.parts) {
+      if (!/^[a-f]$/.test(part.id) || !part.title) problems.push(`${ex.id}/${part.id}: part id must be a–f and have a title`);
+      if (part.passage && (!part.passage.title || typeof part.passage.text !== 'string' || part.passage.text.length < 80))
+        problems.push(`${ex.id}/${part.id}: passage needs a title and text`);
+      if (!part.questions.length) problems.push(`${ex.id}/${part.id}: no questions`);
       part.questions.forEach((q, i) => {
         const where = `${ex.id}/${part.id}#${i + 1}`;
         if (!q.q || !q.explanation) problems.push(`${where}: missing text/explanation`);

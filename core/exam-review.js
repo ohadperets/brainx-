@@ -6,7 +6,7 @@
 
 let examReviewState = { examId: null, partId: 'all', questions: [], current: 0, score: 0, run: 0, answered: false, mistakes: [] };
 
-const ER_PART_LETTER = { a: 'א', b: 'ב', c: 'ג', d: 'ד' };
+const ER_PART_LETTER = { a: 'א', b: 'ב', c: 'ג', d: 'ד', e: 'ה', f: 'ו' };
 
 function examReviewExams(subject = currentSubject) {
   const grade = normalizeGrade(profile?.grade);
@@ -15,6 +15,19 @@ function examReviewExams(subject = currentSubject) {
 
 function erEscape(s) { return typeof escapeText === 'function' ? escapeText(s) : String(s ?? ''); }
 const erHasHebrew = s => /[֐-׿]/.test(String(s));
+// direction by the letters the text is mostly written in: English questions with a Hebrew gloss stay
+// left-to-right, Hebrew explanations quoting an English word stay right-to-left, pure math is left-to-right
+function erDir(text) {
+  const t = String(text ?? '');
+  const he = (t.match(/[\u05D0-\u05EA]/g) || []).length, la = (t.match(/[A-Za-z]/g) || []).length;
+  return he === 0 && la === 0 ? 'ltr' : he >= la ? 'rtl' : 'ltr';
+}
+// reading passage of a part: open on the part's first question, folded (one tap to reopen) afterwards
+function erPassage(p, open) {
+  const dir = erDir(p.text);
+  const paras = String(p.text).split(/\n\s*\n/).map(x => `<p>${erEscape(x.trim())}</p>`).join('');
+  return `<details class="er-passage"${open ? ' open' : ''}><summary dir="rtl">📖 <bdi>${erEscape(p.title)}</bdi>${open ? '' : ' · לקריאה חוזרת'}</summary><div class="er-passage-text" dir="${dir}">${paras}</div></details>`;
+}
 // expression: shown left-to-right; [7] = the exam's marked digit
 const erExpr = s => erEscape(s).replace(/\[(\d)\]/g, '<u class="er-mark">$1</u>');
 // column arithmetic ("חברו בטור"): numbers right-aligned, sign on the last row, a line, then ?
@@ -57,12 +70,12 @@ function renderExamReviewMenu() {
     const chips = ex.parts.map(p => {
       const b = examReviewBest(ex.id, p.id);
       return `<button class="btn-secondary er-chip" onclick="startExamReview('${ex.id}','${p.id}')">
-          חלק ${ER_PART_LETTER[p.id] || p.id}<span class="er-chip-sub">${erEscape(p.title.replace(/^חלק .\: ?/, ''))}</span>
+          חלק ${ER_PART_LETTER[p.id] || p.id}<span class="er-chip-sub" dir="auto">${erEscape(p.title.replace(/^חלק .\: ?/, ''))}</span>
           ${b != null ? `<span class="er-chip-best">${b}%</span>` : ''}</button>`;
     }).join('');
     return `<div class="er-card${ex.challenge ? ' er-challenge' : ''}">
         <div class="er-card-head">
-          <div><div class="er-card-title">${erEscape(ex.title)}</div><div class="er-card-sub">${erEscape(ex.subtitle || '')}</div></div>
+          <div><div class="er-card-title" dir="${erDir(ex.title)}">${erEscape(ex.title)}</div><div class="er-card-sub" dir="${erDir(ex.subtitle)}">${erEscape(ex.subtitle || '')}</div></div>
           ${best != null ? `<div class="er-best" title="הציון הטוב ביותר במבחן המלא">🏅 ${best}%</div>` : ''}
         </div>
         <button class="btn-primary er-full" onclick="startExamReview('${ex.id}','all')">כל המבחן · ${total} שאלות</button>
@@ -80,7 +93,7 @@ function startExamReview(examId, partId = 'all') {
     saveProgress(progress);
   }
   if (currentScreen === 'exam-review-play') beginExamReview();
-  else navigate('exam-review-play', 'math');
+  else navigate('exam-review-play', currentSubject);
 }
 
 function beginExamReview() {
@@ -102,7 +115,7 @@ function beginExamReview() {
   s.examId = exam.id;
   const parts = s.partId === 'all' ? exam.parts : exam.parts.filter(p => p.id === s.partId);
   if (!parts.length) { s.partId = 'all'; return beginExamReview(); }
-  s.questions = parts.flatMap(p => p.questions.map(q => ({ ...q, part: p.title, options: shuffle([...q.options]) })));
+  s.questions = parts.flatMap(p => p.questions.map((q, k) => ({ ...q, part: p.title, passage: p.passage || null, partIndex: k, options: shuffle([...q.options]) })));
   s.current = 0; s.score = 0; s.run = 0; s.answered = false; s.mistakes = [];
   set('er-title', `${exam.title}${s.partId === 'all' ? ' · כל המבחן' : ' · ' + parts[0].title}`);
   const review = document.getElementById('er-review');
@@ -119,9 +132,10 @@ function renderExamReviewQuestion() {
   document.getElementById('er-progress-fill').style.width = `${(s.current / s.questions.length) * 100}%`;
   document.getElementById('er-part').textContent = q.part;
   document.getElementById('er-question').innerHTML =
-    `<div class="er-q" dir="rtl">${erRich(q.q)}</div>` + erMath(q);
+    (q.passage ? erPassage(q.passage, q.partIndex === 0) : '') +
+    `<div class="er-q" dir="${erDir(q.q)}">${erRich(q.q)}</div>` + erMath(q);
   document.getElementById('er-options').innerHTML = q.options.map((o, i) =>
-    `<button class="quiz-option" dir="${erHasHebrew(o) ? 'rtl' : 'ltr'}" onclick="answerExamReview(${i})">${erEscape(o)}</button>`).join('');
+    `<button class="quiz-option" dir="${erDir(o)}" onclick="answerExamReview(${i})">${erEscape(o)}</button>`).join('');
   document.getElementById('er-feedback').classList.add('hidden');
   const next = document.getElementById('er-next');
   next.classList.add('hidden');
@@ -152,7 +166,7 @@ function answerExamReview(i) {
     playSound('wrong');
     s.mistakes.push({ ...q, chosen: q.options[i] });
     fb.className = 'quiz-feedback wrong';
-    fb.dir = 'rtl';
+    fb.dir = erDir(q.explanation);
     fb.innerHTML = `💡 ${erRich(q.explanation)}`;
   }
   const next = document.getElementById('er-next');
@@ -183,10 +197,10 @@ function endExamReview() {
     review.innerHTML = `<h3 class="er-review-title">${s.mistakes.length ? `📋 שאלות לחזרה (${s.mistakes.length})` : '🎯 בלי טעויות – מוכנים למבחן!'}</h3>` +
       s.mistakes.map(m => `<div class="er-review-item">
           <div class="er-review-part">${erEscape(m.part)}</div>
-          <div class="er-q" dir="rtl">${erRich(m.q)}</div>
+          <div class="er-q" dir="${erDir(m.q)}">${erRich(m.q)}</div>
           ${erMath(m, true)}
           <div class="er-review-ans">❌ <bdi>${erEscape(m.chosen)}</bdi> &nbsp; ✅ <bdi>${erEscape(m.answer)}</bdi></div>
-          <div class="er-review-why" dir="rtl">💡 ${erRich(m.explanation)}</div>
+          <div class="er-review-why" dir="${erDir(m.explanation)}">💡 ${erRich(m.explanation)}</div>
         </div>`).join('') +
       `<div class="er-review-actions">
          <button class="btn-primary" onclick="startExamReview('${s.examId}','${s.partId}')">נסו שוב 🔄</button>

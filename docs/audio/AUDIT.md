@@ -28,7 +28,7 @@ Common to all games below (via `finishGame()` / `core/feedback.js`): 🆕 star �
 | Geometry (`geometry-quiz`) | ✅ | 🆕 | — | — | — | |
 | Times tables (`multiplication-quiz`) | ✅ | 🆕 | — | — | — | |
 | What's missing? (`game-patterns`) | ✅ | 🆕 | — | — | — | |
-| Exam review (`exam-review-play`, חזרה למבחן) | ✅ | ✅ | — | — | ✅ streak every 5 in a row | v90; finishGame per exam/part |
+| Exam review (`exam-review-play`, חזרה למבחן) | ✅ | ✅ | — | — | ✅ streak every 5 in a row | v90 (math g3), v93 (Hebrew & English, grades 3 & 6); finishGame per exam/part |
 | Sentence builder (`game-sentence`) | ✅ | 🆕 | — | 🆕 | — | |
 | Lightning (`game-lightning`, 45 s) | ✅ | 🆕 | 🆕 | — | 🆕 points (+2 s) / streak (every 6) | |
 | Match / drag (`match-drag`) | ✅ | 🆕 | — | 🆕 | — | via EXTRA_GAME_ROUTES |

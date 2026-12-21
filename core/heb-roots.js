@@ -557,7 +557,7 @@ function beginRoot() {
   document.getElementById('rt-stage').classList.remove('hidden');
   document.getElementById('rt-feedback').classList.add('hidden');
   document.getElementById('rt-next').classList.add('hidden');
-  if (!pack) { s.questions = []; set('rt-title', 'אין כרגע הכתבה לפי שורש לכיתה הזו'); return; }
+  if (!pack) { s.questions = []; set('rt-title', 'אין כרגע הכתבה לפי שורש לכיתה הזו'); set('rt-counter', 'אין כרגע הכתבה לפי שורש לכיתה הזו'); return; }
   if (!s.mode) s.mode = 'mix';
   const meta = ROOT_MODES[s.mode];
   set('rt-title', `${meta.icon} ${meta.title} · ${pack.root}`);
@@ -581,43 +581,48 @@ function renderRootQuestion() {
   next.classList.add('hidden'); next.classList.remove('btn-timer-fill');
   const stage = document.getElementById('rt-stage');
   const opts = document.getElementById('rt-options');
+  rtLayout(q.type === 'choice' ? 'choice' : 'input');
   const sayBtns = q.sayable ? `<div class="rt-say-row">
-      <button class="rt-say" onclick="rtSayCurrent()">🔊 השמע</button>
-      <button class="rt-say" onclick="rtSayCurrent(true)">🐢 לאט</button>
-      ${q.type !== 'choice' && (s.mode !== 'test' || !rtHasVoice()) ? '<button class="rt-say" onclick="rtPeek()">👀 הצצה</button>' : ''}
+      <button class="rt-say" onclick="rtSayCurrent()" aria-label="השמע">🔊 השמע</button>
+      <button class="rt-say" onclick="rtSayCurrent(true)" aria-label="השמע לאט">🐢 לאט</button>
+      ${q.type !== 'choice' && (s.mode !== 'test' || !rtHasVoice()) ? '<button class="rt-say" onclick="rtPeek()" aria-label="הצצה במילה">👀 הצצה</button>' : ''}
     </div>` : '';
+  const optCls = q.letterOpts ? ' rt-letter-opts' : q.options && q.options.length <= 3 ? ' rt-opts-3' : ' rt-opts-2';
 
   if (q.type === 'choice') {
     stage.innerHTML = q.prompt + sayBtns;
-    opts.className = `quiz-options${q.letterOpts ? ' rt-letter-opts' : ''}${q.bigOpts ? ' rt-big-opts' : ''}`;
+    opts.className = `quiz-options rt-grid${optCls}${q.bigOpts ? ' rt-big-opts' : ''}`;
     opts.innerHTML = q.options.map((o, i) => `<button class="quiz-option rt-opt" dir="rtl" onclick="rtChoose(${i})">${rtEsc(o)}</button>`).join('');
   } else if (q.type === 'type') {
-    stage.innerHTML = `<div class="rt-ask">${s.mode === 'test' ? 'הקשיבו וכתבו את המילה' : 'הקשיבו, כתבו את המילה ובדקו'}</div>
-      <div class="rt-sentence">${rtBlank(q.s)}</div>${sayBtns}
+    stage.innerHTML = `<div class="rt-sentence">${rtBlank(q.s)}</div>${sayBtns}
       <div id="rt-peek" class="rt-peek hidden"></div>
       <input id="rt-input" class="rt-input" dir="rtl" inputmode="none" autocomplete="off" autocorrect="off" spellcheck="false"
-             aria-label="כתבו כאן את המילה" onkeydown="if (event.key === 'Enter') rtCheckTyped()">
-      ${rtKeyboard()}`;
-    opts.className = 'quiz-options'; opts.innerHTML = '';
+             aria-label="כתבו כאן את המילה" placeholder="כתבו כאן…" onkeydown="if (event.key === 'Enter') rtCheckTyped()">`;
+    opts.className = 'rt-pad'; opts.innerHTML = rtKeyboard();
     T.after(() => rtSayCurrent(), 450);
   } else if (q.type === 'build') {
-    stage.innerHTML = `<div class="rt-ask">בנו את המילה מהאותיות (יש 2 אותיות מלכודת!)</div>
-      <div class="rt-sentence">${rtBlank(q.s)}</div>${sayBtns}
+    stage.innerHTML = `<div class="rt-sentence">${rtBlank(q.s)}</div>${sayBtns}
       <div id="rt-peek" class="rt-peek hidden"></div>
-      <div id="rt-built" class="rt-built" dir="rtl"></div>
-      <div id="rt-tiles" class="rt-tiles" dir="rtl"></div>
+      <div id="rt-built" class="rt-built" dir="rtl"></div>`;
+    opts.className = 'rt-pad';
+    opts.innerHTML = `<div class="rt-ask">יש 2 אותיות מלכודת! 🪤</div><div id="rt-tiles" class="rt-tiles" dir="rtl"></div>
       <button class="rt-undo" onclick="rtUntile()">↩️ מחק אות</button>`;
-    opts.className = 'quiz-options'; opts.innerHTML = '';
     rtRenderTiles();
     T.after(() => rtSayCurrent(), 450);
   }
 }
 
+// play-screen layout: 'input' (typing / tiles) puts feedback and Next between the word and the keys,
+// so nothing the child needs is below the keyboard
+function rtLayout(kind) {
+  const box = document.querySelector('#screen-root-play .game-container');
+  if (box && box.classList) { box.classList.toggle('rt-k-input', kind === 'input'); box.classList.toggle('rt-k-done', kind === 'done'); }
+}
+
 // --- on-screen Hebrew keyboard (alphabetical, with final letters) ---
 const RT_KEYS = [['א', 'ב', 'ג', 'ד', 'ה', 'ו', 'ז'], ['ח', 'ט', 'י', 'כ', 'ל', 'מ', 'נ'], ['ס', 'ע', 'פ', 'צ', 'ק', 'ר', 'ש', 'ת'], ['ך', 'ם', 'ן', 'ף', 'ץ']];
 function rtKeyboard() {
-  return `<div class="rt-kbd" dir="rtl">${RT_KEYS.map((row, r) => `<div class="rt-kbd-row">${row.map(k => `<button class="rt-key" onclick="rtKey('${k}')">${k}</button>`).join('')}${r === RT_KEYS.length - 1 ? '<button class="rt-key rt-key-del" onclick="rtKey(\'del\')" aria-label="מחק">⌫</button>' : ''}</div>`).join('')}
-    <button class="btn-primary rt-check" onclick="rtCheckTyped()">בדיקה ✓</button></div>`;
+  return `<div class="rt-kbd" dir="rtl">${RT_KEYS.map((row, r) => `<div class="rt-kbd-row">${row.map(k => `<button class="rt-key" onclick="rtKey('${k}')">${k}</button>`).join('')}${r === RT_KEYS.length - 1 ? '<button class="rt-key rt-key-del" onclick="rtKey(\'del\')" aria-label="מחק">⌫</button><button class="rt-key rt-key-ok" onclick="rtCheckTyped()" aria-label="בדיקה">בדיקה ✓</button>' : ''}</div>`).join('')}</div>`;
 }
 function rtKey(k) {
   const input = document.getElementById('rt-input');
@@ -782,6 +787,8 @@ function rtFeedback(ok, html) {
 }
 function rtShowNext(ms) {
   const s = rootState;
+  const pad = document.querySelector('#rt-options.rt-pad');
+  if (pad && pad.classList) pad.classList.add('rt-pad-done');
   const next = document.getElementById('rt-next');
   next.textContent = s.current === s.questions.length - 1 ? 'סיום ←' : 'הבא →';
   next.classList.remove('hidden');
@@ -806,6 +813,8 @@ function endRoot() {
   document.getElementById('rt-stage').classList.add('hidden');
   document.getElementById('rt-feedback').classList.add('hidden');
   document.getElementById('rt-next').classList.add('hidden');
+  rtLayout('done');
+  document.getElementById('rt-options').className = 'quiz-options';
   const review = document.getElementById('rt-review');
   const typedMode = s.mode === 'dictate' || s.mode === 'test' || s.mode === 'build';
   const wrongWords = typedMode ? s.mistakes.map(m => m.word).filter((w, i, a) => w && a.indexOf(w) === i) : [];
@@ -860,6 +869,7 @@ function rtSpeedItem(pack = rootPack()) {
 }
 function rtSpeedIntro() {
   const s = rootState;
+  rtLayout('choice');
   s.active = false; s.timeLeft = 45; s.wrong = 0;
   document.getElementById('rt-counter').textContent = '45 שניות';
   document.getElementById('rt-progress-fill').style.width = '0%';

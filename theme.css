@@ -797,3 +797,61 @@ button.daily-challenge-card { width: 100%; font: inherit; text-align: start; }
 @media print {
   .bottom-nav, .app-header, .rt-learn-actions, .rt-icon-btn { display: none !important; }
 }
+
+/* ---- הכתבה לפי שורש: compact play screen (everything fits without scrolling on a phone) ---- */
+#screen-root-play { padding: 8px 12px 10px; }
+#screen-root-play .game-container { display: flex; flex-direction: column; padding: 0; }
+#screen-root-play #rt-title { display: none; }
+#screen-root-play .quiz-header { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; }
+#screen-root-play .quiz-counter { white-space: nowrap; font-size: .82rem; }
+#screen-root-play .quiz-progress-bar { flex: 1; margin: 0; height: 6px; }
+#screen-root-play .rt-stage { position: relative; padding: 10px 12px; margin-bottom: 8px; min-height: 0; gap: 4px; border-radius: var(--r-lg); }
+#screen-root-play .rt-ask { font-size: .82rem; margin: 0 0 2px; }
+#screen-root-play .rt-ask-big { font-size: 1.1rem; }
+#screen-root-play .rt-sentence { font-size: 1.12rem; line-height: 1.45; }
+#screen-root-play .rt-riddle { font-size: 1.05rem; line-height: 1.45; }
+#screen-root-play .rt-say-row { margin-top: 4px; gap: 6px; }
+#screen-root-play .rt-say { padding: 4px 11px; font-size: .82rem; }
+#screen-root-play .rt-letters { margin-top: 6px; gap: 5px; }
+#screen-root-play .rt-letters span { min-width: 36px; height: 42px; font-size: 1.45rem; }
+#screen-root-play .rt-peek { position: absolute; inset-inline: 12px; top: 8px; z-index: 2; margin: 0; padding: 8px; font-size: 2rem;
+  background: var(--surface); border: 2px solid var(--brand); border-radius: var(--r-md); box-shadow: var(--e2); }
+#screen-root-play .rt-input { margin: 6px auto 0; padding: 4px 10px; font-size: 1.6rem; max-width: 280px; }
+#screen-root-play .rt-input::placeholder { color: var(--text-3); font-size: 1rem; font-weight: 500; letter-spacing: 0; }
+#screen-root-play .rt-built { margin: 6px 0 0; gap: 5px; }
+#screen-root-play .rt-slot { width: 38px; height: 44px; font-size: 1.5rem; }
+#screen-root-play .quiz-feedback { padding: 8px 10px; font-size: .92rem; line-height: 1.4; margin-bottom: 8px; }
+#screen-root-play #rt-next { margin: 0 0 8px; padding: 10px; }
+/* answers in a grid instead of a tall list */
+#screen-root-play .rt-grid { display: grid; gap: 8px; margin-bottom: 8px; }
+#screen-root-play .rt-opts-2 { grid-template-columns: 1fr 1fr; }
+#screen-root-play .rt-opts-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#screen-root-play .rt-letter-opts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#screen-root-play .rt-grid .rt-opt { min-height: 50px; padding: 8px 6px; font-size: 1.3rem; }
+#screen-root-play .rt-letter-opts .rt-opt { font-size: 1.7rem; }
+#screen-root-play .rt-big-opts .rt-opt { font-size: 1.4rem; }
+#screen-root-play .rt-speed-s { min-height: 3.2em; }
+/* typing / tiles: word → feedback → Next → keys (keys last, never pushed below the fold by feedback) */
+#screen-root-play .rt-k-input > .quiz-header { order: 1; }
+#screen-root-play .rt-k-input > #rt-stage { order: 2; }
+#screen-root-play .rt-k-input > #rt-feedback { order: 3; }
+#screen-root-play .rt-k-input > #rt-next { order: 4; }
+#screen-root-play .rt-k-input > #rt-options { order: 5; }
+#screen-root-play .rt-k-input > #rt-review { order: 6; }
+#screen-root-play .rt-pad-done { display: none; }
+#screen-root-play .rt-pad .rt-ask { margin-bottom: 6px; }
+#screen-root-play .rt-tiles { gap: 6px; }
+#screen-root-play .rt-tile { width: 46px; height: 48px; font-size: 1.5rem; }
+#screen-root-play .rt-undo { margin-top: 4px; padding: 4px; }
+/* keyboard */
+#screen-root-play .rt-kbd { gap: 4px; }
+#screen-root-play .rt-kbd-row { gap: 3px; }
+#screen-root-play .rt-key { height: 42px; flex: 0 1 40px; width: 40px; min-width: 28px; font-size: 1.25rem; }
+#screen-root-play .rt-key-del { flex: 0 1 46px; width: 46px; }
+#screen-root-play .rt-key-ok { flex: 1 1 96px; width: 96px; max-width: 120px; font-size: 1rem; background: var(--brand); color: var(--on-brand); border-color: var(--brand); }
+#screen-root-play .rt-key-ok:active { background: var(--brand-strong); }
+@media (max-height: 640px) {
+  #screen-root-play .rt-key { height: 36px; }
+  #screen-root-play .rt-sentence { font-size: 1.02rem; }
+  #screen-root-play .rt-input { font-size: 1.4rem; }
+}

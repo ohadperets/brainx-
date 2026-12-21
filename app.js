@@ -1000,7 +1000,7 @@ function navigate(screen, subject, skipHistory = false) {
       const has = arr => Array.isArray(arr) && arr.length > 0;
       // Spelling Bee: English only
       const spellingBtn = document.getElementById('game-spelling-btn');
-      if (spellingBtn) spellingBtn.style.display = (currentSubject === 'english' && has(gd.generalDictation)) ? '' : 'none';
+      if (spellingBtn) spellingBtn.style.display = (currentSubject === 'english' && hasSpellingWords(gd)) ? '' : 'none';
       // Word Problems: math only
       const wpBtn = document.getElementById('game-word-problems-btn');
       if (wpBtn) wpBtn.style.display = (currentSubject === 'math' && has(gd.mathWordProblems)) ? '' : 'none';
@@ -3147,7 +3147,7 @@ function startSpelling() {
   let words = [];
   
   if (currentSubject === 'english') {
-    words = (data.generalDictation || []).slice(0, 20).map(w => ({ word: w.word, hint: w.hebrewHint }));
+    words = shuffle(spellingWords(data).slice()).slice(0, 20).map(w => ({ word: w.word, hint: w.hebrewHint }));
   } else {
     // For non-English, use Hebrew flashcard words
     words = (data.hebrew?.flashcards || []).slice(0, 10).map(f => ({ word: f.back, hint: f.front }));
@@ -3442,9 +3442,9 @@ function renderDailyChallengeQuestion(container) {
       <div class="quiz-progress-bar"><div class="quiz-progress-fill" style="width:${(current/total)*100}%"></div></div>
       <div class="quiz-counter">אתגר יומי — שאלה ${current} מתוך ${total} (${q.subjectName})</div>
     </div>
-    <div class="quiz-question" dir="${q.subjectName === 'מתמטיקה' ? 'ltr' : 'rtl'}">${q.question}</div>
+    <div class="quiz-question" dir="${q.subjectName === 'מתמטיקה' ? 'ltr' : textDir(q.question)}">${q.question}</div>
     <div class="quiz-options">${q.options.map((opt, i) =>
-      `<button class="quiz-option" onclick="dailyChallengeAnswer(${i})">${opt}</button>`
+      `<button class="quiz-option" dir="${textDir(opt, q.subjectName === 'מתמטיקה' ? 'ltr' : 'rtl')}" onclick="dailyChallengeAnswer(${i})">${opt}</button>`
     ).join('')}</div>
     <button id="dc-next" class="btn-primary hidden" onclick="AutoAdvance.next(nextDailyChallenge)">הבא →</button>`;
 }
@@ -6662,6 +6662,15 @@ const SUBJECT_META = {
   mixed: { name: 'כל המקצועות', icon: '⚡' },
 };
 const hasItems = arr => Array.isArray(arr) && arr.length > 0;
+// Spelling needs English words with a Hebrew hint ({ word, hebrewHint }). Grade 6's generalDictation is a
+// plain list of Hebrew words, so grade 6 spells the English words of its dictation bank instead.
+function spellingWords(d) {
+  const ok = w => w && typeof w.word === 'string' && /[A-Za-z]/.test(w.word) && w.hebrewHint;
+  const own = (Array.isArray(d?.generalDictation) ? d.generalDictation : []).filter(ok);
+  if (own.length || profile?.grade !== 6) return own;
+  try { return (getGrade6DictationWords() || []).filter(ok); } catch { return []; }
+}
+function hasSpellingWords(d) { return spellingWords(d).length > 0; }
 
 const GAME_REGISTRY = [
   { route: 'quiz', title: 'חידון', icon: '❓', tone: 'blue', subjects: ALL_SUBJECTS, has: (d, s) => s === 'math' || hasItems(d[s]?.quiz) },
@@ -6673,7 +6682,7 @@ const GAME_REGISTRY = [
   { route: 'game-true-false', title: 'נכון או לא', icon: '✅', tone: 'green', subjects: ALL_SUBJECTS, has: () => true },
   { route: 'game-scramble', title: 'ערבוב מילים', icon: '🔀', tone: 'amber', subjects: ['hebrew'], has: d => hasItems(d.hangman?.hebrew) },
   { route: 'reading-comp', title: 'הבנת הנקרא', icon: '📖', tone: 'green', subjects: ['hebrew'], has: d => hasItems(d.readingComprehension) },
-  { route: 'game-spelling', title: 'איות', icon: '🐝', tone: 'amber', subjects: ['english'], has: d => hasItems(d.generalDictation) },
+  { route: 'game-spelling', title: 'איות', icon: '🐝', tone: 'amber', subjects: ['english'], has: d => hasSpellingWords(d) },
   { route: 'dictation', title: 'הכתבה באנגלית', icon: '📝', tone: 'orange', subjects: ['english'], has: () => true },
   { route: 'game-speed-math', title: 'מתמטיקה מהירה', icon: '⚡', tone: 'pink', subjects: ['math'], has: () => true },
   { route: 'game-word-problems', title: 'בעיות מילוליות', icon: '🧩', tone: 'blue', subjects: ['math'], has: d => hasItems(d.mathWordProblems) },

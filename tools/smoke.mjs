@@ -340,6 +340,18 @@ function run(grade) {
     if (grade === 3 && !r.pack) failures.push('[g3] no root dictation pack for grade 3');
     if (grade === 6 && r.pack) failures.push('[g6] root dictation pack shown to grade 6');
     r.bad.forEach(b => failures.push(`[g${grade}] root dictation: ${b}`));
+    // narration clips: every clip the pack needs is in the manifest and on disk
+    if (r.pack) {
+      const v = exec(`(() => { const p = rootPack(); const m = typeof ROOT_VOICE !== 'undefined' && ROOT_VOICE.packs[p.id];
+        return { m: !!m, base: m && m.base, need: rtClips(p).map(c => c.key), have: m ? m.keys : [],
+                 urls: p.words.every(w => rtClipUrl('word', w.n) && rtClipUrl('slow', w.n) && w.s.every(s => rtClipUrl('say', rtClipText(w, s)))) }; })()`);
+      if (!v.m) failures.push(`[g${grade}] root dictation: no narration clips (run node tools/build-root-voice.mjs)`);
+      else {
+        const missing = v.need.filter(k => !v.have.includes(k) || !fs.existsSync(path.join(ROOT, v.base, k + '.mp3')));
+        if (missing.length) failures.push(`[g${grade}] root dictation: ${missing.length} narration clip(s) missing — run node tools/build-root-voice.mjs`);
+        if (!v.urls) failures.push(`[g${grade}] root dictation: rtClipUrl misses a clip`);
+      }
+    }
     if (r.pack) console.log(`grade ${grade}: הכתבה לפי שורש — played ${r.played.length} rounds (${[...new Set(r.played)].join(', ')})`);
   } catch (e) { failures.push(`[g${grade}] root dictation: ${e.message}`); }
   exec(`navigate('home')`);

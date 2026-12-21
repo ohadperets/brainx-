@@ -798,6 +798,7 @@ function nativeTts() {
 }
 
 function stopSpeech() {
+  if (typeof AudioManager !== 'undefined' && AudioManager.stopSpeech) AudioManager.stopSpeech();
   const tts = nativeTts();
   if (tts) { tts.stop().catch(() => {}); return; }
   if ('speechSynthesis' in window) window.speechSynthesis.cancel();
@@ -847,6 +848,7 @@ function goHome() {
 // Stop everything that belongs to the screen being left (timers, game clocks, speech).
 function stopScreenActivity() {
   T.clearAll();
+  if (typeof AudioManager !== 'undefined' && AudioManager.stopSpeech) AudioManager.stopSpeech();
   if (typeof closeResultsCard === 'function') closeResultsCard();
   if (typeof raceState !== 'undefined' && raceState) { raceState.timer = null; raceState.active = false; }
   if (typeof speedMathState !== 'undefined' && speedMathState) { speedMathState.timer = null; speedMathState.active = false; }

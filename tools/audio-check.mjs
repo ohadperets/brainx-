@@ -113,7 +113,7 @@ export function runAudioChecks() {
 
   // 6. bundled audio files must be licensed
   const licenses = fs.existsSync(path.join(ROOT, 'docs/audio/LICENSES.md')) ? read('docs/audio/LICENSES.md') : '';
-  const SKIP_DIRS = new Set(['node_modules', '.git', 'android', 'dist', 'marketing', 'AndroidApp']);
+  const SKIP_DIRS = new Set(['node_modules', '.git', 'android', 'dist', 'marketing', 'AndroidApp', 'www']); // www = generated copy (build-web)
   (function walk(dir) {
     for (const e of fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true })) {
       if (SKIP_DIRS.has(e.name)) continue;

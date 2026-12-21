@@ -8,6 +8,7 @@
 //   AudioManager.configure({ enabled, master, sfx, theme, music, musicVolume })   user prefs
 //   AudioManager.startMusic() / stopMusic() / previewMusic(theme, seconds)
 //   AudioManager.tick(secondsLeft)                        countdown helper for timed games
+//   AudioManager.speakClip(url) / stopSpeech()            pre-recorded narration (bundled, licensed in LICENSES.md)
 //   AudioManager.getStudio() / setStudio(patch) / setEvent(id, patch) / resetStudio() / exportStudio()
 //   AudioManager.EVENTS / THEMES / CATEGORIES             registry (single source of truth)
 //
@@ -75,7 +76,7 @@ const AudioManager = (() => {
 
   const LICENSE = {
     engine: 'BrainX AudioManager (core/audio.js) — original procedural synthesis, project-owned.',
-    assets: 'No audio files are bundled. All sounds and music are generated at runtime.',
+    assets: 'Sound effects and music are generated at runtime. Narration clips for Hebrew dictation are bundled under audio/voice/ (see docs/audio/LICENSES.md).',
     approvedLibraries: [{ name: 'Kenney — Interface Sounds', licence: 'CC0 1.0', url: 'https://kenney.nl/assets/interface-sounds', bundled: false }],
   };
 
@@ -359,6 +360,50 @@ const AudioManager = (() => {
     duckGain.gain.setTargetAtTime(1, now + seconds, 0.4);
   }
 
+  // ---------- narration clips ----------
+  // Pre-recorded speech (Hebrew dictation words / sentences). Fetched + decoded through WebAudio (works with
+  // the service-worker cache offline; no <audio> range requests). Speech is content, not an effect: it follows
+  // the master volume but not the effects mute (same as the device text-to-speech it replaces), and ducks music.
+  let speechSrc = null, speechToken = 0;
+  const speechCache = new Map();
+  function stopSpeech() {
+    speechToken++;
+    if (speechSrc) { try { speechSrc.stop(); } catch (e) { /* already stopped */ } speechSrc = null; }
+  }
+  function decode(c, ab) {
+    return new Promise((ok, bad) => { const p = c.decodeAudioData(ab, ok, bad); if (p && p.then) p.then(ok, bad); });
+  }
+  // resolves true when the clip started, false when it could not play (caller falls back to device TTS)
+  async function speakClip(url) {
+    stopSpeech();
+    const token = speechToken;
+    const c = ensure();
+    if (!c || typeof fetch !== 'function' || !c.createBufferSource || !c.decodeAudioData) return false;
+    try {
+      let buf = speechCache.get(url);
+      if (!buf) {
+        const res = await fetch(url);
+        if (!res.ok) return false;
+        buf = await decode(c, await res.arrayBuffer());
+        speechCache.set(url, buf);
+        if (speechCache.size > 40) speechCache.delete(speechCache.keys().next().value);
+      }
+      if (token !== speechToken) return true;          // another clip (or stop) came first
+      const src = c.createBufferSource();
+      const g = c.createGain();
+      src.buffer = buf;
+      g.gain.value = clamp(prefs.master * 1.3, 0.15, 1);
+      src.connect(g); g.connect(c.destination);
+      src.onended = () => { if (speechSrc === src) speechSrc = null; };
+      speechSrc = src;
+      src.start();
+      duck(buf.duration + 0.3);
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
   function play(id, o = {}) {
     const ev = EVENTS[id];
     if (!ev) return false;
@@ -479,7 +524,7 @@ const AudioManager = (() => {
 
   return {
     EVENTS, THEMES, CATEGORIES, VARIATIONS, LICENSE, STUDIO_DEFAULTS,
-    ensure, play, tick, duck, renderOffline,
+    ensure, play, tick, duck, renderOffline, speakClip, stopSpeech,
     preview(id, variation, theme) { return play(id, { force: true, variation, theme }); },
     configure(next = {}) {
       if (typeof next.enabled === 'boolean') prefs.enabled = next.enabled;

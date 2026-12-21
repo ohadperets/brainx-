@@ -17,7 +17,7 @@ const FILES = [
   'styles.css', 'theme.css',
   'version.js', 'data.js', 'content-imports.js', 'exam-review.js', 'app.js',
 ];
-const DIRS = ['core', 'icons'];
+const DIRS = ['core', 'icons', 'audio'];
 
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
@@ -28,6 +28,7 @@ for (const f of FILES) {
   count++;
 }
 for (const d of DIRS) {
+  if (!fs.existsSync(path.join(ROOT, d))) continue;
   fs.cpSync(path.join(ROOT, d), path.join(OUT, d), { recursive: true });
   count += fs.readdirSync(path.join(ROOT, d)).length;
 }

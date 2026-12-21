@@ -22,6 +22,7 @@ const ASSETS = [
   '/content-imports.js',
   '/exam-review.js',
   '/core/exam-review.js',
+  '/core/heb-roots-voice.js',
   '/core/heb-roots.js',
   '/manifest.json',
   '/icons/icon-192.svg',
@@ -29,6 +30,12 @@ const ASSETS = [
   '/icons/icon-192.png',
   '/icons/apple-touch-icon.png'
 ];
+
+// Narration clips for Hebrew root dictation (generated manifest) — cached for offline use
+try {
+  importScripts('/core/heb-roots-voice.js');
+  for (const p of Object.values(ROOT_VOICE.packs || {})) for (const k of p.keys) ASSETS.push('/' + p.base + k + '.mp3');
+} catch (e) { /* no narration clips */ }
 
 // Install
 self.addEventListener('install', event => {

@@ -177,15 +177,53 @@ const rtFilled = (s, w) => rtEsc(s).replace('___', `<span class="rt-fill">${rtEs
 // ---------- speech ----------
 function rtHasVoice() {
   try {
+    const pack = rootPack();
+    if (pack && typeof ROOT_VOICE !== 'undefined' && ROOT_VOICE.packs && ROOT_VOICE.packs[pack.id]) return true;
     if (typeof nativeTts === 'function' && nativeTts()) return true;
     return !!(window.speechSynthesis && window.speechSynthesis.getVoices().some(v => /^(he|iw)/i.test(v.lang || '')));
   } catch (e) { return false; }
 }
+// Narration: natural pre-recorded clips (Microsoft neural voice, generated once by
+// tools/build-root-voice.mjs into audio/voice/<pack>/, listed in core/heb-roots-voice.js). Words without a
+// clip, or devices where the clip can't play, fall back to the device text-to-speech.
 // teacher style: word – sentence – word
+// spoken form: letter names read as names (כיתה א׳ → כִּתָּה אָלֶף)
+const RT_SPOKEN = { 'א׳': 'אָלֶף', 'ב׳': 'בֵּית', 'ג׳': 'גִּימֶל' };
+function rtClipText(word, sentence) {
+  if (!sentence) return word.n;
+  const s = sentence.replace('___', word.n).replace(/[אבג]׳/g, m => RT_SPOKEN[m] || m);
+  return `${word.n}. ${s} ${word.n}.`;
+}
+function rtHash(str) {                        // FNV-1a, base 36 — same in the browser and the build tool
+  let h = 0x811c9dc5;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return h.toString(36);
+}
+const rtClipKey = (kind, text) => rtHash(kind + '|' + text);
+// every clip a pack needs: the word, the word slowly, and word–sentence–word for each sentence
+function rtClips(pack) {
+  const out = [];
+  for (const w of pack.words) {
+    out.push({ kind: 'word', text: w.n }, { kind: 'slow', text: w.n });
+    for (const s of w.s) out.push({ kind: 'say', text: rtClipText(w, s) });
+  }
+  return out.map(c => ({ ...c, key: rtClipKey(c.kind, c.text) }));
+}
+function rtClipUrl(kind, text, pack = rootPack()) {
+  const v = typeof ROOT_VOICE !== 'undefined' && pack && ROOT_VOICE.packs && ROOT_VOICE.packs[pack.id];
+  if (!v) return null;
+  const key = rtClipKey(kind, text);
+  return v.keys.includes(key) ? `${v.base}${key}.mp3` : null;
+}
 function rtSay(word, sentence, slow) {
-  if (typeof speak !== 'function' || !word) return;
-  const text = sentence ? `${word.n}. ${sentence.replace('___', word.n)} ${word.n}.` : word.n;
-  speak(text, 'he-IL', slow ? 0.55 : 0.8);
+  if (!word) return;
+  const kind = slow ? 'slow' : sentence ? 'say' : 'word';
+  const url = rtClipUrl(kind, kind === 'say' ? rtClipText(word, sentence) : word.n);
+  const fallback = () => { if (typeof speak === 'function') speak(rtClipText(word, sentence), 'he-IL', slow ? 0.55 : 0.8); };
+  if (typeof stopSpeech === 'function') stopSpeech();
+  if (url && typeof AudioManager !== 'undefined' && AudioManager.speakClip) {
+    AudioManager.speakClip(url).then(ok => { if (!ok) fallback(); }, fallback);
+  } else fallback();
 }
 function rtSayCurrent(slow) {
   const q = rootState.questions[rootState.current];

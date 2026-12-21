@@ -22,6 +22,7 @@ const ASSETS = [
   '/content-imports.js',
   '/exam-review.js',
   '/core/exam-review.js',
+  '/core/heb-roots.js',
   '/manifest.json',
   '/icons/icon-192.svg',
   '/icons/icon-512.svg',

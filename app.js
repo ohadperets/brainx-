@@ -321,6 +321,7 @@ function selectUser(userId) {
     updateHomeProgress();
     updateHomeBadges();
     updateHomeGrade6DictationCard();
+    if (typeof updateHomeRootCard === 'function') updateHomeRootCard();
     hideUserSelectScreen();
   }
 }
@@ -905,6 +906,7 @@ function navigate(screen, subject, skipHistory = false) {
       updateHomeProgress();
       updateHomeBadges();
       updateHomeGrade6DictationCard();
+      if (typeof updateHomeRootCard === 'function') updateHomeRootCard();
       updateUIWithProfile();
       updateHomeHub();
       break;
@@ -1254,6 +1256,30 @@ function navigate(screen, subject, skipHistory = false) {
       renderExamReviewMenu();
       break;
 
+    case 'root-hub':
+      document.getElementById('screen-root-hub').classList.add('active');
+      headerTitle.textContent = 'הכתבה לפי שורש';
+      renderRootHub();
+      break;
+
+    case 'root-learn':
+      document.getElementById('screen-root-learn').classList.add('active');
+      headerTitle.textContent = 'לומדים את המילים';
+      renderRootLearn();
+      break;
+
+    case 'root-paper':
+      document.getElementById('screen-root-paper').classList.add('active');
+      headerTitle.textContent = 'הכתבה על דף';
+      renderRootPaper(true);
+      break;
+
+    case 'root-play':
+      document.getElementById('screen-root-play').classList.add('active');
+      headerTitle.textContent = 'הכתבה לפי שורש';
+      beginRoot();
+      break;
+
     case 'exam-review-play':
       document.getElementById('screen-exam-review-play').classList.add('active');
       headerTitle.textContent = 'חזרה למבחן';
@@ -1510,6 +1536,16 @@ function updateSubjectFeatures() {
         <div class="feature-desc">תרגול לוח הכפל 1-12 וחילוק</div>
       </button>`;
     }
+  }
+
+  if (currentSubject === 'hebrew' && typeof rootPack === 'function' && rootPack()) {
+    const pack = rootPack();
+    html += `
+    <button class="feature-card rt-feature" style="grid-column: 1 / -1" onclick="navigate('root-hub', 'hebrew')" data-tone="green">
+      <div class="feature-icon">🌱</div>
+      <div class="feature-name">הכתבה: שורש ${pack.root}</div>
+      <div class="feature-desc">${pack.words.length} מילים · 10 משחקים · מבחן דמה</div>
+    </button>`;
   }
 
   if (typeof examReviewExams === 'function' && examReviewExams(currentSubject).length > 0) {
@@ -6644,6 +6680,7 @@ const GAME_REGISTRY = [
   { route: 'exam-review-play', title: 'חזרה למבחן', icon: '📝', tone: 'rose', subjects: ALL_SUBJECTS, has: (d, s) => typeof examReviewExams === 'function' && examReviewExams(s).length > 0 },
   { route: 'game-patterns', title: 'מה חסר?', icon: '🔢', tone: 'purple', subjects: ['math'], has: () => true },
   { route: 'game-sentence', title: 'סדר את המשפט', icon: '🧱', tone: 'teal', subjects: ['hebrew', 'english'], has: (d, s) => sentenceSource(s).length >= 4 },
+  { route: 'root-play', title: 'הכתבה לפי שורש', icon: '🌱', tone: 'green', subjects: ['hebrew'], has: () => typeof rootPack === 'function' && !!rootPack() },
   { route: 'game-lightning', title: 'מהיר ומדויק', icon: '⚡', tone: 'amber', subjects: ['mixed'], has: () => true },
 ];
 

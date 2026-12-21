@@ -29,6 +29,7 @@ Common to all games below (via `finishGame()` / `core/feedback.js`): 🆕 star �
 | Times tables (`multiplication-quiz`) | ✅ | 🆕 | — | — | — | |
 | What's missing? (`game-patterns`) | ✅ | 🆕 | — | — | — | |
 | Exam review (`exam-review-play`, חזרה למבחן) | ✅ | ✅ | — | — | ✅ streak every 5 in a row | v90 (math g3), v93 (Hebrew & English, grades 3 & 6); finishGame per exam/part |
+| Root dictation (`root-play`, הכתבה לפי שורש ק.ר.א – 10 activities) | ✅ every answer (choice, typed, tiles) | ✅ | ✅ speed round (45 s, `AudioManager.tick`) | ✅ build mode | ✅ streak every 5 in a row; speed: points (+2 s) / streak | v94, grade 3; tap on keyboard/tiles; TTS (he-IL) for word–sentence–word, stopped between questions |
 | Sentence builder (`game-sentence`) | ✅ | 🆕 | — | 🆕 | — | |
 | Lightning (`game-lightning`, 45 s) | ✅ | 🆕 | 🆕 | — | 🆕 points (+2 s) / streak (every 6) | |
 | Match / drag (`match-drag`) | ✅ | 🆕 | — | 🆕 | — | via EXTRA_GAME_ROUTES |

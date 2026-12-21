@@ -253,6 +253,16 @@
           <span class="home-card-arrow">←</span>
         </button>
 
+        <!-- Root dictation test (grade 3, until the test day) -->
+        <button id="home-root-card" class="daily-challenge-card" style="display:none;" onclick="navigate('root-hub', 'hebrew')">
+          <div class="dc-icon">🌱</div>
+          <div class="dc-info">
+            <div class="dc-title" id="home-root-title">מבחן הכתבה</div>
+            <div class="dc-subtitle" id="home-root-sub"></div>
+          </div>
+          <div class="dc-arrow">←</div>
+        </button>
+
         <!-- Grade 6 Dictation -->
         <button id="home-grade6-dictation-card" class="daily-challenge-card" style="display:none;" onclick="navigate('grade6-dictation')">
           <div class="dc-icon">🎓</div>
@@ -967,6 +977,31 @@
           <div id="er-feedback" class="quiz-feedback hidden"></div>
           <button id="er-next" class="btn-primary hidden" onclick="AutoAdvance.next(nextExamReviewQuestion)">הבא →</button>
           <div id="er-review" class="er-review hidden"></div>
+        </div>
+      </section>
+
+      <!-- הכתבה לפי שורש (core/heb-roots.js): hub, word family, paper dictation, play -->
+      <section id="screen-root-hub" class="screen">
+        <div class="game-container"><div id="rt-hub" class="rt-hub"></div></div>
+      </section>
+      <section id="screen-root-learn" class="screen">
+        <div class="game-container"><div id="rt-learn"></div></div>
+      </section>
+      <section id="screen-root-paper" class="screen">
+        <div class="game-container"><h2 class="rt-page-title">👨‍👩‍👧 הכתבה על דף עם הורה</h2><div id="rt-paper"></div></div>
+      </section>
+      <section id="screen-root-play" class="screen">
+        <div class="game-container">
+          <div id="rt-title" class="er-title"></div>
+          <div class="quiz-header">
+            <span id="rt-counter" class="quiz-counter"></span>
+            <div class="quiz-progress-bar"><div id="rt-progress-fill" class="quiz-progress-fill"></div></div>
+          </div>
+          <div id="rt-stage" class="quiz-question rt-stage"></div>
+          <div id="rt-options" class="quiz-options"></div>
+          <div id="rt-feedback" class="quiz-feedback hidden"></div>
+          <button id="rt-next" class="btn-primary hidden" onclick="AutoAdvance.next(nextRootQuestion)">הבא →</button>
+          <div id="rt-review" class="er-review hidden"></div>
         </div>
       </section>
 
@@ -1692,6 +1727,7 @@
   <script src="app.js"></script>
   <script src="core/games-extra.js"></script>
   <script src="core/exam-review.js"></script>
+  <script src="core/heb-roots.js"></script>
   <script src="core/classroom.js"></script>
   <script src="core/audio-studio.js"></script>
 </body>

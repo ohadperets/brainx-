@@ -199,6 +199,7 @@ function run(grade) {
     ['geometry-quiz', 'math', 'showGeoResults()', [6]],
     ['multiplication-quiz', 'math', 'showMulResults()', [3]],
     ['exam-review-play', 'math', 'endExamReview()', [3]],
+    ['root-play', 'hebrew', 'endRoot()', [3]],
     ['big-exam-grammar', 'english', 'showGrammarResults()', [6]],
     ['math-big-natural', 'math', 'showMathNaturalResults()', [6]],
   ];
@@ -262,6 +263,85 @@ function run(grade) {
     r.bad.forEach(b => failures.push(`[g${grade}] ${subj} exam review ${b}`));
     if (r.exams) console.log(`grade ${grade}: חזרה למבחן ${subj} — ${r.exams} exams played through (every part + full exam)`);
   } catch (e) { failures.push(`[g${grade}] ${subj} exam review: ${e.message}`); }
+  exec(`navigate('home')`);
+
+  // הכתבה לפי שורש (core/heb-roots.js): grade-3 only; pack data is consistent; every activity plays
+  // through with right answers (100%) and with every 2nd answer wrong; typed answers are judged exactly;
+  // the hub / learn / paper screens render; Back from an activity returns to the hub.
+  try {
+    const r = exec(`(() => {
+      const out = { pack: !!rootPack(), bad: [], played: [] };
+      if (!out.pack) return out;
+      const pack = rootPack();
+      const plain = new Set(pack.words.map(w => w.w));
+      if (plain.size !== pack.words.length) out.bad.push('duplicate words');
+      for (const w of pack.words) {
+        if (rtPlain(w.n) !== w.w) out.bad.push('niqqud ' + w.n + ' ≠ ' + w.w);
+        if (!rtMark(w.w).includes('rt-root') || (rtMark(w.w).match(/rt-root/g) || []).length !== 3) out.bad.push('root letters not found in ' + w.w);
+        if (!pack.cats[w.cat]) out.bad.push('bad category ' + w.w);
+        if (w.s.length < 2 || w.s.some(x => x.split('___').length !== 2)) out.bad.push('sentence blank ' + w.w);
+        if (new Set(rtDistractors(w.w)).size < 3) out.bad.push('fewer than 3 misspellings for ' + w.w);
+        if (rtDistractors(w.w).some(x => plain.has(x))) out.bad.push('misspelling is a real family word: ' + w.w);
+        if (!rtAccepts(w, w.n) || !rtAccepts(w, ' ' + w.w + ' ') || rtAccepts(w, w.w + 'ה')) out.bad.push('rtAccepts wrong for ' + w.w);
+      }
+      for (const x of pack.sounds) if (!x.o.includes(x.a) || x.s.split('___').length !== 2 || x.o.some(o => !pack.soundWhy[o])) out.bad.push('sound item ' + x.s);
+      for (const x of pack.riddles) if (!rtWord(x.a)) out.bad.push('riddle answer ' + x.a);
+      if (rtTip('קרה', 'קרא').indexOf('א׳') < 0 || rtTip('כוראת', 'קוראת').indexOf('ק׳') < 0 || rtTip('קרתי', 'קראתי').indexOf('א׳') < 0) out.bad.push('tips');
+      navigate('home'); navigate('subject', 'hebrew');
+      if (!document.getElementById('subject-features').innerHTML.includes("navigate('root-hub'")) out.bad.push('no card on the Hebrew screen');
+      navigate('root-hub', 'hebrew');
+      if (!document.getElementById('rt-hub').innerHTML.includes("startRoot('test')")) out.bad.push('hub has no mock test');
+      navigate('root-learn', 'hebrew');
+      if ((document.getElementById('rt-learn').innerHTML.match(/class="rt-card"/g) || []).length !== pack.words.length) out.bad.push('learn screen cards');
+      navigate('root-paper', 'hebrew');
+      if ((document.getElementById('rt-paper').innerHTML.match(/<li>/g) || []).length !== 10) out.bad.push('paper list');
+      const answerRight = q => {
+        if (q.type === 'choice') return rtChoose(q.answer);
+        if (q.type === 'type') { document.getElementById('rt-input').value = q.word.n; return rtCheckTyped(); }
+        if (q.type === 'build') return rtBuildType(q.word.w);
+      };
+      const answerWrong = q => {
+        if (q.type === 'choice') return rtChoose((q.answer + 1) % q.options.length);
+        if (q.type === 'type') { const at = rootState.current; for (let t = 0; t < 2 && !rootState.answered && rootState.current === at; t++) { document.getElementById('rt-input').value = q.word.w.replace('א', 'ה'); rtCheckTyped(); } return; }
+        if (q.type === 'build') { for (let t = 0; t < 2 && !rootState.answered; t++) { rootState.built = []; q.tiles.forEach(x => { x.used = false; }); const wrong = q.tiles.map((x, i) => i).filter(i => !q.word.w.includes(q.tiles[i].c) || true).slice(0, q.word.w.length); if (wrong.map(i => q.tiles[i].c).join('') === q.word.w) wrong.reverse(); wrong.forEach(i => rtTile(i)); } }
+      };
+      for (const mode of Object.keys(ROOT_MODES).filter(m => m !== 'speed')) for (const pass of ['right', 'half']) {
+        navigate('root-hub', 'hebrew');
+        startRoot(mode);
+        if ((screenHistory[screenHistory.length - 1] || {}).screen !== 'root-hub') out.bad.push(mode + ': back does not return to the hub');
+        const n = rootState.questions.length;
+        if (n !== ROOT_MODES[mode].n) out.bad.push(mode + ': ' + n + ' questions');
+        lastFinishedGame = null;
+        let k = 0, wrongs = 0;
+        while (rootState.current < n && k++ < 200) {
+          const q = rootState.questions[rootState.current];
+          if (q.type === 'choice' && (q.options[q.answer] == null || new Set(q.options).size !== q.options.length)) out.bad.push(mode + ': bad options ' + JSON.stringify(q.options));
+          const i = rootState.current;
+          if (pass === 'half' && i % 2 === 1) { answerWrong(q); wrongs++; } else answerRight(q);
+          if (mode === 'test') continue;          // the exam moves on by itself
+          if (!rootState.answered) out.bad.push(mode + ': question ' + i + ' not finished');
+          nextRootQuestion();
+        }
+        const want = n - wrongs;
+        if (!lastFinishedGame || lastFinishedGame.correct !== want || lastFinishedGame.total !== n)
+          out.bad.push(mode + '/' + pass + ': got ' + (lastFinishedGame && lastFinishedGame.correct) + '/' + (lastFinishedGame && lastFinishedGame.total) + ', want ' + want + '/' + n);
+        else out.played.push(mode);
+      }
+      // speed: start, answer a few, end
+      navigate('root-hub', 'hebrew'); startRoot('speed'); rtSpeedStart();
+      for (let i = 0; i < 6; i++) { const it = rootState.item; rootState.locked = false; rtSpeedAnswer(i % 3 ? it.right : !it.right); rtSpeedNext(); }
+      lastFinishedGame = null; endRootSpeed();
+      if (!lastFinishedGame || lastFinishedGame.correct !== 4 || lastFinishedGame.total !== 6) out.bad.push('speed: ' + JSON.stringify(lastFinishedGame && [lastFinishedGame.correct, lastFinishedGame.total]));
+      else out.played.push('speed');
+      for (let i = 0; i < 300; i++) { const it = rtSpeedItem(); if (it.right !== (it.shown === it.word.w)) out.bad.push('speed item'); }
+      navigate('home');
+      return out;
+    })()`);
+    if (grade === 3 && !r.pack) failures.push('[g3] no root dictation pack for grade 3');
+    if (grade === 6 && r.pack) failures.push('[g6] root dictation pack shown to grade 6');
+    r.bad.forEach(b => failures.push(`[g${grade}] root dictation: ${b}`));
+    if (r.pack) console.log(`grade ${grade}: הכתבה לפי שורש — played ${r.played.length} rounds (${[...new Set(r.played)].join(', ')})`);
+  } catch (e) { failures.push(`[g${grade}] root dictation: ${e.message}`); }
   exec(`navigate('home')`);
 
   // star rule

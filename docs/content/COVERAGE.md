@@ -1,6 +1,6 @@
 # BrainX curriculum coverage
 
-Generated 2026-12-10 by `node tools/curriculum-coverage.mjs` — do not edit by hand.
+Generated 2026-12-28 by `node tools/curriculum-coverage.mjs` — do not edit by hand.
 Counts are keyword matches (question + options + topic) against the topics in
 `.claude/skills/brainx-add-content/references/curriculum/`. They estimate coverage; read the questions before acting.
 
@@ -27,7 +27,7 @@ Legend: ✅ 8+ items · ⚠️ 1–7 · ❌ none. "Live" = built-in data.js + pu
 | english | 3 | yes | 209 | 20 | 5 | 13 | 0 |
 | english | 4 | no | 0 | 14 | 0 | 0 | 13 |
 | english | 5 | no | 0 | 13 | 0 | 0 | 11 |
-| english | 6 | yes | 314 | 25 | 6 | 19 | 0 |
+| english | 6 | yes | 324 | 25 | 6 | 19 | 0 |
 
 ## mathematics — grade 1
 
@@ -248,12 +248,12 @@ Grade 5 is not in the app yet. 13 curriculum topics are ready for when it is (11
 
 ## english — grade 6
 
-Items: 314 (195 questions, 119 practice/vocabulary). Matched to a topic: 160. Unmatched: 154.
-Difficulty (questions): easy 18 · medium 61 · hard 16 · challenge 6 · untagged (built-in) 94
+Items: 324 (205 questions, 119 practice/vocabulary). Matched to a topic: 170. Unmatched: 154.
+Difficulty (questions): easy 18 · medium 71 · hard 16 · challenge 6 · untagged (built-in) 94
 
 | | Topic | Mandatory | Live | Draft | Source |
 |---|---|---|---|---|---|
-| ✅ | Vocabulary — Lexical Band I Core II `english-6-vocabulary-band1-core2` | yes | 14 | 0 | LexicalBand1.pdf pp.27-52; Mifrat_Eng_LangH_6_2027.pdf p.3 |
+| ✅ | Vocabulary — Lexical Band I Core II `english-6-vocabulary-band1-core2` | yes | 24 | 0 | LexicalBand1.pdf pp.27-52; Mifrat_Eng_LangH_6_2027.pdf p.3 |
 | ⚠️ | Lexical chunks and phrasal verbs (find out, look after, turn on) `english-6-lexical-chunks-phrasal-verbs` | yes | 6 | 0 | LexicalBand1.pdf pp.27-52 |
 | ⚠️ | Reading comprehension of short texts (150-230 words) `english-6-reading-comprehension` | yes | 2 | 0 | curriculum2020Elementary.pdf p.28; Mifrat_Eng_LangH_6_2027.pdf p.3 |
 | ⚠️ | Everyday text types (ads, notices, emails, timetables, recipes, poems) `english-6-text-types` | yes | 5 | 0 | Mifrat_Eng_LangH_6_2027.pdf p.4; curriculum2020Elementary.pdf pp.28-29 |

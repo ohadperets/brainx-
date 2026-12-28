@@ -6658,7 +6658,7 @@ function renderAdminImportReview() {
 (function renderVersionFooter() {
   const el = document.getElementById('app-version-footer');
   if (!el || typeof APP_VERSION === 'undefined') return;
-  el.textContent = `${APP_CHANNEL} · v${APP_VERSION} · ${APP_BUILD_DATE}`;
+  el.textContent = `${APP_CHANNEL} · v${APP_VERSION} · ${APP_BUILD_DATE} · שמשון היה כאן`;
 })();
 
 

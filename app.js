@@ -908,6 +908,7 @@ function navigate(screen, subject, skipHistory = false) {
       updateHomeProgress();
       updateHomeBadges();
       updateHomeGrade6DictationCard();
+      updateHomeScienceCard();
       if (typeof updateHomeRootCard === 'function') updateHomeRootCard();
       updateUIWithProfile();
       updateHomeHub();
@@ -1638,6 +1639,16 @@ function updateHomeGrade6DictationCard() {
   const card = document.getElementById('home-grade6-dictation-card');
   if (!card) return;
   card.style.display = normalizeGrade(profile?.grade) === 6 ? '' : 'none';
+}
+
+// Grade 6 "מדעים — חזרה למבחן": a standalone home-screen entry (like the dictation card above) rather
+// than a full subject tab — science isn't one of the app's three subjects (ALL_SUBJECTS), it only has
+// exam-review content. Shown only while that content exists, so removing it later hides the card too.
+function updateHomeScienceCard() {
+  const card = document.getElementById('home-science-card');
+  if (!card) return;
+  const show = normalizeGrade(profile?.grade) === 6 && typeof examReviewExams === 'function' && examReviewExams('science').length > 0;
+  card.style.display = show ? '' : 'none';
 }
 
 // ===== LESSONS =====

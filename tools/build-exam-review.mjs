@@ -10,7 +10,7 @@ import { validate } from './exam-kit.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = path.join(ROOT, 'content/exams');
-const SUBJECTS = ['hebrew', 'english', 'math'];
+const SUBJECTS = ['hebrew', 'english', 'math', 'science'];
 const GRADES = [3, 6];
 
 const only = process.argv.slice(2).find(a => a.endsWith('.mjs'));

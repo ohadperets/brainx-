@@ -265,6 +265,47 @@ function run(grade) {
   } catch (e) { failures.push(`[g${grade}] ${subj} exam review: ${e.message}`); }
   exec(`navigate('home')`);
 
+  // מדעים — חזרה למבחן: not a subject tab (science isn't in ALL_SUBJECTS), just a standalone home-screen
+  // card shown for grade 6 while science exam-review content exists. Same play-through check as above,
+  // entered from the home card instead of a subject screen.
+  try {
+    const r = exec(`(() => {
+      navigate('home');
+      const card = document.getElementById('home-science-card').style.display !== 'none';
+      navigate('exam-review', 'science');
+      const exams = examReviewExams('science');
+      const out = { card, exams: exams.length, bad: [] };
+      for (const ex of exams) for (const part of [...ex.parts.map(p => p.id), 'all']) {
+        startExamReview(ex.id, part);
+        if (currentSubject !== 'science') out.bad.push(ex.id + '/' + part + ': subject ' + currentSubject);
+        const back = (screenHistory[screenHistory.length - 1] || {}).screen;
+        if (back !== 'exam-review') out.bad.push(ex.id + '/' + part + ': back → ' + back);
+        const n = examReviewState.questions.length;
+        let k = 0;
+        while (examReviewState.current < n && k++ < 500) {
+          const q = examReviewState.questions[examReviewState.current];
+          const pick = examReviewState.current % 3 === 0 ? (q.options.indexOf(q.answer) + 1) % q.options.length : q.options.indexOf(q.answer);
+          answerExamReview(pick);
+          nextExamReviewQuestion();
+        }
+        const want = n - Math.ceil(n / 3);
+        if (!lastFinishedGame || lastFinishedGame.correct !== want || lastFinishedGame.total !== n)
+          out.bad.push(ex.id + '/' + part + ': got ' + (lastFinishedGame && lastFinishedGame.correct) + '/' + n + ', want ' + want);
+        if (examReviewState.mistakes.length !== n - want) out.bad.push(ex.id + '/' + part + ': mistakes ' + examReviewState.mistakes.length);
+        navigate('exam-review', 'science');
+      }
+      navigate('home');
+      return out;
+    })()`);
+    const want = exec(`(typeof EXAM_REVIEW === "undefined" ? [] : ((EXAM_REVIEW[${grade}] || {}).science || [])).length`);
+    if (r.exams !== want) failures.push(`[g${grade}] science: expected ${want} exams, found ${r.exams}`);
+    if (grade === 6 && r.exams && !r.card) failures.push(`[g${grade}] science: home screen has no חזרה למבחן card`);
+    if (!(grade === 6 && r.exams) && r.card) failures.push(`[g${grade}] science: home card shown without exams / wrong grade`);
+    r.bad.forEach(b => failures.push(`[g${grade}] science exam review ${b}`));
+    if (r.exams) console.log(`grade ${grade}: חזרה למבחן science — ${r.exams} exams played through (every part + full exam)`);
+  } catch (e) { failures.push(`[g${grade}] science exam review: ${e.message}`); }
+  exec(`navigate('home')`);
+
   // הכתבה לפי שורש (core/heb-roots.js): grade-3 only; pack data is consistent; every activity plays
   // through with right answers (100%) and with every 2nd answer wrong; typed answers are judged exactly;
   // the hub / learn / paper screens render; Back from an activity returns to the hub.

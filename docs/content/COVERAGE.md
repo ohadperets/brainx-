@@ -253,7 +253,7 @@ Difficulty (questions): easy 18 · medium 71 · hard 16 · challenge 6 · untagg
 
 | | Topic | Mandatory | Live | Draft | Source |
 |---|---|---|---|---|---|
-| ✅ | Vocabulary — Lexical Band I Core II `english-6-vocabulary-band1-core2` | yes | 24 | 0 | LexicalBand1.pdf pp.27-52; Mifrat_Eng_LangH_6_2027.pdf p.3 |
+| ✅ | Vocabulary — Lexical Band I Core II `english-6-vocabulary-band1-core2` | yes | 14 | 10 | LexicalBand1.pdf pp.27-52; Mifrat_Eng_LangH_6_2027.pdf p.3 |
 | ⚠️ | Lexical chunks and phrasal verbs (find out, look after, turn on) `english-6-lexical-chunks-phrasal-verbs` | yes | 6 | 0 | LexicalBand1.pdf pp.27-52 |
 | ⚠️ | Reading comprehension of short texts (150-230 words) `english-6-reading-comprehension` | yes | 2 | 0 | curriculum2020Elementary.pdf p.28; Mifrat_Eng_LangH_6_2027.pdf p.3 |
 | ⚠️ | Everyday text types (ads, notices, emails, timetables, recipes, poems) `english-6-text-types` | yes | 5 | 0 | Mifrat_Eng_LangH_6_2027.pdf p.4; curriculum2020Elementary.pdf pp.28-29 |

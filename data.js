@@ -1768,17 +1768,18 @@ const APP_DATA_GRADE6 = {
 
 // ===== GRADE 6 DICTATION WORD BANK (הכתבה לכיתה ו׳) =====
 // Default seed list - editable dynamically from the admin panel (localStorage key: brainx-grade6-dictation)
+// Current list: oral dictation words from the student's 29.12.26 notebook ("מילים להכתבה בע״פ").
 const DEFAULT_GRADE6_DICTATION_WORDS = [
-  { word: 'repeat', hebrewHint: 'לחזור' },
-  { word: 'below', hebrewHint: 'מתחת / למטה' },
-  { word: 'vocabulary', hebrewHint: 'אוצר מילים' },
-  { word: 'spell', hebrewHint: 'לאיית' },
-  { word: 'instructions', hebrewHint: 'הוראות' },
-  { word: 'find out', hebrewHint: 'לגלות' },
-  { word: 'raise', hebrewHint: 'להעלות, לגדל או העלאה' },
-  { word: 'complete', hebrewHint: 'להשלים / שלם' },
-  { word: 'dictionary', hebrewHint: 'מילון' },
-  { word: 'opposite', hebrewHint: 'הפך / מנוגד' }
+  { word: 'give something in', hebrewHint: 'להגיש / למסור' },
+  { word: 'give something out', hebrewHint: 'לחלק' },
+  { word: 'get down', hebrewHint: 'לרדת' },
+  { word: 'put something down', hebrewHint: 'להניח' },
+  { word: 'write something down', hebrewHint: 'לרשום' },
+  { word: 'a bit', hebrewHint: 'קצת' },
+  { word: 'break', hebrewHint: 'לשבור' },
+  { word: 'gram', hebrewHint: 'גרם (יחידת משקל)' },
+  { word: 'none', hebrewHint: 'כלום / אף אחד' },
+  { word: 'pour', hebrewHint: 'לשפוך / לצקת' }
 ];
 
 
